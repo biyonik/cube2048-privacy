@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — 2048 Cube</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #050709;
+      --surface: #0A0E1A;
+      --border: #151B2B;
+      --text: #C8CED8;
+      --text-muted: #6B7280;
+      --heading: #E8ECF1;
+      --accent: #7C3AED;
+      --accent-soft: #7C3AED20;
+      --red: #EF4444;
+      --blue: #3B82F6;
+      --green: #22C55E;
+      --orange: #F97316;
+      --yellow: #EAB308;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .ambient {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
+    }
+    .ambient::before {
+      content: '';
+      position: absolute;
+      width: 500px; height: 500px;
+      top: -200px; right: -100px;
+      background: radial-gradient(circle, #7C3AED08 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .ambient::after {
+      content: '';
+      position: absolute;
+      width: 400px; height: 400px;
+      bottom: -150px; left: -100px;
+      background: radial-gradient(circle, #3B82F606 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .container {
+      position: relative; z-index: 1;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo {
+      display: inline-flex; gap: 4px; margin-bottom: 16px;
+    }
+    .logo span {
+      width: 8px; height: 8px; border-radius: 2px; display: inline-block;
+    }
+    .app-name {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 4px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--heading);
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+    .effective {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Sections */
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--heading);
+      margin: 40px 0 16px;
+      padding-left: 14px;
+      border-left: 3px solid var(--accent);
+    }
+
+    p { margin-bottom: 14px; }
+
+    ul {
+      margin: 12px 0 14px 20px;
+      list-style: none;
+    }
+    ul li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 8px;
+    }
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 10px;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      opacity: 0.6;
+    }
+
+    strong { color: var(--heading); font-weight: 600; }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid var(--accent-soft);
+      transition: border-color 0.2s;
+    }
+    a:hover { border-color: var(--accent); }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin: 16px 0;
+    }
+
+    .card-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--heading);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 56px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+    .footer p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      .container { padding: 32px 16px 60px; }
+      h1 { font-size: 24px; }
+      h2 { font-size: 16px; }
+      body { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="ambient"></div>
+
+<div class="container">
+
+  <header class="header">
+    <div class="logo">
+      <span style="background:#EF4444"></span>
+      <span style="background:#3B82F6"></span>
+      <span style="background:#22C55E"></span>
+      <span style="background:#F97316"></span>
+      <span style="background:#EAB308"></span>
+      <span style="background:#E2E8F0"></span>
+    </div>
+    <div class="app-name">2048 Cube</div>
+    <h1>Privacy Policy</h1>
+    <p class="effective">Effective Date: March 11, 2026</p>
+  </header>
+
+  <p>This Privacy Policy describes how <strong>2048 Cube</strong> ("we", "our", or "the App") handles information when you use our mobile application. We are committed to protecting your privacy and being transparent about our practices.</p>
+
+  <h2>Information We Collect</h2>
+
+  <p>2048 Cube is designed with privacy in mind. We do <strong>not</strong> collect, store, or transmit any personal information such as your name, email address, phone number, or location.</p>
+
+  <p>The App stores the following data <strong>locally on your device only</strong>:</p>
+  <ul>
+    <li>Game progress, high scores, and statistics</li>
+    <li>Your selected language preference</li>
+    <li>Sound and haptic feedback settings</li>
+    <li>Tutorial completion status</li>
+    <li>Daily challenge streak data</li>
+  </ul>
+  <p>This data never leaves your device and is not accessible to us or any third party.</p>
+
+  <h2>Third-Party Services</h2>
+
+  <p>The App uses the following third-party services that may collect certain data independently:</p>
+
+  <div class="card">
+    <div class="card-title">Google AdMob</div>
+    <p style="margin-bottom:8px">We display advertisements through Google AdMob to support the free-to-play model. AdMob may collect device identifiers, IP address, and interaction data to serve relevant ads.</p>
+    <p style="margin-bottom:0">For details, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Google Firebase Analytics</div>
+    <p style="margin-bottom:8px">We use Firebase Analytics to understand general app usage patterns such as session frequency, feature engagement, and crash diagnostics. This data is aggregated and anonymous.</p>
+    <p style="margin-bottom:0">For details, see <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Information</a>.</p>
+  </div>
+
+  <h2>Advertising</h2>
+
+  <p>2048 Cube displays three types of advertisements:</p>
+  <ul>
+    <li><strong>Banner ads</strong> — displayed within the App interface</li>
+    <li><strong>Interstitial ads</strong> — displayed between game sessions</li>
+    <li><strong>Rewarded ads</strong> — optional ads you choose to watch in exchange for in-game benefits</li>
+  </ul>
+  <p>You can control personalized ad preferences through your device's advertising settings. On Android, navigate to <strong>Settings → Privacy → Ads</strong> to opt out of ad personalization.</p>
+
+  <h2>Children's Privacy</h2>
+
+  <p>2048 Cube is not directed at children under the age of 13. We do not knowingly collect personal information from children. The third-party ad services used in the App are configured to comply with applicable regulations regarding minors.</p>
+
+  <h2>Data Security</h2>
+
+  <p>All game data stored on your device, including scores and progress, is encrypted using industry-standard AES-256 encryption. Since we do not collect or store your data on any server, there is no risk of server-side data breaches related to your personal information.</p>
+
+  <h2>Internet Requirement</h2>
+
+  <p>The App requires an internet connection to load and display advertisements. Core gameplay functionality is available offline, but ad-dependent features such as rewarded bonuses will be unavailable without connectivity.</p>
+
+  <h2>Your Rights</h2>
+
+  <p>Since we do not collect personal data on our servers, there is no personal data for us to access, modify, or delete. All locally stored game data can be cleared by uninstalling the App or clearing the App's data through your device settings.</p>
+
+  <h2>Changes to This Policy</h2>
+
+  <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date. We encourage you to review this page periodically.</p>
+
+  <h2>Contact Us</h2>
+
+  <p>If you have any questions or concerns about this Privacy Policy, please contact us at:</p>
+  <p><a href="mailto:ahmet.altun60@gmail.com">ahmet.altun60@gmail.com</a></p>
+
+  <footer class="footer">
+    <div class="logo" style="margin-bottom:12px">
+      <span style="background:#EF4444"></span>
+      <span style="background:#3B82F6"></span>
+      <span style="background:#22C55E"></span>
+      <span style="background:#F97316"></span>
+      <span style="background:#EAB308"></span>
+      <span style="background:#E2E8F0"></span>
+    </div>
+    <p>2048 Cube — Slide. Twist. Crush. Repeat.</p>
+    <p style="margin-top:4px">© 2026 All rights reserved.</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
