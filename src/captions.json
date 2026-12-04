@@ -1,0 +1,370 @@
+{
+  "legends": {
+    "tr": {
+      "kicker": "Döndür × Birleştir",
+      "caption": "İki efsane, tek küp"
+    },
+    "en": {
+      "kicker": "Twist × Merge",
+      "caption": "Two legends. One cube."
+    },
+    "de": {
+      "kicker": "Drehen × Verbinden",
+      "caption": "Zwei Legenden. Ein Würfel."
+    },
+    "es": {
+      "kicker": "Gira × Combina",
+      "caption": "Dos leyendas. Un cubo."
+    },
+    "fr": {
+      "kicker": "Tourne × Fusionne",
+      "caption": "Deux légendes. Un seul cube."
+    },
+    "ru": {
+      "kicker": "Крути × Соединяй",
+      "caption": "Две легенды. Один куб."
+    },
+    "ja": {
+      "kicker": "回して × 合体",
+      "caption": "2つの伝説が、\nひとつのキューブに"
+    },
+    "ar": {
+      "kicker": "أدِر × ادمج",
+      "caption": "أسطورتان في مكعب واحد"
+    },
+    "ko": {
+      "kicker": "돌리고 × 합치고",
+      "caption": "두 전설, 하나의 큐브"
+    },
+    "pt": {
+      "kicker": "Gire × Combine",
+      "caption": "Duas lendas. Um só cubo."
+    },
+    "zh": {
+      "kicker": "轉動 × 合併",
+      "caption": "兩大傳奇，一顆方塊"
+    }
+  },
+  "question": {
+    "tr": {
+      "kicker": "Tek dönüş uzakta",
+      "caption": "1024 + 1024 = ?"
+    },
+    "en": {
+      "kicker": "One twist away",
+      "caption": "1024 + 1024 = ?"
+    },
+    "de": {
+      "kicker": "Nur eine Drehung entfernt",
+      "caption": "1024 + 1024 = ?"
+    },
+    "es": {
+      "kicker": "A un solo giro",
+      "caption": "1024 + 1024 = ?"
+    },
+    "fr": {
+      "kicker": "À un seul tour",
+      "caption": "1024 + 1024 = ?"
+    },
+    "ru": {
+      "kicker": "Всего один поворот",
+      "caption": "1024 + 1024 = ?"
+    },
+    "ja": {
+      "kicker": "あとひと回し",
+      "caption": "1024 + 1024 = ?"
+    },
+    "ar": {
+      "kicker": "على بُعد دورة واحدة",
+      "caption": "1024 + 1024 = ?"
+    },
+    "ko": {
+      "kicker": "한 번만 돌리면",
+      "caption": "1024 + 1024 = ?"
+    },
+    "pt": {
+      "kicker": "A um giro de distância",
+      "caption": "1024 + 1024 = ?"
+    },
+    "zh": {
+      "kicker": "只差一轉",
+      "caption": "1024 + 1024 = ?"
+    }
+  },
+  "shapes": {
+    "tr": {
+      "kicker": "Yeni şekiller",
+      "caption": "Küp sadece başlangıç"
+    },
+    "en": {
+      "kicker": "New shapes",
+      "caption": "The cube is just the beginning"
+    },
+    "de": {
+      "kicker": "Neue Formen",
+      "caption": "Der Würfel ist erst der Anfang"
+    },
+    "es": {
+      "kicker": "Nuevas formas",
+      "caption": "El cubo es solo el comienzo"
+    },
+    "fr": {
+      "kicker": "Nouvelles formes",
+      "caption": "Le cube n'est que le début"
+    },
+    "ru": {
+      "kicker": "Новые формы",
+      "caption": "Куб — это только начало"
+    },
+    "ja": {
+      "kicker": "新しいかたち",
+      "caption": "キューブは、\nまだ序章にすぎない"
+    },
+    "ar": {
+      "kicker": "أشكال جديدة",
+      "caption": "المكعب مجرد بداية"
+    },
+    "ko": {
+      "kicker": "새로운 모양",
+      "caption": "큐브는 시작일 뿐"
+    },
+    "pt": {
+      "kicker": "Novas formas",
+      "caption": "O cubo é só o começo"
+    },
+    "zh": {
+      "kicker": "全新形狀",
+      "caption": "方塊只是開始"
+    }
+  },
+  "modes": {
+    "tr": {
+      "kicker": "8 oyun modu",
+      "caption": "Her ruh haline bir mod"
+    },
+    "en": {
+      "kicker": "8 game modes",
+      "caption": "A mode for every mood"
+    },
+    "de": {
+      "kicker": "8 Spielmodi",
+      "caption": "Für jede Laune ein Modus"
+    },
+    "es": {
+      "kicker": "8 modos de juego",
+      "caption": "Un modo para cada momento"
+    },
+    "fr": {
+      "kicker": "8 modes de jeu",
+      "caption": "Un mode pour chaque humeur"
+    },
+    "ru": {
+      "kicker": "8 игровых режимов",
+      "caption": "Режим под любое настроение"
+    },
+    "ja": {
+      "kicker": "8つのゲームモード",
+      "caption": "その日の気分で\n選べる"
+    },
+    "ar": {
+      "kicker": "8 أوضاع لعب",
+      "caption": "وضع لكل مزاج"
+    },
+    "ko": {
+      "kicker": "8가지 게임 모드",
+      "caption": "기분 따라 고르는 모드"
+    },
+    "pt": {
+      "kicker": "8 modos de jogo",
+      "caption": "Um modo para cada humor"
+    },
+    "zh": {
+      "kicker": "8 種遊戲模式",
+      "caption": "每種心情都有對應玩法"
+    }
+  },
+  "tutor": {
+    "tr": {
+      "kicker": "Öğretmen yanında",
+      "caption": "Hiç küp çözmedin mi?\nAdım adım öğren"
+    },
+    "en": {
+      "kicker": "Built-in tutor",
+      "caption": "Never solved a cube?\nLearn it move by move"
+    },
+    "de": {
+      "kicker": "Tutor eingebaut",
+      "caption": "Noch nie einen Würfel gelöst?\nLern es Zug um Zug"
+    },
+    "es": {
+      "kicker": "Tutor incluido",
+      "caption": "¿Nunca resolviste un cubo?\nAprende paso a paso"
+    },
+    "fr": {
+      "kicker": "Tuteur intégré",
+      "caption": "Jamais résolu de cube ?\nApprends coup par coup"
+    },
+    "ru": {
+      "kicker": "Встроенный наставник",
+      "caption": "Никогда не собирал куб?\nНаучись шаг за шагом"
+    },
+    "ja": {
+      "kicker": "ヒント機能つき",
+      "caption": "解いたことがなくても、\n一手ずつ覚えられる"
+    },
+    "ar": {
+      "kicker": "مُعلّم مدمج",
+      "caption": "لم تحلّ مكعبًا من قبل؟\nتعلّم خطوة بخطوة"
+    },
+    "ko": {
+      "kicker": "튜터 내장",
+      "caption": "큐브를 처음 맞춰 본다면?\n한 수씩 배워요"
+    },
+    "pt": {
+      "kicker": "Tutor incluído",
+      "caption": "Nunca resolveu um cubo?\nAprenda passo a passo"
+    },
+    "zh": {
+      "kicker": "內建教學",
+      "caption": "從沒解開過方塊？\n一步一步學會"
+    }
+  },
+  "sizes": {
+    "tr": {
+      "kicker": "6 küp boyutu",
+      "caption": "Küçük başla, devleş"
+    },
+    "en": {
+      "kicker": "6 cube sizes",
+      "caption": "Start small. Go giant."
+    },
+    "de": {
+      "kicker": "6 Würfelgrößen",
+      "caption": "Klein anfangen. Riesig werden."
+    },
+    "es": {
+      "kicker": "6 tamaños de cubo",
+      "caption": "Empieza pequeño. Hazte gigante."
+    },
+    "fr": {
+      "kicker": "6 tailles de cube",
+      "caption": "Commence petit. Deviens géant."
+    },
+    "ru": {
+      "kicker": "6 размеров куба",
+      "caption": "Начни с малого — дорасти до гиганта"
+    },
+    "ja": {
+      "kicker": "6つのサイズ",
+      "caption": "小さく始めて、\n巨大キューブへ"
+    },
+    "ar": {
+      "kicker": "6 أحجام للمكعب",
+      "caption": "ابدأ صغيرًا، وانتهِ عملاقًا"
+    },
+    "ko": {
+      "kicker": "6가지 큐브 크기",
+      "caption": "작게 시작해서\n거대하게"
+    },
+    "pt": {
+      "kicker": "6 tamanhos de cubo",
+      "caption": "Comece pequeno. Fique gigante."
+    },
+    "zh": {
+      "kicker": "6 種方塊尺寸",
+      "caption": "從小方塊\n一路玩到巨無霸"
+    }
+  },
+  "campaign": {
+    "tr": {
+      "kicker": "48 el yapımı bölüm",
+      "caption": "Her bölüm kusursuz bir çözüm saklıyor"
+    },
+    "en": {
+      "kicker": "48 handcrafted levels",
+      "caption": "Every level hides a perfect solution"
+    },
+    "de": {
+      "kicker": "48 handgemachte Level",
+      "caption": "Jedes Level verbirgt eine perfekte Lösung"
+    },
+    "es": {
+      "kicker": "48 niveles artesanales",
+      "caption": "Cada nivel esconde una solución perfecta"
+    },
+    "fr": {
+      "kicker": "48 niveaux faits main",
+      "caption": "Chaque niveau cache une solution parfaite"
+    },
+    "ru": {
+      "kicker": "48 авторских уровней",
+      "caption": "В каждом уровне спрятано идеальное решение"
+    },
+    "ja": {
+      "kicker": "48の手作りステージ",
+      "caption": "どのステージにも、\n完璧な解き方がある"
+    },
+    "ar": {
+      "kicker": "48 مرحلة مصمّمة بعناية",
+      "caption": "كل مرحلة تخفي حلًا مثاليًا"
+    },
+    "ko": {
+      "kicker": "직접 만든 48개 레벨",
+      "caption": "모든 레벨에 완벽한 해답이 숨어 있어요"
+    },
+    "pt": {
+      "kicker": "48 níveis artesanais",
+      "caption": "Cada nível esconde uma solução perfeita"
+    },
+    "zh": {
+      "kicker": "48 個精心設計的關卡",
+      "caption": "每一關都藏著完美解法"
+    }
+  },
+  "daily": {
+    "tr": {
+      "kicker": "Serini bozma",
+      "caption": "Her gün yeni küp. Herkese aynı."
+    },
+    "en": {
+      "kicker": "Keep your streak",
+      "caption": "A new cube every day. The same for everyone."
+    },
+    "de": {
+      "kicker": "Halte deine Serie",
+      "caption": "Jeden Tag ein neuer Würfel – für alle gleich"
+    },
+    "es": {
+      "kicker": "Mantén tu racha",
+      "caption": "Un cubo nuevo cada día, igual para todos"
+    },
+    "fr": {
+      "kicker": "Garde ta série",
+      "caption": "Un nouveau cube chaque jour, le même pour tous"
+    },
+    "ru": {
+      "kicker": "Не прерывай серию",
+      "caption": "Каждый день новый куб — один на всех"
+    },
+    "ja": {
+      "kicker": "連続記録をつなごう",
+      "caption": "毎日、全員に\n同じ新しいキューブ"
+    },
+    "ar": {
+      "kicker": "حافظ على سلسلتك",
+      "caption": "مكعب جديد كل يوم، نفسه للجميع"
+    },
+    "ko": {
+      "kicker": "연속 기록을 이어가세요",
+      "caption": "매일 새로운 큐브, 모두에게 똑같이"
+    },
+    "pt": {
+      "kicker": "Mantenha sua sequência",
+      "caption": "Um cubo novo por dia, igual para todos"
+    },
+    "zh": {
+      "kicker": "保持連續紀錄",
+      "caption": "每天一顆新方塊，\n人人都一樣"
+    }
+  }
+}

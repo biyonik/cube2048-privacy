@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-Hant-TW" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>2048 魔術方塊：轉動與合併 · 在魔術方塊上玩 2048</title>
+  <meta name="description" content="在魔術方塊上玩 2048。轉動一層，合併相同數字。8 種模式、6 種尺寸、3 種新形狀、48 個關卡，還有每日方塊。Android 免費下載，離線也能玩。">
+  <meta name="theme-color" content="#07061a">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://biyonik.github.io/cube2048-privacy/zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://biyonik.github.io/cube2048-privacy/">
+  <link rel="alternate" hreflang="tr" href="https://biyonik.github.io/cube2048-privacy/tr/">
+  <link rel="alternate" hreflang="de" href="https://biyonik.github.io/cube2048-privacy/de/">
+  <link rel="alternate" hreflang="es" href="https://biyonik.github.io/cube2048-privacy/es/">
+  <link rel="alternate" hreflang="fr" href="https://biyonik.github.io/cube2048-privacy/fr/">
+  <link rel="alternate" hreflang="pt-PT" href="https://biyonik.github.io/cube2048-privacy/pt/">
+  <link rel="alternate" hreflang="ru" href="https://biyonik.github.io/cube2048-privacy/ru/">
+  <link rel="alternate" hreflang="ar" href="https://biyonik.github.io/cube2048-privacy/ar/">
+  <link rel="alternate" hreflang="ja" href="https://biyonik.github.io/cube2048-privacy/ja/">
+  <link rel="alternate" hreflang="ko" href="https://biyonik.github.io/cube2048-privacy/ko/">
+  <link rel="alternate" hreflang="zh-Hant-TW" href="https://biyonik.github.io/cube2048-privacy/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://biyonik.github.io/cube2048-privacy/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="2048 Cube: Twist &amp; Merge">
+  <meta property="og:title" content="2048 魔術方塊：轉動與合併 · 在魔術方塊上玩 2048">
+  <meta property="og:description" content="在魔術方塊上玩 2048。轉動一層，合併相同數字。8 種模式、6 種尺寸、3 種新形狀、48 個關卡，還有每日方塊。Android 免費下載，離線也能玩。">
+  <meta property="og:url" content="https://biyonik.github.io/cube2048-privacy/zh-tw/">
+  <meta property="og:image" content="https://biyonik.github.io/cube2048-privacy/assets/og/zh-tw.jpg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/FredokaUI-Bold.woff" as="font" type="font/woff" crossorigin>
+  
+  <link rel="stylesheet" href="../assets/site.css?v=140-tpja8p">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"2048 魔術方塊：轉動與合併","alternateName":"2048 Cube: Twist & Merge","description":"在魔術方塊上玩 2048。轉動一層，合併相同數字。8 種模式、6 種尺寸、3 種新形狀、48 個關卡，還有每日方塊。Android 免費下載，離線也能玩。","operatingSystem":"Android","applicationCategory":"GameApplication","applicationSubCategory":"Puzzle","inLanguage":["en","tr","de","es","fr","pt-PT","ru","ar","ja","ko","zh-Hant-TW"],"image":"https://biyonik.github.io/cube2048-privacy/assets/img/icon-512.png","screenshot":["https://biyonik.github.io/cube2048-privacy/assets/shots/zh-tw/01_legends.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/zh-tw/02_question.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/zh-tw/03_shapes.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/zh-tw/04_modes.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/zh-tw/05_tutor.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/zh-tw/06_sizes.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/zh-tw/07_campaign.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/zh-tw/08_daily.webp"],"installUrl":"https://play.google.com/store/apps/details?id=com.ahmetaltun.cube2048","url":"https://biyonik.github.io/cube2048-privacy/zh-tw/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"softwareVersion":"1.4.0"}</script>
+</head>
+<body class="page-home">
+<a class="skip" href="#main">跳至主要內容</a>
+<div class="sky" aria-hidden="true"></div>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="../zh-tw/" aria-label="2048 魔術方塊：轉動與合併 · 首頁">
+      <img src="../assets/img/icon-160.webp" width="40" height="40" alt="">
+      <b>2048 魔術方塊：轉動與合併</b>
+    </a>
+    <nav class="nav" aria-label="2048 魔術方塊：轉動與合併"><a href="#how">玩法</a><a href="#modes">模式</a><a href="#shapes">形狀</a><a href="#screens">畫面</a><a href="#privacy">隱私權</a></nav>
+    <div class="top-actions">
+      <details class="lang">
+        <summary aria-label="語言: 繁體中文"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>繁體中文</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="chev"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../pt/" hreflang="pt-PT" lang="pt-PT" data-lang="pt">Português</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="../ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../zh-tw/" hreflang="zh-Hant-TW" lang="zh-Hant-TW" data-lang="zh-tw" aria-current="true">繁體中文</a></li></ul>
+      </details>
+      <a class="key key--sm" href="https://play.google.com/store/apps/details?id=com.ahmetaltun.cube2048&amp;hl=zh-TW" rel="noopener"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor" stroke="none"/></svg>Google Play</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="pool" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-text">
+        <span class="kicker hue-gold">轉動 × 合併</span>
+        <h1 class="title-drop" id="hero-title">兩大傳奇，一顆方塊</h1>
+        <p class="lede">在魔術方塊上玩 2048。不是滑動的格子盤，而是一顆要轉動的方塊。</p>
+        <p class="sub">拖曳一層，讓相同數字在同一面上排在一起，看著它們合併。顏色會跟著數字一起移動，就像真正的魔術方塊。</p>
+        <div class="cta">
+          <a class="key" href="https://play.google.com/store/apps/details?id=com.ahmetaltun.cube2048&amp;hl=zh-TW" rel="noopener"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor" stroke="none"/></svg>前往 Google Play 下載</span></a>
+          <a class="key key--night" href="#privacy-policy"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.5"/></svg>隱私權</span></a>
+        </div>
+        <ul class="facts"><li class="hue-gold">免費</li><li class="hue-green">離線也能玩</li><li class="hue-blue">不需帳號</li><li class="hue-violet">11 種語言</li></ul>
+      </div>
+      <div class="hero-cube">
+        <div class="stage" aria-label="一顆 3x3 數字方塊的動畫，不時轉動其中一層">
+          <img class="fallback" src="../assets/img/icon-512.png" width="512" height="512" alt="2048 魔術方塊：轉動與合併">
+        </div>
+        <p class="stage-hint"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V12m0-1.5v-2a1.5 1.5 0 0 1 3 0V12m0-1a1.5 1.5 0 0 1 3 0v4.5a5.5 5.5 0 0 1-5.5 5.5h-.8a5 5 0 0 1-3.9-1.9L4.6 16a1.6 1.6 0 0 1 2.3-2.2L8 15"/></svg>拖曳即可環視方塊</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="seam">
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="kicker hue-blue">玩法</span>
+        <h2 class="title-drop" id="how-title">三條規則，轉個不停。</h2>
+      </div>
+      <ol class="steps"><li class="slab reveal hue-gold"><span class="num">1</span><h3>轉動一層</h3><p>在貼紙上拖曳，那一層就會跟著手指轉，超過一半放開就會轉過去。拖曳背景可環視方塊，不會消耗步數。</p></li><li class="slab reveal hue-blue"><span class="num">2</span><h3>相同數字會合併</h3><p>轉動後，同一面上相鄰的相同數字會合併並翻倍。角落的地圖會展開全部六面，不會有看不到的合併。</p></li><li class="slab reveal hue-green"><span class="num">3</span><h3>顏色有加分</h3><p>兩個同色數字合併可得雙倍分數。將一整面湊成同一種顏色，還有大額獎勵。</p></li></ol>
+    </div>
+  </section>
+
+  <section id="modes" aria-labelledby="modes-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker hue-violet">8 種遊戲模式</span>
+        <h2 class="title-drop" id="modes-title">每種心情都有對應玩法</h2>
+        <p>規劃消除、和時間賽跑、跟上節奏，或單純轉動方塊。每種模式都有屬於自己的一面。</p>
+      </div>
+      <ul class="modes"><li class="mode slab hued reveal hue-gold"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6" fill="currentColor"/></svg></span><h3>2048</h3><p>滿滿的方塊只減不增：每次合併都會少一格，轉動前先想清楚。</p></li><li class="mode slab hued reveal hue-blue"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c3.2 4 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.3-6 5.5-10z"/><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.4"/></svg></span><h3>流動</h3><p>每轉一次就多一個新數字。在方塊滿出來之前達到 2048。</p></li><li class="mode slab hued reveal hue-orange"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><rect x="10" y="12.6" width="4" height="4" rx=".8" fill="currentColor"/></svg></span><h3>每日方塊</h3><p>每天一個盤面，所有人都一樣。維持連續紀錄，並用方塊展開圖分享你的成績。</p></li><li class="mode slab hued reveal hue-violet"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l8.2 4.6v9.2L12 21.2l-8.2-4.6V7.4L12 2.8z"/><path d="M3.8 7.4L12 12l8.2-4.6M12 12v9.2"/></svg></span><h3>經典</h3><p>一色一色地解開方塊，再逐步重播你的解法。</p></li><li class="mode slab hued reveal hue-violet"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M3.5 9.2h17M3.5 14.8h17M9.2 3.5v17M14.8 3.5v17"/><path d="M3.8 3.8h5.4v5.4H3.8zM14.8 3.8h5.4v5.4h-5.4zM9.2 9.2h5.6v5.6H9.2zM3.8 14.8h5.4v5.4H3.8zM14.8 14.8h5.4v5.4h-5.4z" fill="currentColor" stroke="none"/></svg></span><h3>圖案</h3><p>把打亂的方塊變成圖案：棋盤、條紋、斑點。還有每日圖案。</p></li><li class="mode slab hued reveal hue-red"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.8h5M19 6.5l1.3-1.3"/></svg></span><h3>衝刺</h3><p>只減不增的盤面，挑戰 90、180 或 300 秒倒數。</p></li><li class="mode slab hued reveal hue-orange"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4.5c4-2 7 2 11 0v8.5c-4 2-7-2-11 0"/></svg></span><h3>關卡</h3><p>4 組關卡包，共 48 道精心設計的謎題。步數越少，越能拿到三顆星。</p></li><li class="mode slab hued reveal hue-green"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12c-2-2.6-3.6-4-5.5-4a4 4 0 0 0 0 8c1.9 0 3.5-1.4 5.5-4zm0 0c2 2.6 3.6 4 5.5 4a4 4 0 0 0 0-8c-1.9 0-3.5 1.4-5.5 4z"/></svg></span><h3>無盡模式</h3><p>沒有計時，不會結束。想玩多久就玩多久。</p></li></ul>
+    </div>
+  </section>
+
+  <section id="sizes" aria-labelledby="sizes-title">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="kicker hue-orange">6 種方塊尺寸</span>
+        <h2 class="title-drop" id="sizes-title">從小方塊一路玩到巨無霸</h2>
+        <p>從 2x2 到 7x7。在不會補充的方塊上，只有 7x7 的總值足以合出真正的 2048。</p>
+      </div>
+      <ul class="sizes"><li class="size slab reveal hue-violet"><div class="face" style="--n:2" aria-hidden="true"><b style="--f:#f5f5f5"></b><b style="--f:#fdd835"></b><b style="--f:#fb8c00"></b><b style="--f:#e53935"></b></div><span class="tag">2x2</span><small>24 張貼紙</small></li><li class="size slab reveal hue-gold"><div class="face" style="--n:3" aria-hidden="true"><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#e53935"></b><b style="--f:#fdd835"></b><b style="--f:#f5f5f5"></b><b style="--f:#fdd835"></b><b style="--f:#fdd835"></b></div><span class="tag">3x3</span><small>54 張貼紙</small></li><li class="size slab reveal hue-blue"><div class="face" style="--n:4" aria-hidden="true"><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#43a047"></b><b style="--f:#fdd835"></b><b style="--f:#1e88e5"></b><b style="--f:#e53935"></b><b style="--f:#43a047"></b><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#fb8c00"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#e53935"></b><b style="--f:#f5f5f5"></b><b style="--f:#1e88e5"></b><b style="--f:#43a047"></b></div><span class="tag">4x4</span><small>96 張貼紙</small></li><li class="size slab reveal hue-red"><div class="face" style="--n:5" aria-hidden="true"><b style="--f:#f5f5f5"></b><b style="--f:#fb8c00"></b><b style="--f:#e53935"></b><b style="--f:#43a047"></b><b style="--f:#fdd835"></b><b style="--f:#fdd835"></b><b style="--f:#e53935"></b><b style="--f:#e53935"></b><b style="--f:#e53935"></b><b style="--f:#1e88e5"></b><b style="--f:#1e88e5"></b><b style="--f:#e53935"></b><b style="--f:#1e88e5"></b><b style="--f:#fdd835"></b><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#1e88e5"></b><b style="--f:#fdd835"></b><b style="--f:#1e88e5"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#43a047"></b><b style="--f:#43a047"></b><b style="--f:#f5f5f5"></b></div><span class="tag">5x5</span><small>150 張貼紙</small></li><li class="size slab reveal hue-green"><div class="face" style="--n:6" aria-hidden="true"><b style="--f:#f5f5f5"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#1e88e5"></b><b style="--f:#1e88e5"></b><b style="--f:#f5f5f5"></b><b style="--f:#fdd835"></b><b style="--f:#43a047"></b><b style="--f:#43a047"></b><b style="--f:#1e88e5"></b><b style="--f:#43a047"></b><b style="--f:#fb8c00"></b><b style="--f:#fdd835"></b><b style="--f:#43a047"></b><b style="--f:#fdd835"></b><b style="--f:#f5f5f5"></b><b style="--f:#e53935"></b><b style="--f:#fb8c00"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#e53935"></b><b style="--f:#f5f5f5"></b><b style="--f:#43a047"></b><b style="--f:#e53935"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#fdd835"></b><b style="--f:#e53935"></b><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#e53935"></b></div><span class="tag">6x6</span><small>216 張貼紙</small></li><li class="size slab reveal hue-orange"><div class="face" style="--n:7" aria-hidden="true"><b style="--f:#f5f5f5"></b><b style="--f:#fb8c00"></b><b style="--f:#fdd835"></b><b style="--f:#fb8c00"></b><b style="--f:#e53935"></b><b style="--f:#43a047"></b><b style="--f:#43a047"></b><b style="--f:#fdd835"></b><b style="--f:#fdd835"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#fdd835"></b><b style="--f:#e53935"></b><b style="--f:#e53935"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#43a047"></b><b style="--f:#fb8c00"></b><b style="--f:#43a047"></b><b style="--f:#e53935"></b><b style="--f:#e53935"></b><b style="--f:#1e88e5"></b><b style="--f:#43a047"></b><b style="--f:#f5f5f5"></b><b style="--f:#43a047"></b><b style="--f:#e53935"></b><b style="--f:#f5f5f5"></b><b style="--f:#1e88e5"></b><b style="--f:#43a047"></b><b style="--f:#43a047"></b><b style="--f:#1e88e5"></b><b style="--f:#1e88e5"></b><b style="--f:#43a047"></b><b style="--f:#fdd835"></b><b style="--f:#f5f5f5"></b><b style="--f:#fb8c00"></b><b style="--f:#43a047"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#1e88e5"></b><b style="--f:#fdd835"></b><b style="--f:#fb8c00"></b><b style="--f:#e53935"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#fdd835"></b></div><span class="tag">7x7</span><small>294 張貼紙</small></li></ul>
+    </div>
+  </section>
+
+  <section id="shapes" aria-labelledby="shapes-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker hue-red">全新形狀</span>
+        <h2 class="title-drop" id="shapes-title">方塊只是開始</h2>
+        <p>三款新謎題，可以解開，也能當 2048 來玩；還有五款特殊方塊，改變「完成」的定義。</p>
+      </div>
+      <ul class="shapes"><li class="shape slab reveal"><svg viewBox="0 0 120 112" aria-hidden="true"><defs><linearGradient id="shp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs><polygon points="60,8 8,104 112,104" fill="#0f0f18" stroke="#0f0f18" stroke-width="8" stroke-linejoin="round"/><polygon points="60.00,8.00 42.67,40.00 77.33,40.00" fill="#43a047" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="42.67,40.00 25.33,72.00 60.00,72.00" fill="#1e88e5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="42.67,40.00 60.00,72.00 77.33,40.00" fill="#f5f5f5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="77.33,40.00 60.00,72.00 94.67,72.00" fill="#e53935" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="25.33,72.00 8.00,104.00 42.67,104.00" fill="#1e88e5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="25.33,72.00 42.67,104.00 60.00,72.00" fill="#43a047" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="60.00,72.00 42.67,104.00 77.33,104.00" fill="#e53935" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="60.00,72.00 77.33,104.00 94.67,72.00" fill="#fdd835" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="94.67,72.00 77.33,104.00 112.00,104.00" fill="#fdd835" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="60,8 8,104 112,104" fill="url(#shp)"/></svg><div><h3>金字塔</h3><p>四個三角形面，每面九塊。頂角可單獨轉動，也可連同下面一層一起轉。</p></div></li><li class="shape slab reveal"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="shs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs><rect x="6" y="6" width="108" height="108" rx="8" fill="#0f0f18"/><polygon points="60.00,10.00 110.00,60.00 60.00,110.00 10.00,60.00" fill="#f5f5f5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="10.00,10.00 60.00,10.00 10.00,60.00" fill="#e53935" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="110.00,10.00 110.00,60.00 60.00,10.00" fill="#1e88e5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="110.00,110.00 60.00,110.00 110.00,60.00" fill="#fdd835" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="10.00,110.00 10.00,60.00 60.00,110.00" fill="#43a047" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><rect x="10" y="10" width="100" height="100" fill="url(#shs)"/></svg><div><h3>斜切立方</h3><p>六個面，每面五塊。轉動一個角，會帶動半個方塊一起轉。</p></div></li><li class="shape slab reveal"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="shd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs><polygon points="60.00,8.00 111.36,45.31 91.74,105.69 28.26,105.69 8.64,45.31" fill="#0f0f18" stroke="#0f0f18" stroke-width="8" stroke-linejoin="round"/><polygon points="60.00,39.32 81.57,54.99 73.33,80.35 46.67,80.35 38.43,54.99" fill="#f5f5f5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="60.00,8.00 78.49,21.43 60.00,39.32 41.51,21.43" fill="#e53935" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="78.49,21.43 92.87,31.88 81.57,54.99 60.00,39.32" fill="#1e88e5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="111.36,45.31 104.30,67.05 81.57,54.99 92.87,31.88" fill="#fdd835" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="104.30,67.05 98.80,83.95 73.33,80.35 81.57,54.99" fill="#fb8c00" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="91.74,105.69 68.89,105.69 73.33,80.35 98.80,83.95" fill="#1e88e5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="68.89,105.69 51.11,105.69 46.67,80.35 73.33,80.35" fill="#43a047" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="28.26,105.69 21.20,83.95 46.67,80.35 51.11,105.69" fill="#fb8c00" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="21.20,83.95 15.70,67.05 38.43,54.99 46.67,80.35" fill="#e53935" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="8.64,45.31 27.13,31.88 38.43,54.99 15.70,67.05" fill="#43a047" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="27.13,31.88 41.51,21.43 60.00,39.32 38.43,54.99" fill="#fdd835" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="60.00,8.00 111.36,45.31 91.74,105.69 28.26,105.69 8.64,45.31" fill="url(#shd)"/></svg><div><h3>十二面體</h3><p>十二個五邊形面，每面十一塊。每個面轉動五分之一圈。</p></div></li></ul>
+      <div class="variants slab reveal">
+        <h3>特殊方塊</h3>
+        <ul><li class="socket"><b>箭頭</b><span>每個箭頭都要和同一面的其他箭頭指向同一方向。</span></li><li class="socket"><b>圖畫</b><span>每一面都是一幅圖畫。把六幅圖畫完整拼好並擺正。</span></li><li class="socket"><b>迷宮</b><span>沒有顏色，只有路線。轉到沒有任何線路斷開為止。</span></li><li class="socket"><b>鏡面</b><span>全是銀色，每塊大小都不同。重新變回平整的方盒就完成了。</span></li><li class="socket"><b>盲解</b><span>先記住，接著顏色就會變灰。解開後，顏色會恢復。</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="learn" aria-label="內建教學 · 48 個精心設計的關卡">
+    <div class="wrap">
+      <div class="feature reveal">
+        <div class="feature-text">
+          <span class="kicker hue-green">內建教學</span>
+          <h2 class="title-drop">從沒解開過方塊？一步一步學會</h2>
+          <p>內建教學會分七個步驟帶你解開 3x3：標亮要移動的那一塊，並畫出該怎麼轉。顏色符號為每種顏色加上形狀，就算分不清顏色也能解開方塊。</p>
+        </div>
+        <div class="feature-media"><div class="phone socket"><img src="../assets/shots/zh-tw/05_tutor.webp" width="540" height="960" alt="內建教學: 從沒解開過方塊？一步一步學會" loading="lazy" decoding="async"></div></div>
+      </div>
+      <div class="feature flip reveal">
+        <div class="feature-text">
+          <span class="kicker hue-orange">48 個精心設計的關卡</span>
+          <h2 class="title-drop">每一關都藏著完美解法</h2>
+          <p>每個關卡都是固定的謎題：每次都是同一顆方塊、同樣的排列。把盤面減到只剩幾格、達到指定數字，或拿下目標分數。用越少步數完成，就能拿到三顆星。</p>
+        </div>
+        <div class="feature-media"><div class="phone socket"><img src="../assets/shots/zh-tw/07_campaign.webp" width="540" height="960" alt="48 個精心設計的關卡: 每一關都藏著完美解法" loading="lazy" decoding="async"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens" aria-labelledby="screens-title">
+    <div class="wrap">
+      <div class="gallery-head section-head reveal" style="max-width:none">
+        <div>
+          <span class="kicker hue-blue">畫面</span>
+          <h2 class="title-drop" id="screens-title">看看實際玩起來的樣子</h2>
+        </div>
+        <div class="gallery-ctrl">
+          <button class="key key--night key--icon" type="button" data-scroll="-1" aria-label="上一個"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span></button>
+          <button class="key key--night key--icon" type="button" data-scroll="1" aria-label="下一個"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span></button>
+        </div>
+      </div>
+      <ul class="shots"><li><figure><button type="button" data-full="../assets/shots/zh-tw/01_legends.webp" aria-label="轉動 × 合併: 兩大傳奇，一顆方塊"><div class="phone socket"><img src="../assets/shots/zh-tw/01_legends.webp" width="540" height="960" alt="轉動 × 合併: 兩大傳奇，一顆方塊" loading="lazy" decoding="async"></div></button><figcaption>兩大傳奇，一顆方塊</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/zh-tw/02_question.webp" aria-label="只差一轉: 1024 + 1024 = ?"><div class="phone socket"><img src="../assets/shots/zh-tw/02_question.webp" width="540" height="960" alt="只差一轉: 1024 + 1024 = ?" loading="lazy" decoding="async"></div></button><figcaption>1024 + 1024 = ?</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/zh-tw/03_shapes.webp" aria-label="全新形狀: 方塊只是開始"><div class="phone socket"><img src="../assets/shots/zh-tw/03_shapes.webp" width="540" height="960" alt="全新形狀: 方塊只是開始" loading="lazy" decoding="async"></div></button><figcaption>方塊只是開始</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/zh-tw/04_modes.webp" aria-label="8 種遊戲模式: 每種心情都有對應玩法"><div class="phone socket"><img src="../assets/shots/zh-tw/04_modes.webp" width="540" height="960" alt="8 種遊戲模式: 每種心情都有對應玩法" loading="lazy" decoding="async"></div></button><figcaption>每種心情都有對應玩法</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/zh-tw/05_tutor.webp" aria-label="內建教學: 從沒解開過方塊？一步一步學會"><div class="phone socket"><img src="../assets/shots/zh-tw/05_tutor.webp" width="540" height="960" alt="內建教學: 從沒解開過方塊？一步一步學會" loading="lazy" decoding="async"></div></button><figcaption>從沒解開過方塊？一步一步學會</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/zh-tw/06_sizes.webp" aria-label="6 種方塊尺寸: 從小方塊一路玩到巨無霸"><div class="phone socket"><img src="../assets/shots/zh-tw/06_sizes.webp" width="540" height="960" alt="6 種方塊尺寸: 從小方塊一路玩到巨無霸" loading="lazy" decoding="async"></div></button><figcaption>從小方塊一路玩到巨無霸</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/zh-tw/07_campaign.webp" aria-label="48 個精心設計的關卡: 每一關都藏著完美解法"><div class="phone socket"><img src="../assets/shots/zh-tw/07_campaign.webp" width="540" height="960" alt="48 個精心設計的關卡: 每一關都藏著完美解法" loading="lazy" decoding="async"></div></button><figcaption>每一關都藏著完美解法</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/zh-tw/08_daily.webp" aria-label="保持連續紀錄: 每天一顆新方塊，人人都一樣"><div class="phone socket"><img src="../assets/shots/zh-tw/08_daily.webp" width="540" height="960" alt="保持連續紀錄: 每天一顆新方塊，人人都一樣" loading="lazy" decoding="async"></div></button><figcaption>每天一顆新方塊，人人都一樣</figcaption></figure></li></ul>
+    </div>
+    <dialog class="lightbox" id="lightbox">
+      <img src="data:," alt="">
+      <form method="dialog"><button class="key key--night key--icon" aria-label="關閉"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span></button></form>
+    </dialog>
+  </section>
+
+  <section id="play-games" aria-labelledby="pgs-title">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="kicker hue-green">Google Play 遊戲</span>
+        <h2 class="title-drop" id="pgs-title">不論換哪支手機，進度都在</h2>
+        <p>可自由選用。若你使用 Google Play 遊戲，遊戲會自動連線。不使用也隨時都能玩。</p>
+      </div>
+      <ul class="pgs"><li class="slab hued reveal hue-gold"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21V11h8v10M3 21v-6h5M16 21v-8h5v8M2 21h20"/><path d="M12 3l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2L8.8 5.3 11 5z" fill="currentColor" stroke="none"/></svg></span><h3>排行榜</h3><p>你的最佳分數和最快解法會登上排行榜。</p></li><li class="slab hued reveal hue-violet"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3l2.5 6M16 3l-2.5 6"/><circle cx="12" cy="15" r="6"/><path d="M12 12.2l.9 1.8 2 .3-1.45 1.4.34 2-1.8-.95-1.8.95.35-2L9.1 14.3l2-.3z" fill="currentColor" stroke="none"/></svg></span><h3>成就</h3><p>在每種模式中邊玩邊解鎖成就。</p></li><li class="slab hued reveal hue-blue"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18.5h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.6 9.1 4.7 4.7 0 0 0 7 18.5z"/><path d="M12 15.5v-5M9.8 12.6L12 10.4l2.2 2.2"/></svg></span><h3>雲端存檔</h3><p>紀錄、關卡星星和每日方塊成績都會儲存到你的 Google 帳戶，換新手機也能接著玩。</p></li></ul>
+    </div>
+  </section>
+
+  <hr class="seam">
+  <section id="privacy" aria-labelledby="privacy-policy">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker hue-green">隱私權</span>
+        <p class="display glance-title">隱私權重點摘要</p>
+      </div>
+      <ul class="glance"><li class="slab hued reveal hue-green"><b><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-3.6 3.9-6 7.5-6s6.7 2.4 7.5 6M3 3l18 18"/></svg>不需帳號</b><p>無須註冊，遊戲完全可以離線遊玩。</p></li><li class="slab hued reveal hue-blue"><b><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M3 3l18 18"/></svg>沒有分析功能</b><p>不追蹤你的遊玩方式。我們不經營任何伺服器，也不會收到你的任何資料。</p></li><li class="slab hued reveal hue-gold"><b><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 15l2.2-6 2.2 6M7.7 13h3M14 9v6h1.4a3 3 0 0 0 0-6H14z"/></svg>廣告由 Google AdMob 提供</b><p>一個橫幅廣告、部分插頁式廣告，以及可自行選擇觀看的獎勵影片。AdMob 可能會使用你的廣告 ID。</p></li><li class="slab hued reveal hue-violet"><b><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8h10a4.5 4.5 0 0 1 4.4 5.4l-.8 3.8a2.3 2.3 0 0 1-4 .9L14.7 16H9.3l-1.9 2.1a2.3 2.3 0 0 1-4-.9l-.8-3.8A4.5 4.5 0 0 1 7 8z"/><path d="M8 11v3M6.5 12.5h3"/><circle cx="16" cy="11.5" r=".6" fill="currentColor"/><circle cx="17.5" cy="13.5" r=".6" fill="currentColor"/></svg>Play Games 可自由選用</b><p>只有在你使用 Google Play 遊戲 時，分數、成就和進度才會傳送給 Google。</p></li></ul>
+      <div class="policy">
+      <div class="policy-head">
+        <div>
+          <h2 class="title-drop" id="privacy-policy">隱私權政策</h2>
+          <p class="updated">最後更新: <time datetime="2026-12">2026 年 12 月（1.4.0 版）</time></p>
+        </div>
+        <a class="key key--night key--sm" href="mailto:ahmet.altun60@gmail.com"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>ahmet.altun60@gmail.com</span></a>
+      </div>
+      <nav class="toc slab" aria-label="目錄">
+        <b>目錄</b>
+        <ol><li><a href="#device">保留在您裝置上的資料</a></li><li><a href="#play-games">Google Play 遊戲（選用）</a></li><li><a href="#ads">廣告（Google AdMob）</a></li><li><a href="#other">應用程式中的其他服務</a></li><li><a href="#not">我們不做的事</a></li><li><a href="#children">兒童</a></li><li><a href="#security">安全性</a></li><li><a href="#retention">資料的保存與刪除</a></li><li><a href="#rights">您的權利與選擇</a></li><li><a href="#changes">本政策的變更</a></li><li><a href="#contact">聯絡我們</a></li></ol>
+      </nav>
+      <article class="policy-body">
+        <p class="intro">本政策說明 <strong>2048 魔術方塊：轉動與合併</strong>（以下稱「本應用程式」，Android 套件名稱 <code>com.ahmetaltun.cube2048</code>）如何處理資訊、這些資訊會傳送至何處，以及您有哪些選擇。簡而言之：您不需要帳號，本應用程式沒有任何分析功能，而身為開發者的我們不經營任何伺服器，也不會收到您的任何遊戲資料。</p>
+        <section id="device" aria-labelledby="device-h"><h3 id="device-h">保留在您裝置上的資料</h3><p>為了進行遊戲，本應用程式會在您的手機上保存下列資料：</p><ul><li><strong>設定</strong>：語言、音效、音樂、震動、顏色符號及類似的偏好設定。</li><li><strong>進行中的遊戲</strong>，讓您日後可以繼續遊玩。</li><li><strong>紀錄</strong>：最高分、最佳時間及最少步數。</li><li><strong>進度</strong>：關卡星星、每日方塊成績與連續紀錄、統計資料，以及您的遊戲歷程。</li></ul><p>紀錄儲存在 Android 的安全儲存空間中，以 AES-256 加密並以 HMAC-SHA256 簽署，因此無法遭到竄改。其他所有資料則保存在應用程式內的本機資料庫。這些資料都不會傳送給我們。</p></section>
+        <section id="play-games" aria-labelledby="play-games-h"><h3 id="play-games-h">Google Play 遊戲（選用）</h3><p>若您在裝置上使用 Google Play 遊戲，本應用程式會自動與其連線。透過 Google Play 遊戲，下列資料會傳送給 Google，並與您的 Play Games 個人資料連結：</p><ul><li><strong>排行榜</strong>：您的分數和解題時間。視您的 Play Games 個人資料設定而定，其他玩家可能會看到這些資訊。</li><li>您解鎖的<strong>成就</strong>。</li><li><strong>遊戲存檔</strong>：一份包含您的紀錄、關卡進度、每日成績及遊戲歷程的存檔，儲存在您的 Google 帳戶中，讓您能在其他裝置上接續遊玩。</li></ul><p>您的設定和進行中的遊戲不會上傳，而是保留在裝置上。Google 會依據 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>處理這些資料。您可以不使用 Google Play 遊戲 進行遊戲，也可以在 Google Play 遊戲 設定中刪除某款遊戲的資料或整個 Play Games 個人資料。</p></section>
+        <section id="ads" aria-labelledby="ads-h"><h3 id="ads-h">廣告（Google AdMob）</h3><p>本應用程式免費提供，並由 <strong>Google AdMob</strong> 的廣告支持：</p><ul><li>螢幕底部的<strong>橫幅廣告</strong>；</li><li>部分遊戲之間的<strong>插頁式廣告</strong>；</li><li>可自行選擇觀看的<strong>獎勵影片</strong>，可換取重新洗牌、提示或再一次機會。是否觀看一律由您決定。</li></ul><p>為了顯示廣告並評估成效，AdMob 可能會收集並使用您裝置的<strong>廣告 ID</strong>、IP 位址（以及據此推估的約略位置）、型號、作業系統和語言等裝置資訊，以及您與廣告的互動情形。Google 會將這些資訊用於放送廣告、限制您看到廣告的頻率、防範詐欺，並在允許的情況下提供個人化廣告。請參閱<a href="https://policies.google.com/technologies/partner-sites">Google 如何使用採用其服務的應用程式所提供的資訊</a>及 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p><p>您可以在 Android 的<strong>設定 › 隱私權 › 廣告</strong>（視裝置而定，或為<strong>設定 › Google › 廣告</strong>）中重設或刪除廣告 ID，或選擇停用個人化廣告。</p></section>
+        <section id="other" aria-labelledby="other-h"><h3 id="other-h">應用程式中的其他服務</h3><ul><li><strong>Firebase。</strong>本應用程式會啟動 Google Firebase 的核心程式庫，該程式庫本身不會收集任何分析資料。本應用程式<strong>不會</strong>使用 Firebase Analytics、Crashlytics 或任何其他會收集資料的 Firebase 服務。（<a href="https://firebase.google.com/support/privacy">Firebase 隱私權資訊</a>）</li><li><strong>評分提示。</strong>本應用程式可能會顯示 Google Play 本身的評論對話方塊。您留下的任何評分或評論均由 Google Play 處理。</li><li><strong>分享。</strong>當您選擇分享每日方塊成績時，本應用程式會將方塊圖片交給 Android 的分享選單，圖片只會傳送到您選擇的應用程式。</li><li><strong>連線檢查。</strong>本應用程式會在裝置上檢查是否有可用的網路，例如在提供獎勵影片之前。不會有任何資料傳送給我們。</li></ul></section>
+        <section id="not" aria-labelledby="not-h"><h3 id="not-h">我們不做的事</h3><ul><li>我們不會要求您提供帳號、姓名、電子郵件地址、電話號碼、聯絡人或精確位置。</li><li>我們不使用分析或當機回報工具，也不追蹤您的遊玩方式。</li><li>我們不經營任何伺服器。身為開發者的我們絕不會收到您的遊戲資料。</li><li>我們不會出售或出租任何關於您的資訊。</li></ul></section>
+        <section id="children" aria-labelledby="children-h"><h3 id="children-h">兒童</h3><p>本遊戲內容適合所有年齡層，但本應用程式並非為兒童設計，也不以兒童為對象，且未加入 Google Play 的「家庭」計畫。我們不會在知情的情況下收集未滿 13 歲，或未達其居住地數位同意年齡之兒童的個人資訊。若您認為有兒童向我們提供了個人資訊，請與我們聯絡，我們將予以刪除。</p></section>
+        <section id="security" aria-labelledby="security-h"><h3 id="security-h">安全性</h3><p>裝置上的紀錄均經過加密（AES-256）及簽署（HMAC-SHA256）。透過 AdMob 或 Google Play 遊戲 傳送給 Google 的資料，由 Google 本身的軟體經加密連線傳送。由於我們不保留您資料的任何副本，因此也不存在可能洩漏資料的我方伺服器。</p></section>
+        <section id="retention" aria-labelledby="retention-h"><h3 id="retention-h">資料的保存與刪除</h3><p>裝置上的資料會一直保留，直到您將其刪除：請前往<strong>設定 › 應用程式 › 2048 魔術方塊 › 儲存空間 › 清除資料</strong>，或解除安裝本應用程式。您的遊戲存檔、排行榜紀錄和成就會保留在 Google，直到您在 Google Play 遊戲 設定中將其刪除。廣告資料則由 Google 依其本身的政策保存。</p></section>
+        <section id="rights" aria-labelledby="rights-h"><h3 id="rights-h">您的權利與選擇</h3><p>視您的居住地而定，GDPR、UK GDPR、土耳其的 KVKK 或 CCPA 等法律賦予您查閱、更正或刪除個人資料，以及反對其使用的權利。由於我們並未持有任何關於您的個人資料，相關資料係由 Google 持有：您可以在 <a href="https://myaccount.google.com/">myaccount.google.com</a>、Google Play 遊戲 設定及裝置的廣告設定中管理這些資料。如需協助，歡迎來信，我們會盡力提供協助。</p></section>
+        <section id="changes" aria-labelledby="changes-h"><h3 id="changes-h">本政策的變更</h3><p>若本應用程式處理資訊的方式有所改變，我們會在變更生效前更新本頁面及頂端的日期。</p></section>
+        <section id="contact" aria-labelledby="contact-h"><h3 id="contact-h">聯絡我們</h3><p>對本政策或您的資料有任何疑問嗎？請寫信至 <a href="mailto:ahmet.altun60@gmail.com">ahmet.altun60@gmail.com</a>。若您來信，我們只會將您的電子郵件地址和訊息用於回覆您。</p></section>
+        <p class="note socket">本政策提供 11 種語言版本。若譯文與英文版本有所出入，以英文版本為準。</p>
+      </article>
+    </div>
+      <div class="policy-foot"><a class="key key--night key--sm" href="../zh-tw/privacy/"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.5"/></svg>以獨立頁面開啟</span></a></div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="../zh-tw/"><img src="../assets/img/icon-160.webp" width="40" height="40" alt=""><b>2048 魔術方塊：轉動與合併</b></a>
+      <p class="tag">轉動 × 合併</p>
+      <a class="key key--sm" href="https://play.google.com/store/apps/details?id=com.ahmetaltun.cube2048&amp;hl=zh-TW" rel="noopener"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor" stroke="none"/></svg>前往 Google Play 下載</span></a>
+    </div>
+    <div>
+      <h2>聯絡我們</h2>
+      <ul>
+        <li><a href="../zh-tw/privacy/">隱私權政策</a></li>
+        <li><a href="mailto:ahmet.altun60@gmail.com">ahmet.altun60@gmail.com</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.ahmetaltun.cube2048&amp;hl=zh-TW" rel="noopener">Google Play</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>語言</h2>
+      <ul class="langs"><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../pt/" hreflang="pt-PT" lang="pt-PT" data-lang="pt">Português</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="../ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../zh-tw/" hreflang="zh-Hant-TW" lang="zh-Hant-TW" data-lang="zh-tw">繁體中文</a></li></ul>
+    </div>
+    <div class="legal">
+      <p>© 2026 2048 魔術方塊：轉動與合併. 版權所有。</p>
+      <p>Google Play 和 Google Play 遊戲 是 Google LLC 的商標。</p>
+    </div>
+  </div>
+</footer>
+<script type="application/json" id="lang-data">{"current":"zh-tw","langs":{"en":{"lang":"en","dir":"ltr","native":"English","suggest":"This page is available in English.","switch":"Show in English","close":"Close","href":"../"},"tr":{"lang":"tr","dir":"ltr","native":"Türkçe","suggest":"Bu sayfa Türkçe olarak da var.","switch":"Türkçe göster","close":"Kapat","href":"../tr/"},"de":{"lang":"de","dir":"ltr","native":"Deutsch","suggest":"Diese Seite gibt es auch auf Deutsch.","switch":"Auf Deutsch anzeigen","close":"Schließen","href":"../de/"},"es":{"lang":"es","dir":"ltr","native":"Español","suggest":"Esta página también está disponible en español.","switch":"Ver en español","close":"Cerrar","href":"../es/"},"fr":{"lang":"fr","dir":"ltr","native":"Français","suggest":"Cette page existe aussi en français.","switch":"Afficher en français","close":"Fermer","href":"../fr/"},"pt":{"lang":"pt-PT","dir":"ltr","native":"Português","suggest":"Esta página também está disponível em português.","switch":"Ver em português","close":"Fechar","href":"../pt/"},"ru":{"lang":"ru","dir":"ltr","native":"Русский","suggest":"Эта страница есть и на русском.","switch":"Показать на русском","close":"Закрыть","href":"../ru/"},"ar":{"lang":"ar","dir":"rtl","native":"العربية","suggest":"هذه الصفحة متاحة أيضًا باللغة العربية.","switch":"العرض بالعربية","close":"إغلاق","href":"../ar/"},"ja":{"lang":"ja","dir":"ltr","native":"日本語","suggest":"このページは日本語でもご覧いただけます。","switch":"日本語で表示","close":"閉じる","href":"../ja/"},"ko":{"lang":"ko","dir":"ltr","native":"한국어","suggest":"이 페이지는 한국어로도 볼 수 있습니다.","switch":"한국어로 보기","close":"닫기","href":"../ko/"},"zh-tw":{"lang":"zh-Hant-TW","dir":"ltr","native":"繁體中文","suggest":"此頁面也提供繁體中文版本。","switch":"以繁體中文顯示","close":"關閉","href":"../zh-tw/"}}}</script>
+<script src="../assets/site.js?v=140-tpja8p" defer></script>
+</body>
+</html>

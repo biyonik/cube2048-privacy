@@ -1,0 +1,199 @@
+{
+  "code": "zh-tw",
+  "htmlLang": "zh-Hant-TW",
+  "playLang": "zh-TW",
+  "dir": "ltr",
+  "native": "繁體中文",
+  "captionKey": "zh",
+  "shotDir": "zh-TW",
+  "appName": "2048 魔術方塊：轉動與合併",
+  "meta": {
+    "title": "2048 魔術方塊：轉動與合併 · 在魔術方塊上玩 2048",
+    "description": "在魔術方塊上玩 2048。轉動一層，合併相同數字。8 種模式、6 種尺寸、3 種新形狀、48 個關卡，還有每日方塊。Android 免費下載，離線也能玩。",
+    "privacyTitle": "隱私權政策 · 2048 魔術方塊：轉動與合併",
+    "privacyDescription": "2048 魔術方塊：轉動與合併如何處理資訊：不需帳號、沒有分析功能、廣告由 Google AdMob 提供、Google Play 遊戲 可自由選用。"
+  },
+  "ui": {
+    "skip": "跳至主要內容",
+    "navHow": "玩法",
+    "navModes": "模式",
+    "navShapes": "形狀",
+    "navScreens": "畫面",
+    "navPrivacy": "隱私權",
+    "language": "語言",
+    "getIt": "前往 Google Play 下載",
+    "getItShort": "Google Play",
+    "home": "首頁",
+    "backHome": "返回遊戲頁面",
+    "toTop": "回到頂端",
+    "contents": "目錄",
+    "prev": "上一個",
+    "next": "下一個",
+    "langSuggest": "此頁面也提供繁體中文版本。",
+    "langSwitch": "以繁體中文顯示",
+    "close": "關閉",
+    "notFoundTitle": "這個頁面被轉到看不見的地方了",
+    "notFoundText": "找不到你要的頁面。遊戲和隱私權政策只要輕觸一下就能前往。"
+  },
+  "hero": {
+    "lede": "在魔術方塊上玩 2048。不是滑動的格子盤，而是一顆要轉動的方塊。",
+    "sub": "拖曳一層，讓相同數字在同一面上排在一起，看著它們合併。顏色會跟著數字一起移動，就像真正的魔術方塊。",
+    "facts": ["免費", "離線也能玩", "不需帳號", "11 種語言"],
+    "cubeHint": "拖曳即可環視方塊",
+    "cubeLabel": "一顆 3x3 數字方塊的動畫，不時轉動其中一層"
+  },
+  "how": {
+    "kicker": "玩法",
+    "title": "三條規則，轉個不停。",
+    "steps": [
+      {
+        "title": "轉動一層",
+        "text": "在貼紙上拖曳，那一層就會跟著手指轉，超過一半放開就會轉過去。拖曳背景可環視方塊，不會消耗步數。"
+      },
+      {
+        "title": "相同數字會合併",
+        "text": "轉動後，同一面上相鄰的相同數字會合併並翻倍。角落的地圖會展開全部六面，不會有看不到的合併。"
+      },
+      {
+        "title": "顏色有加分",
+        "text": "兩個同色數字合併可得雙倍分數。將一整面湊成同一種顏色，還有大額獎勵。"
+      }
+    ]
+  },
+  "modes": {
+    "lede": "規劃消除、和時間賽跑、跟上節奏，或單純轉動方塊。每種模式都有屬於自己的一面。",
+    "items": {
+      "puzzle2048": { "name": "2048", "text": "滿滿的方塊只減不增：每次合併都會少一格，轉動前先想清楚。" },
+      "flow": { "name": "流動", "text": "每轉一次就多一個新數字。在方塊滿出來之前達到 2048。" },
+      "daily": { "name": "每日方塊", "text": "每天一個盤面，所有人都一樣。維持連續紀錄，並用方塊展開圖分享你的成績。" },
+      "classic": { "name": "經典", "text": "一色一色地解開方塊，再逐步重播你的解法。" },
+      "pattern": { "name": "圖案", "text": "把打亂的方塊變成圖案：棋盤、條紋、斑點。還有每日圖案。" },
+      "sprint": { "name": "衝刺", "text": "只減不增的盤面，挑戰 90、180 或 300 秒倒數。" },
+      "campaign": { "name": "關卡", "text": "4 組關卡包，共 48 道精心設計的謎題。步數越少，越能拿到三顆星。" },
+      "zen": { "name": "無盡模式", "text": "沒有計時，不會結束。想玩多久就玩多久。" }
+    }
+  },
+  "sizes": {
+    "text": "從 2x2 到 7x7。在不會補充的方塊上，只有 7x7 的總值足以合出真正的 2048。",
+    "stickers": "{n} 張貼紙"
+  },
+  "shapes": {
+    "text": "三款新謎題，可以解開，也能當 2048 來玩；還有五款特殊方塊，改變「完成」的定義。",
+    "items": [
+      { "name": "金字塔", "text": "四個三角形面，每面九塊。頂角可單獨轉動，也可連同下面一層一起轉。" },
+      { "name": "斜切立方", "text": "六個面，每面五塊。轉動一個角，會帶動半個方塊一起轉。" },
+      { "name": "十二面體", "text": "十二個五邊形面，每面十一塊。每個面轉動五分之一圈。" }
+    ],
+    "cubesTitle": "特殊方塊",
+    "cubes": [
+      { "name": "箭頭", "text": "每個箭頭都要和同一面的其他箭頭指向同一方向。" },
+      { "name": "圖畫", "text": "每一面都是一幅圖畫。把六幅圖畫完整拼好並擺正。" },
+      { "name": "迷宮", "text": "沒有顏色，只有路線。轉到沒有任何線路斷開為止。" },
+      { "name": "鏡面", "text": "全是銀色，每塊大小都不同。重新變回平整的方盒就完成了。" },
+      { "name": "盲解", "text": "先記住，接著顏色就會變灰。解開後，顏色會恢復。" }
+    ]
+  },
+  "tutor": {
+    "text": "內建教學會分七個步驟帶你解開 3x3：標亮要移動的那一塊，並畫出該怎麼轉。顏色符號為每種顏色加上形狀，就算分不清顏色也能解開方塊。"
+  },
+  "campaign": {
+    "text": "每個關卡都是固定的謎題：每次都是同一顆方塊、同樣的排列。把盤面減到只剩幾格、達到指定數字，或拿下目標分數。用越少步數完成，就能拿到三顆星。"
+  },
+  "screens": {
+    "kicker": "畫面",
+    "title": "看看實際玩起來的樣子"
+  },
+  "games": {
+    "kicker": "Google Play 遊戲",
+    "title": "不論換哪支手機，進度都在",
+    "text": "可自由選用。若你使用 Google Play 遊戲，遊戲會自動連線。不使用也隨時都能玩。",
+    "items": [
+      { "title": "排行榜", "text": "你的最佳分數和最快解法會登上排行榜。" },
+      { "title": "成就", "text": "在每種模式中邊玩邊解鎖成就。" },
+      { "title": "雲端存檔", "text": "紀錄、關卡星星和每日方塊成績都會儲存到你的 Google 帳戶，換新手機也能接著玩。" }
+    ]
+  },
+  "glance": {
+    "kicker": "隱私權",
+    "title": "隱私權重點摘要",
+    "items": [
+      { "title": "不需帳號", "text": "無須註冊，遊戲完全可以離線遊玩。" },
+      { "title": "沒有分析功能", "text": "不追蹤你的遊玩方式。我們不經營任何伺服器，也不會收到你的任何資料。" },
+      { "title": "廣告由 Google AdMob 提供", "text": "一個橫幅廣告、部分插頁式廣告，以及可自行選擇觀看的獎勵影片。AdMob 可能會使用你的廣告 ID。" },
+      { "title": "Play Games 可自由選用", "text": "只有在你使用 Google Play 遊戲 時，分數、成就和進度才會傳送給 Google。" }
+    ],
+    "full": "閱讀完整隱私權政策",
+    "standalone": "以獨立頁面開啟"
+  },
+  "policy": {
+    "title": "隱私權政策",
+    "updatedLabel": "最後更新",
+    "updated": "2026 年 12 月（1.4.0 版）",
+    "intro": "本政策說明 <strong>2048 魔術方塊：轉動與合併</strong>（以下稱「本應用程式」，Android 套件名稱 <code>com.ahmetaltun.cube2048</code>）如何處理資訊、這些資訊會傳送至何處，以及您有哪些選擇。簡而言之：您不需要帳號，本應用程式沒有任何分析功能，而身為開發者的我們不經營任何伺服器，也不會收到您的任何遊戲資料。",
+    "translationNote": "本政策提供 11 種語言版本。若譯文與英文版本有所出入，以英文版本為準。",
+    "sections": [
+      {
+        "id": "device",
+        "title": "保留在您裝置上的資料",
+        "html": "<p>為了進行遊戲，本應用程式會在您的手機上保存下列資料：</p><ul><li><strong>設定</strong>：語言、音效、音樂、震動、顏色符號及類似的偏好設定。</li><li><strong>進行中的遊戲</strong>，讓您日後可以繼續遊玩。</li><li><strong>紀錄</strong>：最高分、最佳時間及最少步數。</li><li><strong>進度</strong>：關卡星星、每日方塊成績與連續紀錄、統計資料，以及您的遊戲歷程。</li></ul><p>紀錄儲存在 Android 的安全儲存空間中，以 AES-256 加密並以 HMAC-SHA256 簽署，因此無法遭到竄改。其他所有資料則保存在應用程式內的本機資料庫。這些資料都不會傳送給我們。</p>"
+      },
+      {
+        "id": "play-games",
+        "title": "Google Play 遊戲（選用）",
+        "html": "<p>若您在裝置上使用 Google Play 遊戲，本應用程式會自動與其連線。透過 Google Play 遊戲，下列資料會傳送給 Google，並與您的 Play Games 個人資料連結：</p><ul><li><strong>排行榜</strong>：您的分數和解題時間。視您的 Play Games 個人資料設定而定，其他玩家可能會看到這些資訊。</li><li>您解鎖的<strong>成就</strong>。</li><li><strong>遊戲存檔</strong>：一份包含您的紀錄、關卡進度、每日成績及遊戲歷程的存檔，儲存在您的 Google 帳戶中，讓您能在其他裝置上接續遊玩。</li></ul><p>您的設定和進行中的遊戲不會上傳，而是保留在裝置上。Google 會依據 <a href=\"https://policies.google.com/privacy\">Google 隱私權政策</a>處理這些資料。您可以不使用 Google Play 遊戲 進行遊戲，也可以在 Google Play 遊戲 設定中刪除某款遊戲的資料或整個 Play Games 個人資料。</p>"
+      },
+      {
+        "id": "ads",
+        "title": "廣告（Google AdMob）",
+        "html": "<p>本應用程式免費提供，並由 <strong>Google AdMob</strong> 的廣告支持：</p><ul><li>螢幕底部的<strong>橫幅廣告</strong>；</li><li>部分遊戲之間的<strong>插頁式廣告</strong>；</li><li>可自行選擇觀看的<strong>獎勵影片</strong>，可換取重新洗牌、提示或再一次機會。是否觀看一律由您決定。</li></ul><p>為了顯示廣告並評估成效，AdMob 可能會收集並使用您裝置的<strong>廣告 ID</strong>、IP 位址（以及據此推估的約略位置）、型號、作業系統和語言等裝置資訊，以及您與廣告的互動情形。Google 會將這些資訊用於放送廣告、限制您看到廣告的頻率、防範詐欺，並在允許的情況下提供個人化廣告。請參閱<a href=\"https://policies.google.com/technologies/partner-sites\">Google 如何使用採用其服務的應用程式所提供的資訊</a>及 <a href=\"https://policies.google.com/privacy\">Google 隱私權政策</a>。</p><p>您可以在 Android 的<strong>設定 › 隱私權 › 廣告</strong>（視裝置而定，或為<strong>設定 › Google › 廣告</strong>）中重設或刪除廣告 ID，或選擇停用個人化廣告。</p>"
+      },
+      {
+        "id": "other",
+        "title": "應用程式中的其他服務",
+        "html": "<ul><li><strong>Firebase。</strong>本應用程式會啟動 Google Firebase 的核心程式庫，該程式庫本身不會收集任何分析資料。本應用程式<strong>不會</strong>使用 Firebase Analytics、Crashlytics 或任何其他會收集資料的 Firebase 服務。（<a href=\"https://firebase.google.com/support/privacy\">Firebase 隱私權資訊</a>）</li><li><strong>評分提示。</strong>本應用程式可能會顯示 Google Play 本身的評論對話方塊。您留下的任何評分或評論均由 Google Play 處理。</li><li><strong>分享。</strong>當您選擇分享每日方塊成績時，本應用程式會將方塊圖片交給 Android 的分享選單，圖片只會傳送到您選擇的應用程式。</li><li><strong>連線檢查。</strong>本應用程式會在裝置上檢查是否有可用的網路，例如在提供獎勵影片之前。不會有任何資料傳送給我們。</li></ul>"
+      },
+      {
+        "id": "not",
+        "title": "我們不做的事",
+        "html": "<ul><li>我們不會要求您提供帳號、姓名、電子郵件地址、電話號碼、聯絡人或精確位置。</li><li>我們不使用分析或當機回報工具，也不追蹤您的遊玩方式。</li><li>我們不經營任何伺服器。身為開發者的我們絕不會收到您的遊戲資料。</li><li>我們不會出售或出租任何關於您的資訊。</li></ul>"
+      },
+      {
+        "id": "children",
+        "title": "兒童",
+        "html": "<p>本遊戲內容適合所有年齡層，但本應用程式並非為兒童設計，也不以兒童為對象，且未加入 Google Play 的「家庭」計畫。我們不會在知情的情況下收集未滿 13 歲，或未達其居住地數位同意年齡之兒童的個人資訊。若您認為有兒童向我們提供了個人資訊，請與我們聯絡，我們將予以刪除。</p>"
+      },
+      {
+        "id": "security",
+        "title": "安全性",
+        "html": "<p>裝置上的紀錄均經過加密（AES-256）及簽署（HMAC-SHA256）。透過 AdMob 或 Google Play 遊戲 傳送給 Google 的資料，由 Google 本身的軟體經加密連線傳送。由於我們不保留您資料的任何副本，因此也不存在可能洩漏資料的我方伺服器。</p>"
+      },
+      {
+        "id": "retention",
+        "title": "資料的保存與刪除",
+        "html": "<p>裝置上的資料會一直保留，直到您將其刪除：請前往<strong>設定 › 應用程式 › 2048 魔術方塊 › 儲存空間 › 清除資料</strong>，或解除安裝本應用程式。您的遊戲存檔、排行榜紀錄和成就會保留在 Google，直到您在 Google Play 遊戲 設定中將其刪除。廣告資料則由 Google 依其本身的政策保存。</p>"
+      },
+      {
+        "id": "rights",
+        "title": "您的權利與選擇",
+        "html": "<p>視您的居住地而定，GDPR、UK GDPR、土耳其的 KVKK 或 CCPA 等法律賦予您查閱、更正或刪除個人資料，以及反對其使用的權利。由於我們並未持有任何關於您的個人資料，相關資料係由 Google 持有：您可以在 <a href=\"https://myaccount.google.com/\">myaccount.google.com</a>、Google Play 遊戲 設定及裝置的廣告設定中管理這些資料。如需協助，歡迎來信，我們會盡力提供協助。</p>"
+      },
+      {
+        "id": "changes",
+        "title": "本政策的變更",
+        "html": "<p>若本應用程式處理資訊的方式有所改變，我們會在變更生效前更新本頁面及頂端的日期。</p>"
+      },
+      {
+        "id": "contact",
+        "title": "聯絡我們",
+        "html": "<p>對本政策或您的資料有任何疑問嗎？請寫信至 <a href=\"mailto:{email}\">{email}</a>。若您來信，我們只會將您的電子郵件地址和訊息用於回覆您。</p>"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "轉動 × 合併",
+    "contact": "聯絡我們",
+    "privacy": "隱私權政策",
+    "rights": "版權所有。",
+    "google": "Google Play 和 Google Play 遊戲 是 Google LLC 的商標。"
+  }
+}

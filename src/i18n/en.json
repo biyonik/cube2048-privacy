@@ -1,0 +1,199 @@
+{
+  "code": "en",
+  "htmlLang": "en",
+  "playLang": "en",
+  "dir": "ltr",
+  "native": "English",
+  "captionKey": "en",
+  "shotDir": "en-US",
+  "appName": "2048 Cube: Twist & Merge",
+  "meta": {
+    "title": "2048 Cube: Twist & Merge · 2048 on a puzzle cube",
+    "description": "2048 on a puzzle cube. Twist a layer, merge equal numbers. 8 modes, 6 cube sizes, 3 new shapes, 48 levels and a daily cube. Free on Android, plays offline.",
+    "privacyTitle": "Privacy Policy · 2048 Cube: Twist & Merge",
+    "privacyDescription": "What 2048 Cube: Twist & Merge does with information: no account, no analytics, ads by Google AdMob, optional Google Play Games."
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "navHow": "How it plays",
+    "navModes": "Modes",
+    "navShapes": "Shapes",
+    "navScreens": "Screens",
+    "navPrivacy": "Privacy",
+    "language": "Language",
+    "getIt": "Get it on Google Play",
+    "getItShort": "Google Play",
+    "home": "Home",
+    "backHome": "Back to the game page",
+    "toTop": "Back to top",
+    "contents": "Contents",
+    "prev": "Previous",
+    "next": "Next",
+    "langSuggest": "This page is available in English.",
+    "langSwitch": "Show in English",
+    "close": "Close",
+    "notFoundTitle": "This page twisted out of sight",
+    "notFoundText": "The page you were looking for isn't here. The game and the privacy policy are one tap away."
+  },
+  "hero": {
+    "lede": "2048 on a puzzle cube. Not a grid you swipe: a cube you turn.",
+    "sub": "Drag a layer, line up equal numbers on the same face and watch them merge. The colours move with the numbers, just like on a real cube.",
+    "facts": ["Free", "Plays offline", "No account", "11 languages"],
+    "cubeHint": "Drag to look around the cube",
+    "cubeLabel": "An animated 3x3 number cube, turning a layer now and then"
+  },
+  "how": {
+    "kicker": "How it plays",
+    "title": "Three rules. Endless twists.",
+    "steps": [
+      {
+        "title": "Twist a layer",
+        "text": "Drag across a sticker and its layer follows your finger. Let go past halfway and it turns. Drag the background to look around: that costs no move."
+      },
+      {
+        "title": "Equal numbers merge",
+        "text": "After a twist, equal numbers that end up side by side on the same face merge and double. The map in the corner unfolds all six faces, so nothing merges out of sight."
+      },
+      {
+        "title": "Colours pay",
+        "text": "Two tiles of the same colour merge for double points. Complete a whole face in one colour for a big bonus."
+      }
+    ]
+  },
+  "modes": {
+    "lede": "Plan a drain, race a clock, ride a flow or just turn the cube. Every mode lives on a face of its own.",
+    "items": {
+      "puzzle2048": { "name": "2048", "text": "A full cube that only drains: every merge is one tile fewer, so plan before you twist." },
+      "flow": { "name": "Flow", "text": "A new tile after every twist. Reach 2048 before the cube overflows." },
+      "daily": { "name": "Daily Cube", "text": "One board for everyone, every day. Keep your streak and share your result as a picture of the unfolded cube." },
+      "classic": { "name": "Classic", "text": "Solve the cube colour by colour, then watch your solve replayed move by move." },
+      "pattern": { "name": "Pattern", "text": "Turn the scramble into a picture: checkerboard, stripes, spots. With a pattern of the day." },
+      "sprint": { "name": "Sprint", "text": "The draining board against a 90, 180 or 300 second countdown." },
+      "campaign": { "name": "Campaign", "text": "48 hand-made puzzles across four packs. Three stars for few moves." },
+      "zen": { "name": "Endless", "text": "No timer, no game over. Play as long as you like." }
+    }
+  },
+  "sizes": {
+    "text": "From 2x2 to 7x7. On a cube that never refills, only the 7x7 holds enough value to make a real 2048 tile.",
+    "stickers": "{n} stickers"
+  },
+  "shapes": {
+    "text": "Three new puzzles to solve, or to play as 2048, and five special cubes that change what solved means.",
+    "items": [
+      { "name": "Pyramid", "text": "Four triangle faces of nine. A tip turns on its own, or with the layer under it." },
+      { "name": "Skewed Cube", "text": "Six faces of five. A corner turns half the cube with it." },
+      { "name": "Dodecahedron", "text": "Twelve pentagon faces of eleven. A face turns a fifth of the way round." }
+    ],
+    "cubesTitle": "Special cubes",
+    "cubes": [
+      { "name": "Arrows", "text": "Every arrow must point the same way as the rest of its face." },
+      { "name": "Picture", "text": "Every face is a picture. Rebuild all six, whole and upright." },
+      { "name": "Maze", "text": "No colours, only track. Turn until no line ends loose." },
+      { "name": "Mirror", "text": "All silver, every piece its own size. Done when it is a flat box again." },
+      { "name": "Blind", "text": "Memorise it, then the colours go grey. Solved, they come back." }
+    ]
+  },
+  "tutor": {
+    "text": "A built-in tutor walks you through a 3x3 solve in seven steps: it lights the piece to move and draws the turn to make. Colour symbols put a shape on every colour, so the cube can be solved without telling colours apart."
+  },
+  "campaign": {
+    "text": "Every level is a fixed puzzle: the same cube, dealt the same way, every time. Drain the board to a handful of tiles, reach a number or hit a score. Three stars for finishing in few moves."
+  },
+  "screens": {
+    "kicker": "Screens",
+    "title": "See it in motion"
+  },
+  "games": {
+    "kicker": "Google Play Games",
+    "title": "Your progress, on every phone",
+    "text": "Optional. If you use Google Play Games, the game connects to it on its own. You can always play without it.",
+    "items": [
+      { "title": "Leaderboards", "text": "Your best scores and fastest solves go up on its leaderboards." },
+      { "title": "Achievements", "text": "Earn achievements as you play, across every mode." },
+      { "title": "Cloud save", "text": "Records, campaign stars and daily results are saved to your Google account, so a new phone picks up where you left off." }
+    ]
+  },
+  "glance": {
+    "kicker": "Privacy",
+    "title": "Privacy at a glance",
+    "items": [
+      { "title": "No account", "text": "Nothing to sign up for. The game plays entirely offline." },
+      { "title": "No analytics", "text": "No tracking of how you play. We run no servers and receive none of your data." },
+      { "title": "Ads by Google AdMob", "text": "A banner, some interstitials and optional rewarded videos. AdMob may use your advertising ID." },
+      { "title": "Play Games is optional", "text": "Scores, achievements and progress go to Google only if you use Google Play Games." }
+    ],
+    "full": "Read the full privacy policy",
+    "standalone": "Open as a separate page"
+  },
+  "policy": {
+    "title": "Privacy Policy",
+    "updatedLabel": "Last updated",
+    "updated": "December 2026 (version 1.4.0)",
+    "intro": "This policy explains what <strong>2048 Cube: Twist &amp; Merge</strong> (the “app”, Android package <code>com.ahmetaltun.cube2048</code>) does with information, where that information goes, and what choices you have. In short: you don’t need an account, the app has no analytics, and we, the developer, run no servers and receive none of your game data.",
+    "translationNote": "This policy is available in 11 languages. If a translation differs from the English text, the English text applies.",
+    "sections": [
+      {
+        "id": "device",
+        "title": "Data that stays on your device",
+        "html": "<p>To play, the app keeps the following on your phone:</p><ul><li><strong>Settings</strong>: language, sound, music, vibration, colour symbols and similar preferences.</li><li><strong>The game in progress</strong>, so you can continue a run later.</li><li><strong>Records</strong>: high scores, best times and fewest moves.</li><li><strong>Progress</strong>: campaign stars, daily cube results and streak, statistics and your game history.</li></ul><p>Records are stored in Android’s secure storage, encrypted with AES-256 and signed with HMAC-SHA256 so they can’t be altered. Everything else is kept in a local database inside the app. None of this is sent to us.</p>"
+      },
+      {
+        "id": "play-games",
+        "title": "Google Play Games (optional)",
+        "html": "<p>If you use Google Play Games on your device, the app connects to it automatically. Through it, the following goes to Google and is linked to your Play Games profile:</p><ul><li><strong>Leaderboards</strong>: your scores and solve times. Other players may see them, depending on your Play Games profile settings.</li><li><strong>Achievements</strong> you unlock.</li><li><strong>Saved Games</strong>: one save holding your records, campaign progress, daily results and game history, stored in your Google account so another device can continue where you left off.</li></ul><p>Your settings and the game in progress are not uploaded; they stay on the device. Google handles this data under the <a href=\"https://policies.google.com/privacy\">Google Privacy Policy</a>. You can play without Google Play Games, and you can delete a game’s data or your whole Play Games profile in your Google Play Games settings.</p>"
+      },
+      {
+        "id": "ads",
+        "title": "Advertising (Google AdMob)",
+        "html": "<p>The app is free and supported by ads from <strong>Google AdMob</strong>:</p><ul><li>a <strong>banner</strong> at the bottom of the screen,</li><li>an <strong>interstitial</strong> between some games,</li><li>optional <strong>rewarded videos</strong> that can grant a reshuffle, a hint or a second chance. These are always your choice.</li></ul><p>To show and measure ads, AdMob may collect and use your device’s <strong>advertising ID</strong>, your IP address (and the approximate location derived from it), device details such as model, operating system and language, and how you interact with ads. Google uses this to deliver ads, limit how often you see them, prevent fraud and, where allowed, personalise ads. See <a href=\"https://policies.google.com/technologies/partner-sites\">how Google uses information from apps that use its services</a> and the <a href=\"https://policies.google.com/privacy\">Google Privacy Policy</a>.</p><p>You can reset or delete your advertising ID, or opt out of personalised ads, in your Android settings under <strong>Settings › Privacy › Ads</strong> (or <strong>Settings › Google › Ads</strong>, depending on the device).</p>"
+      },
+      {
+        "id": "other",
+        "title": "Other services in the app",
+        "html": "<ul><li><strong>Firebase.</strong> The app starts Google Firebase’s core library, which on its own collects no analytics. The app does <strong>not</strong> use Firebase Analytics, Crashlytics or any other Firebase service that collects data. (<a href=\"https://firebase.google.com/support/privacy\">Firebase privacy information</a>)</li><li><strong>Rating prompt.</strong> The app may show Google Play’s own review dialog. Any rating or review you leave is handled by Google Play.</li><li><strong>Sharing.</strong> When you choose to share a daily cube result, the app hands a picture of the cube to Android’s share sheet. It goes only to the app you pick.</li><li><strong>Connection check.</strong> The app checks on the device whether a network is available, for example before offering a rewarded video. Nothing is sent to us.</li></ul>"
+      },
+      {
+        "id": "not",
+        "title": "What we don’t do",
+        "html": "<ul><li>We don’t ask for an account, your name, email address, phone number, contacts or precise location.</li><li>We don’t use analytics or crash-reporting tools, and we don’t track how you play.</li><li>We run no servers. We, the developer, never receive your game data.</li><li>We don’t sell or rent any information about you.</li></ul>"
+      },
+      {
+        "id": "children",
+        "title": "Children",
+        "html": "<p>The game’s content is suitable for all ages, but the app is not designed for or directed at children, and it is not part of Google Play’s Families programme. We don’t knowingly collect personal information from children under 13, or under the age of digital consent where they live. If you believe a child has given us personal information, contact us and we will delete it.</p>"
+      },
+      {
+        "id": "security",
+        "title": "Security",
+        "html": "<p>Records on the device are encrypted (AES-256) and signed (HMAC-SHA256). Data that goes to Google through AdMob or Google Play Games is sent over encrypted connections by Google’s own software. Because we keep no copy of your data, there is no server of ours that could leak it.</p>"
+      },
+      {
+        "id": "retention",
+        "title": "Keeping and deleting data",
+        "html": "<p>Data on the device stays until you delete it: <strong>Settings › Apps › 2048 Cube › Storage › Clear data</strong>, or uninstall the app. Your Saved Games, leaderboard entries and achievements stay with Google until you delete them in your Google Play Games settings. Advertising data is kept by Google according to its own policies.</p>"
+      },
+      {
+        "id": "rights",
+        "title": "Your rights and choices",
+        "html": "<p>Depending on where you live, laws such as the GDPR, the UK GDPR, Türkiye’s KVKK or the CCPA give you rights to access, correct or delete your personal data and to object to its use. Since we hold no personal data about you, the data in question is held by Google: you can manage it at <a href=\"https://myaccount.google.com/\">myaccount.google.com</a>, in your Google Play Games settings and in your device’s ad settings. If you need help, write to us and we will do what we can.</p>"
+      },
+      {
+        "id": "changes",
+        "title": "Changes to this policy",
+        "html": "<p>If the app starts handling information differently, we will update this page and the date at the top before the change reaches you.</p>"
+      },
+      {
+        "id": "contact",
+        "title": "Contact",
+        "html": "<p>Questions about this policy or about your data? Write to <a href=\"mailto:{email}\">{email}</a>. If you write to us, we use your email address and message only to answer you.</p>"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Twist × Merge",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "rights": "All rights reserved.",
+    "google": "Google Play and Google Play Games are trademarks of Google LLC."
+  }
+}

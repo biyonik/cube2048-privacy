@@ -1,0 +1,199 @@
+{
+  "code": "es",
+  "htmlLang": "es",
+  "playLang": "es",
+  "dir": "ltr",
+  "native": "Español",
+  "captionKey": "es",
+  "shotDir": "es-ES",
+  "appName": "2048 Cubo Ingenio",
+  "meta": {
+    "title": "2048 Cubo Ingenio · 2048 en un cubo mágico",
+    "description": "2048 en un cubo mágico. Gira una capa y fusiona números iguales. 8 modos, 6 tamaños, 3 formas nuevas, 48 niveles y un cubo diario. Gratis y sin conexión.",
+    "privacyTitle": "Política de privacidad · 2048 Cubo Ingenio",
+    "privacyDescription": "Qué hace 2048 Cubo Ingenio con la información: sin cuenta, sin analíticas, anuncios de Google AdMob y Google Play Juegos opcional."
+  },
+  "ui": {
+    "skip": "Saltar al contenido",
+    "navHow": "Cómo se juega",
+    "navModes": "Modos",
+    "navShapes": "Formas",
+    "navScreens": "Capturas",
+    "navPrivacy": "Privacidad",
+    "language": "Idioma",
+    "getIt": "Disponible en Google Play",
+    "getItShort": "Google Play",
+    "home": "Inicio",
+    "backHome": "Volver a la página del juego",
+    "toTop": "Volver arriba",
+    "contents": "Índice",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "langSuggest": "Esta página también está disponible en español.",
+    "langSwitch": "Ver en español",
+    "close": "Cerrar",
+    "notFoundTitle": "Esta página se ha perdido en un giro",
+    "notFoundText": "La página que buscas no está aquí. El juego y la política de privacidad están a un toque."
+  },
+  "hero": {
+    "lede": "2048 en un cubo mágico. No es una cuadrícula que deslizas: es un cubo que giras.",
+    "sub": "Arrastra una capa, junta números iguales en la misma cara y míralos fusionarse. Los colores se mueven con los números, como en un cubo de verdad.",
+    "facts": ["Gratis", "Sin conexión", "Sin cuenta", "11 idiomas"],
+    "cubeHint": "Arrastra para ver el cubo por todos lados",
+    "cubeLabel": "Un cubo de números 3x3 animado que gira una capa de vez en cuando"
+  },
+  "how": {
+    "kicker": "Cómo se juega",
+    "title": "Tres reglas. Giros sin fin.",
+    "steps": [
+      {
+        "title": "Gira una capa",
+        "text": "Arrastra sobre una casilla y su capa sigue tu dedo. Suéltala pasada la mitad y gira. Arrastra el fondo para mirar alrededor: no gasta movimientos."
+      },
+      {
+        "title": "Los números iguales se fusionan",
+        "text": "Tras un giro, los números iguales que quedan juntos en la misma cara se fusionan y se duplican. El mapa de la esquina despliega las seis caras, para que nada se fusione sin que lo veas."
+      },
+      {
+        "title": "Los colores cuentan",
+        "text": "Dos fichas del mismo color se fusionan por el doble de puntos. Completa una cara entera de un solo color y llévate un gran bonus."
+      }
+    ]
+  },
+  "modes": {
+    "lede": "Planea cómo vaciarlo, corre contra el reloj, déjate llevar por el flujo o simplemente gira el cubo. Cada modo vive en su propia cara.",
+    "items": {
+      "puzzle2048": { "name": "2048", "text": "Un cubo lleno que solo se vacía: cada fusión es una ficha menos, así que piensa antes de girar." },
+      "flow": { "name": "Flujo", "text": "Una ficha nueva tras cada giro. Llega a 2048 antes de que el cubo se desborde." },
+      "daily": { "name": "Cubo del día", "text": "Un tablero para todos, cada día. Mantén tu racha y comparte tu resultado como imagen del cubo desplegado." },
+      "classic": { "name": "Clásico", "text": "Resuelve el cubo color a color y luego revive tu solución movimiento a movimiento." },
+      "pattern": { "name": "Patrón", "text": "Convierte el cubo mezclado en un dibujo: damero, rayas, puntos. Con un patrón del día." },
+      "sprint": { "name": "Sprint", "text": "El tablero que se vacía contra una cuenta atrás de 90, 180 o 300 segundos." },
+      "campaign": { "name": "Campaña", "text": "48 puzles hechos a mano en cuatro paquetes. Tres estrellas por pocos movimientos." },
+      "zen": { "name": "Modo Infinito", "text": "Sin reloj ni fin de partida. Juega todo lo que quieras." }
+    }
+  },
+  "sizes": {
+    "text": "De 2x2 a 7x7. En un cubo que nunca se rellena, solo el 7x7 tiene valor suficiente para formar una ficha 2048 de verdad.",
+    "stickers": "{n} casillas"
+  },
+  "shapes": {
+    "text": "Tres puzles nuevos para resolver o para jugar al 2048, y cinco cubos especiales que cambian lo que significa «resuelto».",
+    "items": [
+      { "name": "Pirámide", "text": "Cuatro caras triangulares de nueve casillas. Una punta gira sola o con la capa que tiene debajo." },
+      { "name": "Cubo inclinado", "text": "Seis caras de cinco casillas. Una esquina arrastra medio cubo con ella." },
+      { "name": "Dodecaedro", "text": "Doce caras pentagonales de once casillas. Cada cara gira una quinta parte de vuelta." }
+    ],
+    "cubesTitle": "Cubos especiales",
+    "cubes": [
+      { "name": "Flechas", "text": "Cada flecha debe apuntar en la misma dirección que el resto de su cara." },
+      { "name": "Imágenes", "text": "Cada cara es una imagen. Recompón las seis, enteras y del derecho." },
+      { "name": "Laberinto", "text": "Sin colores, solo trazos. Gira hasta que ninguna línea quede suelta." },
+      { "name": "Espejo", "text": "Todo plateado, cada pieza de su propio tamaño. Resuelto cuando vuelve a ser una caja lisa." },
+      { "name": "A ciegas", "text": "Memorízalo y los colores se vuelven grises. Al resolverlo, vuelven." }
+    ]
+  },
+  "tutor": {
+    "text": "Un tutor integrado te guía para resolver un 3x3 en siete pasos: ilumina la pieza que hay que mover y dibuja el giro que hay que hacer. Los símbolos de color añaden una forma a cada color, para que puedas resolver el cubo sin distinguir los colores."
+  },
+  "campaign": {
+    "text": "Cada nivel es un puzle fijo: el mismo cubo, repartido igual cada vez. Deja el tablero en unas pocas fichas, alcanza un número o consigue una puntuación. Tres estrellas por terminar en pocos movimientos."
+  },
+  "screens": {
+    "kicker": "Capturas",
+    "title": "Míralo en movimiento"
+  },
+  "games": {
+    "kicker": "Google Play Juegos",
+    "title": "Tu progreso, en cualquier móvil",
+    "text": "Opcional. Si usas Google Play Juegos, el juego se conecta solo. Siempre puedes jugar sin él.",
+    "items": [
+      { "title": "Clasificaciones", "text": "Tus mejores puntuaciones y resoluciones más rápidas suben a sus clasificaciones." },
+      { "title": "Logros", "text": "Gana logros mientras juegas, en todos los modos." },
+      { "title": "Guardado en la nube", "text": "Récords, estrellas de campaña y resultados diarios se guardan en tu cuenta de Google, así que un móvil nuevo sigue donde lo dejaste." }
+    ]
+  },
+  "glance": {
+    "kicker": "Privacidad",
+    "title": "La privacidad de un vistazo",
+    "items": [
+      { "title": "Sin cuenta", "text": "No tienes que registrarte. El juego funciona totalmente sin conexión." },
+      { "title": "Sin analíticas", "text": "Nadie rastrea cómo juegas. No tenemos servidores ni recibimos ninguno de tus datos." },
+      { "title": "Anuncios de Google AdMob", "text": "Un banner, algunos intersticiales y vídeos con recompensa opcionales. AdMob puede usar tu ID de publicidad." },
+      { "title": "Play Juegos es opcional", "text": "Las puntuaciones, los logros y el progreso solo llegan a Google si usas Google Play Juegos." }
+    ],
+    "full": "Leer la política de privacidad completa",
+    "standalone": "Abrir en una página aparte"
+  },
+  "policy": {
+    "title": "Política de privacidad",
+    "updatedLabel": "Última actualización",
+    "updated": "diciembre de 2026 (versión 1.4.0)",
+    "intro": "Esta política explica qué hace <strong>2048 Cubo Ingenio</strong> (la «aplicación», paquete de Android <code>com.ahmetaltun.cube2048</code>) con la información, adónde va esa información y qué opciones tiene usted. En resumen: no necesita una cuenta, la aplicación no tiene analíticas y nosotros, el desarrollador, no tenemos servidores ni recibimos ninguno de sus datos de juego.",
+    "translationNote": "Esta política está disponible en 11 idiomas. Si una traducción difiere del texto en inglés, prevalece el texto en inglés.",
+    "sections": [
+      {
+        "id": "device",
+        "title": "Datos que se quedan en su dispositivo",
+        "html": "<p>Para que pueda jugar, la aplicación guarda lo siguiente en su teléfono:</p><ul><li><strong>Ajustes</strong>: idioma, sonido, música, vibración, símbolos de color y preferencias similares.</li><li><strong>La partida en curso</strong>, para que pueda continuarla más tarde.</li><li><strong>Récords</strong>: puntuaciones máximas, mejores tiempos y menor número de movimientos.</li><li><strong>Progreso</strong>: estrellas de la campaña, resultados y racha del cubo del día, estadísticas y su historial de partidas.</li></ul><p>Los récords se guardan en el almacenamiento seguro de Android, cifrados con AES-256 y firmados con HMAC-SHA256 para que no puedan alterarse. Todo lo demás se guarda en una base de datos local dentro de la aplicación. Nada de esto se nos envía.</p>"
+      },
+      {
+        "id": "play-games",
+        "title": "Google Play Juegos (opcional)",
+        "html": "<p>Si usa Google Play Juegos en su dispositivo, la aplicación se conecta a él automáticamente. A través de este servicio, lo siguiente se envía a Google y se vincula a su perfil de Play Juegos:</p><ul><li><strong>Clasificaciones</strong>: sus puntuaciones y tiempos de resolución. Otros jugadores pueden verlos, según la configuración de su perfil de Play Juegos.</li><li>Los <strong>logros</strong> que desbloquee.</li><li><strong>Partidas guardadas</strong>: un guardado con sus récords, su progreso en la campaña, sus resultados diarios y su historial de partidas, almacenado en su cuenta de Google para que otro dispositivo pueda continuar donde lo dejó.</li></ul><p>Sus ajustes y la partida en curso no se suben; se quedan en el dispositivo. Google trata estos datos conforme a la <a href=\"https://policies.google.com/privacy\">Política de Privacidad de Google</a>. Puede jugar sin Google Play Juegos, y puede eliminar los datos de un juego o todo su perfil de Play Juegos en los ajustes de Google Play Juegos.</p>"
+      },
+      {
+        "id": "ads",
+        "title": "Publicidad (Google AdMob)",
+        "html": "<p>La aplicación es gratuita y se financia con anuncios de <strong>Google AdMob</strong>:</p><ul><li>un <strong>banner</strong> en la parte inferior de la pantalla,</li><li>un <strong>anuncio intersticial</strong> entre algunas partidas,</li><li><strong>vídeos con recompensa</strong> opcionales que pueden darle una nueva mezcla, una pista o una segunda oportunidad. Verlos es siempre decisión suya.</li></ul><p>Para mostrar y medir anuncios, AdMob puede recopilar y usar el <strong>ID de publicidad</strong> de su dispositivo, su dirección IP (y la ubicación aproximada que se deduce de ella), datos del dispositivo como el modelo, el sistema operativo y el idioma, y cómo interactúa con los anuncios. Google usa esta información para mostrar anuncios, limitar la frecuencia con la que los ve, prevenir el fraude y, cuando está permitido, personalizar los anuncios. Consulte <a href=\"https://policies.google.com/technologies/partner-sites\">cómo usa Google la información de las aplicaciones que utilizan sus servicios</a> y la <a href=\"https://policies.google.com/privacy\">Política de Privacidad de Google</a>.</p><p>Puede restablecer o eliminar su ID de publicidad, o desactivar los anuncios personalizados, en los ajustes de Android, en <strong>Ajustes › Privacidad › Anuncios</strong> (o <strong>Ajustes › Google › Anuncios</strong>, según el dispositivo).</p>"
+      },
+      {
+        "id": "other",
+        "title": "Otros servicios de la aplicación",
+        "html": "<ul><li><strong>Firebase.</strong> La aplicación inicia la biblioteca principal de Google Firebase, que por sí sola no recopila analíticas. La aplicación <strong>no</strong> usa Firebase Analytics, Crashlytics ni ningún otro servicio de Firebase que recopile datos. (<a href=\"https://firebase.google.com/support/privacy\">Información de privacidad de Firebase</a>)</li><li><strong>Solicitud de valoración.</strong> La aplicación puede mostrar el cuadro de diálogo de reseñas propio de Google Play. Cualquier valoración o reseña que deje la gestiona Google Play.</li><li><strong>Compartir.</strong> Cuando decide compartir un resultado del cubo del día, la aplicación entrega una imagen del cubo al menú de compartir de Android. Solo llega a la aplicación que usted elija.</li><li><strong>Comprobación de conexión.</strong> La aplicación comprueba en el propio dispositivo si hay una red disponible, por ejemplo antes de ofrecerle un vídeo con recompensa. No se nos envía nada.</li></ul>"
+      },
+      {
+        "id": "not",
+        "title": "Lo que no hacemos",
+        "html": "<ul><li>No le pedimos una cuenta, su nombre, su dirección de correo electrónico, su número de teléfono, sus contactos ni su ubicación precisa.</li><li>No usamos herramientas de analíticas ni de informes de fallos, y no rastreamos cómo juega.</li><li>No tenemos servidores. Nosotros, el desarrollador, nunca recibimos sus datos de juego.</li><li>No vendemos ni alquilamos ninguna información sobre usted.</li></ul>"
+      },
+      {
+        "id": "children",
+        "title": "Menores",
+        "html": "<p>El contenido del juego es apto para todas las edades, pero la aplicación no está diseñada para niños ni dirigida a ellos, y no forma parte del programa Familias de Google Play. No recopilamos a sabiendas información personal de menores de 13 años, o de menores de la edad de consentimiento digital del lugar donde residan. Si cree que un menor nos ha facilitado información personal, póngase en contacto con nosotros y la eliminaremos.</p>"
+      },
+      {
+        "id": "security",
+        "title": "Seguridad",
+        "html": "<p>Los récords del dispositivo están cifrados (AES-256) y firmados (HMAC-SHA256). Los datos que llegan a Google a través de AdMob o Google Play Juegos los envía el propio software de Google mediante conexiones cifradas. Como no guardamos ninguna copia de sus datos, no existe ningún servidor nuestro desde el que puedan filtrarse.</p>"
+      },
+      {
+        "id": "retention",
+        "title": "Conservación y eliminación de datos",
+        "html": "<p>Los datos del dispositivo se conservan hasta que usted los elimine: <strong>Ajustes › Aplicaciones › 2048 Cubo Ingenio › Almacenamiento › Borrar datos</strong>, o desinstalando la aplicación. Sus partidas guardadas, sus entradas en las clasificaciones y sus logros permanecen en Google hasta que los elimine en los ajustes de Google Play Juegos. Google conserva los datos publicitarios según sus propias políticas.</p>"
+      },
+      {
+        "id": "rights",
+        "title": "Sus derechos y opciones",
+        "html": "<p>Según dónde viva, leyes como el RGPD, el RGPD del Reino Unido (UK GDPR), la KVKK de Turquía o la CCPA le otorgan derechos para acceder a sus datos personales, rectificarlos o suprimirlos, y para oponerse a su uso. Como no tenemos ningún dato personal suyo, los datos en cuestión los tiene Google: puede gestionarlos en <a href=\"https://myaccount.google.com/\">myaccount.google.com</a>, en los ajustes de Google Play Juegos y en los ajustes de anuncios de su dispositivo. Si necesita ayuda, escríbanos y haremos lo que esté en nuestra mano.</p>"
+      },
+      {
+        "id": "changes",
+        "title": "Cambios en esta política",
+        "html": "<p>Si la aplicación empieza a tratar la información de otra forma, actualizaremos esta página y la fecha que figura arriba antes de que el cambio le llegue.</p>"
+      },
+      {
+        "id": "contact",
+        "title": "Contacto",
+        "html": "<p>¿Tiene preguntas sobre esta política o sobre sus datos? Escriba a <a href=\"mailto:{email}\">{email}</a>. Si nos escribe, usaremos su dirección de correo electrónico y su mensaje únicamente para responderle.</p>"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Gira × Fusiona",
+    "contact": "Contacto",
+    "privacy": "Política de privacidad",
+    "rights": "Todos los derechos reservados.",
+    "google": "Google Play y Google Play Juegos son marcas comerciales de Google LLC."
+  }
+}

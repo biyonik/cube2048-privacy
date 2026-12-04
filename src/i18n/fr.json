@@ -1,0 +1,273 @@
+{
+  "code": "fr",
+  "htmlLang": "fr",
+  "playLang": "fr",
+  "dir": "ltr",
+  "native": "Français",
+  "captionKey": "fr",
+  "shotDir": "fr-FR",
+  "appName": "2048 Cube Logique",
+  "meta": {
+    "title": "2048 Cube Logique · Le 2048 sur un cube casse-tête",
+    "description": "Le 2048 sur un cube casse-tête. Tourne une couche, fusionne les nombres égaux. 8 modes, 6 tailles, 3 nouvelles formes, 48 niveaux, un cube du jour. Gratuit.",
+    "privacyTitle": "Politique de confidentialité · 2048 Cube Logique",
+    "privacyDescription": "Ce que 2048 Cube Logique fait des informations : aucun compte, aucun outil d’analyse, publicités Google AdMob, Google Play Jeux facultatif."
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "navHow": "Comment jouer",
+    "navModes": "Modes",
+    "navShapes": "Formes",
+    "navScreens": "Captures",
+    "navPrivacy": "Confidentialité",
+    "language": "Langue",
+    "getIt": "Disponible sur Google Play",
+    "getItShort": "Google Play",
+    "home": "Accueil",
+    "backHome": "Retour à la page du jeu",
+    "toTop": "Retour en haut",
+    "contents": "Sommaire",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "langSuggest": "Cette page existe aussi en français.",
+    "langSwitch": "Afficher en français",
+    "close": "Fermer",
+    "notFoundTitle": "Cette page s’est perdue dans un tour de cube",
+    "notFoundText": "La page que tu cherches n’est pas ici. Le jeu et la politique de confidentialité sont à portée de doigt."
+  },
+  "hero": {
+    "lede": "Le 2048 sur un cube casse-tête. Pas une grille qu’on fait glisser : un cube qu’on tourne.",
+    "sub": "Fais glisser une couche, aligne des nombres égaux sur la même face et regarde-les fusionner. Les couleurs suivent les nombres, comme sur un vrai cube.",
+    "facts": [
+      "Gratuit",
+      "Hors ligne",
+      "Sans compte",
+      "11 langues"
+    ],
+    "cubeHint": "Fais glisser pour faire le tour du cube",
+    "cubeLabel": "Un cube de nombres 3x3 animé, qui tourne une couche de temps en temps"
+  },
+  "how": {
+    "kicker": "Comment jouer",
+    "title": "Trois règles. Des rotations à l’infini.",
+    "steps": [
+      {
+        "title": "Tourne une couche",
+        "text": "Glisse sur une case : sa couche suit ton doigt. Lâche après la moitié et elle tourne. Fais glisser le fond pour faire le tour du cube : ça ne coûte aucun coup."
+      },
+      {
+        "title": "Les nombres égaux fusionnent",
+        "text": "Après une rotation, les nombres égaux qui se retrouvent côte à côte sur la même face fusionnent et doublent. La carte dans le coin déplie les six faces : rien ne fusionne hors de ta vue."
+      },
+      {
+        "title": "Les couleurs rapportent",
+        "text": "Deux tuiles de même couleur fusionnent pour le double de points. Complète une face entière d’une seule couleur pour un gros bonus."
+      }
+    ]
+  },
+  "modes": {
+    "lede": "Vide le cube avec méthode, bats le chrono, suis le flux ou tourne simplement le cube. Chaque mode a sa propre face.",
+    "items": {
+      "puzzle2048": {
+        "name": "2048",
+        "text": "Un cube plein qui ne fait que se vider : chaque fusion, c’est une tuile de moins, alors réfléchis avant de tourner."
+      },
+      "flow": {
+        "name": "Flux",
+        "text": "Une nouvelle tuile après chaque rotation. Atteins 2048 avant que le cube ne déborde."
+      },
+      "daily": {
+        "name": "Cube du jour",
+        "text": "Le même plateau pour tous, chaque jour. Garde ta série et partage ton résultat en image du cube déplié."
+      },
+      "classic": {
+        "name": "Classique",
+        "text": "Résous le cube couleur par couleur, puis revois ta résolution coup par coup."
+      },
+      "pattern": {
+        "name": "Motif",
+        "text": "Transforme le cube mélangé en dessin : damier, rayures, points. Avec un motif du jour."
+      },
+      "sprint": {
+        "name": "Sprint",
+        "text": "Le plateau qui se vide contre un compte à rebours de 90, 180 ou 300 secondes."
+      },
+      "campaign": {
+        "name": "Campagne",
+        "text": "48 casse-tête faits main en quatre packs. Trois étoiles pour peu de coups."
+      },
+      "zen": {
+        "name": "Mode Infini",
+        "text": "Sans chrono ni fin de partie. Joue autant que tu veux."
+      }
+    }
+  },
+  "sizes": {
+    "text": "Du 2x2 au 7x7. Sur un cube qui ne se remplit jamais, seul le 7x7 a assez de valeur pour former une vraie tuile 2048.",
+    "stickers": "{n} cases"
+  },
+  "shapes": {
+    "text": "Trois nouveaux casse-tête à résoudre, ou à jouer en 2048, et cinq cubes spéciaux qui changent le sens du mot « résolu ».",
+    "items": [
+      {
+        "name": "Pyramide",
+        "text": "Quatre faces triangulaires de neuf cases. Une pointe tourne seule, ou avec la couche qui est dessous."
+      },
+      {
+        "name": "Cube oblique",
+        "text": "Six faces de cinq cases. Un coin entraîne la moitié du cube avec lui."
+      },
+      {
+        "name": "Dodécaèdre",
+        "text": "Douze faces pentagonales de onze cases. Une face tourne d’un cinquième de tour."
+      }
+    ],
+    "cubesTitle": "Cubes spéciaux",
+    "cubes": [
+      {
+        "name": "Flèches",
+        "text": "Chaque flèche doit pointer dans le même sens que le reste de sa face."
+      },
+      {
+        "name": "Images",
+        "text": "Chaque face est une image. Reconstitue les six, entières et à l’endroit."
+      },
+      {
+        "name": "Labyrinthe",
+        "text": "Pas de couleurs, seulement des tracés. Tourne jusqu’à ce qu’aucune ligne ne reste en suspens."
+      },
+      {
+        "name": "Miroir",
+        "text": "Tout argenté, chaque pièce de sa propre taille. Résolu quand il redevient un bloc aux faces planes."
+      },
+      {
+        "name": "À l’aveugle",
+        "text": "Mémorise-le, puis les couleurs virent au gris. Une fois résolu, elles reviennent."
+      }
+    ]
+  },
+  "tutor": {
+    "text": "Un tuteur intégré te guide dans la résolution d’un 3x3 en sept étapes : il éclaire la pièce à déplacer et dessine la rotation à faire. Les symboles de couleur associent une forme à chaque couleur, pour résoudre le cube sans avoir à distinguer les couleurs."
+  },
+  "campaign": {
+    "text": "Chaque niveau est un casse-tête fixe : le même cube, distribué de la même façon, à chaque fois. Réduis le plateau à quelques tuiles, atteins un nombre ou un score. Trois étoiles pour finir en peu de coups."
+  },
+  "screens": {
+    "kicker": "Captures",
+    "title": "Le jeu en mouvement"
+  },
+  "games": {
+    "kicker": "Google Play Jeux",
+    "title": "Ta progression, sur tous tes téléphones",
+    "text": "Facultatif. Si tu utilises Google Play Jeux, le jeu s’y connecte tout seul. Tu peux toujours jouer sans.",
+    "items": [
+      {
+        "title": "Classements",
+        "text": "Tes meilleurs scores et tes résolutions les plus rapides apparaissent dans ses classements."
+      },
+      {
+        "title": "Succès",
+        "text": "Débloque des succès en jouant, dans tous les modes."
+      },
+      {
+        "title": "Sauvegarde dans le cloud",
+        "text": "Records, étoiles de campagne et résultats du jour sont enregistrés sur ton compte Google : sur un nouveau téléphone, tu reprends là où tu t’étais arrêté."
+      }
+    ]
+  },
+  "glance": {
+    "kicker": "Confidentialité",
+    "title": "La confidentialité en bref",
+    "items": [
+      {
+        "title": "Aucun compte",
+        "text": "Aucune inscription. Le jeu fonctionne entièrement hors ligne."
+      },
+      {
+        "title": "Aucun outil d’analyse",
+        "text": "Aucun suivi de ta façon de jouer. Nous n’avons aucun serveur et ne recevons aucune de tes données."
+      },
+      {
+        "title": "Publicités Google AdMob",
+        "text": "Une bannière, quelques interstitiels et des vidéos récompensées facultatives. AdMob peut utiliser ton identifiant publicitaire."
+      },
+      {
+        "title": "Play Jeux est facultatif",
+        "text": "Scores, succès et progression ne partent chez Google que si tu utilises Google Play Jeux."
+      }
+    ],
+    "full": "Lire la politique de confidentialité complète",
+    "standalone": "Ouvrir dans une page séparée"
+  },
+  "policy": {
+    "title": "Politique de confidentialité",
+    "updatedLabel": "Dernière mise à jour",
+    "updated": "décembre 2026 (version 1.4.0)",
+    "intro": "Cette politique explique ce que <strong>2048 Cube Logique</strong> (l’« application », paquet Android <code>com.ahmetaltun.cube2048</code>) fait des informations, où ces informations vont et quels choix s’offrent à vous. En bref : vous n’avez pas besoin de compte, l’application ne contient aucun outil d’analyse, et nous, le développeur, n’exploitons aucun serveur et ne recevons aucune de vos données de jeu.",
+    "translationNote": "Cette politique est disponible en 11 langues. En cas de divergence entre une traduction et le texte anglais, c’est le texte anglais qui fait foi.",
+    "sections": [
+      {
+        "id": "device",
+        "title": "Données qui restent sur votre appareil",
+        "html": "<p>Pour que vous puissiez jouer, l’application conserve les éléments suivants sur votre téléphone :</p><ul><li><strong>Paramètres</strong> : langue, son, musique, vibrations, symboles de couleur et préférences similaires.</li><li><strong>La partie en cours</strong>, pour que vous puissiez la reprendre plus tard.</li><li><strong>Records</strong> : meilleurs scores, meilleurs temps et plus petits nombres de coups.</li><li><strong>Progression</strong> : étoiles de la campagne, résultats et série du cube du jour, statistiques et historique de vos parties.</li></ul><p>Les records sont conservés dans le stockage sécurisé d’Android, chiffrés en AES-256 et signés avec HMAC-SHA256 afin qu’ils ne puissent pas être modifiés. Tout le reste est conservé dans une base de données locale, à l’intérieur de l’application. Rien de tout cela ne nous est envoyé.</p>"
+      },
+      {
+        "id": "play-games",
+        "title": "Google Play Jeux (facultatif)",
+        "html": "<p>Si vous utilisez Google Play Jeux sur votre appareil, l’application s’y connecte automatiquement. Par son intermédiaire, les éléments suivants sont transmis à Google et associés à votre profil Play Jeux :</p><ul><li><strong>Classements</strong> : vos scores et vos temps de résolution. D’autres joueurs peuvent les voir, selon les paramètres de votre profil Play Jeux.</li><li>Les <strong>succès</strong> que vous débloquez.</li><li><strong>Jeux sauvegardés</strong> : une sauvegarde contenant vos records, votre progression dans la campagne, vos résultats du jour et l’historique de vos parties, stockée dans votre compte Google afin qu’un autre appareil puisse reprendre là où vous vous étiez arrêté.</li></ul><p>Vos paramètres et la partie en cours ne sont pas envoyés ; ils restent sur l’appareil. Google traite ces données conformément aux <a href=\"https://policies.google.com/privacy\">Règles de confidentialité de Google</a>. Vous pouvez jouer sans Google Play Jeux, et vous pouvez supprimer les données d’un jeu ou l’intégralité de votre profil Play Jeux dans les paramètres de Google Play Jeux.</p>"
+      },
+      {
+        "id": "ads",
+        "title": "Publicité (Google AdMob)",
+        "html": "<p>L’application est gratuite et financée par des publicités <strong>Google AdMob</strong> :</p><ul><li>une <strong>bannière</strong> en bas de l’écran,</li><li>un <strong>interstitiel</strong> entre certaines parties,</li><li>des <strong>vidéos récompensées</strong> facultatives, qui peuvent offrir un nouveau mélange, un indice ou une seconde chance. Les regarder reste toujours votre choix.</li></ul><p>Pour afficher et mesurer les annonces, AdMob peut collecter et utiliser l’<strong>identifiant publicitaire</strong> de votre appareil, votre adresse IP (et la localisation approximative qui en est déduite), des informations sur l’appareil comme le modèle, le système d’exploitation et la langue, ainsi que vos interactions avec les annonces. Google s’en sert pour diffuser des annonces, limiter la fréquence à laquelle vous les voyez, prévenir la fraude et, lorsque c’est autorisé, personnaliser les annonces. Consultez <a href=\"https://policies.google.com/technologies/partner-sites\">comment Google utilise les informations des applications qui utilisent ses services</a> ainsi que les <a href=\"https://policies.google.com/privacy\">Règles de confidentialité de Google</a>.</p><p>Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire, ou désactiver la personnalisation des annonces, dans les paramètres Android, sous <strong>Paramètres › Confidentialité › Annonces</strong> (ou <strong>Paramètres › Google › Annonces</strong>, selon l’appareil).</p>"
+      },
+      {
+        "id": "other",
+        "title": "Autres services de l’application",
+        "html": "<ul><li><strong>Firebase.</strong> L’application initialise la bibliothèque principale de Google Firebase, qui, à elle seule, ne collecte aucune donnée d’analyse. L’application n’utilise <strong>pas</strong> Firebase Analytics, Crashlytics ni aucun autre service Firebase qui collecte des données. (<a href=\"https://firebase.google.com/support/privacy\">Informations sur la confidentialité de Firebase</a>)</li><li><strong>Demande d’avis.</strong> L’application peut afficher la fenêtre d’évaluation propre à Google Play. Toute note ou tout avis que vous laissez est traité par Google Play.</li><li><strong>Partage.</strong> Lorsque vous choisissez de partager un résultat du cube du jour, l’application transmet une image du cube au menu de partage d’Android. Elle n’est envoyée qu’à l’application que vous choisissez.</li><li><strong>Vérification de la connexion.</strong> L’application vérifie, sur l’appareil, si un réseau est disponible, par exemple avant de proposer une vidéo récompensée. Rien ne nous est envoyé.</li></ul>"
+      },
+      {
+        "id": "not",
+        "title": "Ce que nous ne faisons pas",
+        "html": "<ul><li>Nous ne vous demandons ni compte, ni nom, ni adresse e-mail, ni numéro de téléphone, ni contacts, ni position précise.</li><li>Nous n’utilisons aucun outil d’analyse ni de rapport de plantage, et nous ne suivons pas votre façon de jouer.</li><li>Nous n’exploitons aucun serveur. Nous, le développeur, ne recevons jamais vos données de jeu.</li><li>Nous ne vendons ni ne louons aucune information vous concernant.</li></ul>"
+      },
+      {
+        "id": "children",
+        "title": "Enfants",
+        "html": "<p>Le contenu du jeu convient à tous les âges, mais l’application n’est ni conçue pour les enfants ni destinée à eux, et elle ne fait pas partie du programme Familles de Google Play. Nous ne collectons pas sciemment d’informations personnelles auprès d’enfants de moins de 13 ans, ou n’ayant pas atteint l’âge du consentement numérique applicable là où ils vivent. Si vous pensez qu’un enfant nous a communiqué des informations personnelles, contactez-nous et nous les supprimerons.</p>"
+      },
+      {
+        "id": "security",
+        "title": "Sécurité",
+        "html": "<p>Les records enregistrés sur l’appareil sont chiffrés (AES-256) et signés (HMAC-SHA256). Les données transmises à Google via AdMob ou Google Play Jeux sont envoyées par les propres logiciels de Google, au moyen de connexions chiffrées. Comme nous ne conservons aucune copie de vos données, il n’existe aucun serveur nous appartenant qui pourrait les laisser fuiter.</p>"
+      },
+      {
+        "id": "retention",
+        "title": "Conservation et suppression des données",
+        "html": "<p>Les données présentes sur l’appareil y restent jusqu’à ce que vous les supprimiez : <strong>Paramètres › Applications › 2048 Cube Logique › Stockage › Effacer les données</strong>, ou en désinstallant l’application. Vos jeux sauvegardés, vos entrées dans les classements et vos succès restent chez Google jusqu’à ce que vous les supprimiez dans les paramètres de Google Play Jeux. Les données publicitaires sont conservées par Google conformément à ses propres règles.</p>"
+      },
+      {
+        "id": "rights",
+        "title": "Vos droits et vos choix",
+        "html": "<p>Selon l’endroit où vous vivez, des lois comme le RGPD, le RGPD britannique (UK GDPR), la KVKK turque ou le CCPA vous donnent le droit d’accéder à vos données personnelles, de les rectifier ou de les supprimer, et de vous opposer à leur utilisation. Comme nous ne détenons aucune donnée personnelle vous concernant, les données en question sont détenues par Google : vous pouvez les gérer sur <a href=\"https://myaccount.google.com/\">myaccount.google.com</a>, dans les paramètres de Google Play Jeux et dans les paramètres publicitaires de votre appareil. Si vous avez besoin d’aide, écrivez-nous et nous ferons notre possible.</p>"
+      },
+      {
+        "id": "changes",
+        "title": "Modifications de cette politique",
+        "html": "<p>Si l’application se met à traiter les informations différemment, nous mettrons à jour cette page et la date indiquée en haut avant que le changement ne vous parvienne.</p>"
+      },
+      {
+        "id": "contact",
+        "title": "Contact",
+        "html": "<p>Des questions sur cette politique ou sur vos données ? Écrivez à <a href=\"mailto:{email}\">{email}</a>. Si vous nous écrivez, nous utilisons votre adresse e-mail et votre message uniquement pour vous répondre.</p>"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Tourne × Fusionne",
+    "contact": "Contact",
+    "privacy": "Politique de confidentialité",
+    "rights": "Tous droits réservés.",
+    "google": "Google Play et Google Play Jeux sont des marques de Google LLC."
+  }
+}

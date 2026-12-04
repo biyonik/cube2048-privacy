@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>2048 퍼즐 큐브: 돌리고 합치기 · 퍼즐 큐브 위의 2048</title>
+  <meta name="description" content="퍼즐 큐브 위에서 즐기는 2048. 층을 돌려 같은 숫자를 합치세요. 8가지 모드, 6가지 크기, 새로운 모양 3종, 레벨 48개와 오늘의 큐브. Android 무료, 오프라인 플레이.">
+  <meta name="theme-color" content="#07061a">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://biyonik.github.io/cube2048-privacy/ko/">
+  <link rel="alternate" hreflang="en" href="https://biyonik.github.io/cube2048-privacy/">
+  <link rel="alternate" hreflang="tr" href="https://biyonik.github.io/cube2048-privacy/tr/">
+  <link rel="alternate" hreflang="de" href="https://biyonik.github.io/cube2048-privacy/de/">
+  <link rel="alternate" hreflang="es" href="https://biyonik.github.io/cube2048-privacy/es/">
+  <link rel="alternate" hreflang="fr" href="https://biyonik.github.io/cube2048-privacy/fr/">
+  <link rel="alternate" hreflang="pt-PT" href="https://biyonik.github.io/cube2048-privacy/pt/">
+  <link rel="alternate" hreflang="ru" href="https://biyonik.github.io/cube2048-privacy/ru/">
+  <link rel="alternate" hreflang="ar" href="https://biyonik.github.io/cube2048-privacy/ar/">
+  <link rel="alternate" hreflang="ja" href="https://biyonik.github.io/cube2048-privacy/ja/">
+  <link rel="alternate" hreflang="ko" href="https://biyonik.github.io/cube2048-privacy/ko/">
+  <link rel="alternate" hreflang="zh-Hant-TW" href="https://biyonik.github.io/cube2048-privacy/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://biyonik.github.io/cube2048-privacy/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="2048 Cube: Twist &amp; Merge">
+  <meta property="og:title" content="2048 퍼즐 큐브: 돌리고 합치기 · 퍼즐 큐브 위의 2048">
+  <meta property="og:description" content="퍼즐 큐브 위에서 즐기는 2048. 층을 돌려 같은 숫자를 합치세요. 8가지 모드, 6가지 크기, 새로운 모양 3종, 레벨 48개와 오늘의 큐브. Android 무료, 오프라인 플레이.">
+  <meta property="og:url" content="https://biyonik.github.io/cube2048-privacy/ko/">
+  <meta property="og:image" content="https://biyonik.github.io/cube2048-privacy/assets/og/ko.jpg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/FredokaUI-Bold.woff" as="font" type="font/woff" crossorigin>
+  
+  <link rel="stylesheet" href="../assets/site.css?v=140-tpja8p">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"2048 퍼즐 큐브: 돌리고 합치기","alternateName":"2048 Cube: Twist & Merge","description":"퍼즐 큐브 위에서 즐기는 2048. 층을 돌려 같은 숫자를 합치세요. 8가지 모드, 6가지 크기, 새로운 모양 3종, 레벨 48개와 오늘의 큐브. Android 무료, 오프라인 플레이.","operatingSystem":"Android","applicationCategory":"GameApplication","applicationSubCategory":"Puzzle","inLanguage":["en","tr","de","es","fr","pt-PT","ru","ar","ja","ko","zh-Hant-TW"],"image":"https://biyonik.github.io/cube2048-privacy/assets/img/icon-512.png","screenshot":["https://biyonik.github.io/cube2048-privacy/assets/shots/ko/01_legends.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/ko/02_question.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/ko/03_shapes.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/ko/04_modes.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/ko/05_tutor.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/ko/06_sizes.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/ko/07_campaign.webp","https://biyonik.github.io/cube2048-privacy/assets/shots/ko/08_daily.webp"],"installUrl":"https://play.google.com/store/apps/details?id=com.ahmetaltun.cube2048","url":"https://biyonik.github.io/cube2048-privacy/ko/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"softwareVersion":"1.4.0"}</script>
+</head>
+<body class="page-home">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="sky" aria-hidden="true"></div>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="../ko/" aria-label="2048 퍼즐 큐브: 돌리고 합치기 · 홈">
+      <img src="../assets/img/icon-160.webp" width="40" height="40" alt="">
+      <b>2048 퍼즐 큐브: 돌리고 합치기</b>
+    </a>
+    <nav class="nav" aria-label="2048 퍼즐 큐브: 돌리고 합치기"><a href="#how">플레이 방법</a><a href="#modes">모드</a><a href="#shapes">모양</a><a href="#screens">화면</a><a href="#privacy">개인정보</a></nav>
+    <div class="top-actions">
+      <details class="lang">
+        <summary aria-label="언어: 한국어"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="chev"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../pt/" hreflang="pt-PT" lang="pt-PT" data-lang="pt">Português</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="../ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li><li><a href="../zh-tw/" hreflang="zh-Hant-TW" lang="zh-Hant-TW" data-lang="zh-tw">繁體中文</a></li></ul>
+      </details>
+      <a class="key key--sm" href="https://play.google.com/store/apps/details?id=com.ahmetaltun.cube2048&amp;hl=ko" rel="noopener"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor" stroke="none"/></svg>Google Play</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="pool" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-text">
+        <span class="kicker hue-gold">돌리고 × 합치고</span>
+        <h1 class="title-drop" id="hero-title">두 전설, 하나의 큐브</h1>
+        <p class="lede">퍼즐 큐브 위에서 즐기는 2048. 스와이프하는 판이 아니라, 돌리는 큐브입니다.</p>
+        <p class="sub">층을 드래그해 같은 면에 같은 숫자를 나란히 놓으면 합쳐집니다. 색은 숫자와 함께 움직여요. 진짜 큐브처럼요.</p>
+        <div class="cta">
+          <a class="key" href="https://play.google.com/store/apps/details?id=com.ahmetaltun.cube2048&amp;hl=ko" rel="noopener"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor" stroke="none"/></svg>Google Play에서 다운로드</span></a>
+          <a class="key key--night" href="#privacy-policy"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.5"/></svg>개인정보</span></a>
+        </div>
+        <ul class="facts"><li class="hue-gold">무료</li><li class="hue-green">오프라인 플레이</li><li class="hue-blue">계정 불필요</li><li class="hue-violet">11개 언어</li></ul>
+      </div>
+      <div class="hero-cube">
+        <div class="stage" aria-label="가끔씩 층이 돌아가는 3x3 숫자 큐브 애니메이션">
+          <img class="fallback" src="../assets/img/icon-512.png" width="512" height="512" alt="2048 퍼즐 큐브: 돌리고 합치기">
+        </div>
+        <p class="stage-hint"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V12m0-1.5v-2a1.5 1.5 0 0 1 3 0V12m0-1a1.5 1.5 0 0 1 3 0v4.5a5.5 5.5 0 0 1-5.5 5.5h-.8a5 5 0 0 1-3.9-1.9L4.6 16a1.6 1.6 0 0 1 2.3-2.2L8 15"/></svg>드래그해서 큐브 둘러보기</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="seam">
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="kicker hue-blue">플레이 방법</span>
+        <h2 class="title-drop" id="how-title">규칙은 셋. 회전은 무한.</h2>
+      </div>
+      <ol class="steps"><li class="slab reveal hue-gold"><span class="num">1</span><h3>층 돌리기</h3><p>스티커 위로 드래그하면 그 층이 손가락을 따라와요. 절반을 넘겨서 놓으면 돌아갑니다. 배경을 드래그하면 큐브를 둘러볼 수 있고, 이동 횟수는 늘지 않아요.</p></li><li class="slab reveal hue-blue"><span class="num">2</span><h3>같은 숫자는 합쳐져요</h3><p>돌린 뒤 같은 면에서 나란히 놓인 같은 숫자는 합쳐져 두 배가 돼요. 구석의 맵이 여섯 면을 모두 펼쳐 보여 주니, 보이지 않는 곳에서 합쳐지는 일은 없어요.</p></li><li class="slab reveal hue-green"><span class="num">3</span><h3>색을 맞추면 이득</h3><p>같은 색 타일 두 개를 합치면 점수 2배. 한 면을 한 가지 색으로 채우면 큰 보너스!</p></li></ol>
+    </div>
+  </section>
+
+  <section id="modes" aria-labelledby="modes-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker hue-violet">8가지 게임 모드</span>
+        <h2 class="title-drop" id="modes-title">기분 따라 고르는 모드</h2>
+        <p>줄여 나갈 계획을 세우거나, 시간과 싸우거나, 흐름을 타거나, 그냥 큐브를 돌리세요. 모드마다 자기만의 면이 있어요.</p>
+      </div>
+      <ul class="modes"><li class="mode slab hued reveal hue-gold"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6" fill="currentColor"/></svg></span><h3>2048</h3><p>줄어들기만 하는 꽉 찬 큐브. 합칠 때마다 타일이 하나씩 줄어드니 돌리기 전에 계획하세요.</p></li><li class="mode slab hued reveal hue-blue"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c3.2 4 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.3-6 5.5-10z"/><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.4"/></svg></span><h3>플로우</h3><p>돌릴 때마다 새 타일 등장. 큐브가 넘치기 전에 2048을 만드세요.</p></li><li class="mode slab hued reveal hue-orange"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><rect x="10" y="12.6" width="4" height="4" rx=".8" fill="currentColor"/></svg></span><h3>오늘의 큐브</h3><p>매일 모두에게 같은 판. 연속 기록을 이어 가고, 결과를 펼친 큐브 그림으로 공유하세요.</p></li><li class="mode slab hued reveal hue-violet"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l8.2 4.6v9.2L12 21.2l-8.2-4.6V7.4L12 2.8z"/><path d="M3.8 7.4L12 12l8.2-4.6M12 12v9.2"/></svg></span><h3>클래식</h3><p>색을 하나씩 맞춰 큐브를 풀고, 풀이를 한 수씩 다시 보세요.</p></li><li class="mode slab hued reveal hue-violet"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M3.5 9.2h17M3.5 14.8h17M9.2 3.5v17M14.8 3.5v17"/><path d="M3.8 3.8h5.4v5.4H3.8zM14.8 3.8h5.4v5.4h-5.4zM9.2 9.2h5.6v5.6H9.2zM3.8 14.8h5.4v5.4H3.8zM14.8 14.8h5.4v5.4h-5.4z" fill="currentColor" stroke="none"/></svg></span><h3>패턴</h3><p>섞인 큐브를 무늬로 바꾸세요: 체커보드, 줄무늬, 점무늬. 오늘의 패턴도 있어요.</p></li><li class="mode slab hued reveal hue-red"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.8h5M19 6.5l1.3-1.3"/></svg></span><h3>스프린트</h3><p>줄어드는 판으로 90초, 180초, 300초 카운트다운에 도전하세요.</p></li><li class="mode slab hued reveal hue-orange"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4.5c4-2 7 2 11 0v8.5c-4 2-7-2-11 0"/></svg></span><h3>캠페인</h3><p>4개 팩에 담긴 손수 만든 퍼즐 48개. 적은 이동으로 끝내면 별 3개.</p></li><li class="mode slab hued reveal hue-green"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12c-2-2.6-3.6-4-5.5-4a4 4 0 0 0 0 8c1.9 0 3.5-1.4 5.5-4zm0 0c2 2.6 3.6 4 5.5 4a4 4 0 0 0 0-8c-1.9 0-3.5 1.4-5.5 4z"/></svg></span><h3>무한 모드</h3><p>타이머도 게임 오버도 없어요. 원하는 만큼 즐기세요.</p></li></ul>
+    </div>
+  </section>
+
+  <section id="sizes" aria-labelledby="sizes-title">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="kicker hue-orange">6가지 큐브 크기</span>
+        <h2 class="title-drop" id="sizes-title">작게 시작해서 거대하게</h2>
+        <p>2x2부터 7x7까지. 다시 채워지지 않는 큐브에서 진짜 2048 타일을 만들 만큼 값이 충분한 크기는 7x7뿐입니다.</p>
+      </div>
+      <ul class="sizes"><li class="size slab reveal hue-violet"><div class="face" style="--n:2" aria-hidden="true"><b style="--f:#f5f5f5"></b><b style="--f:#fdd835"></b><b style="--f:#fb8c00"></b><b style="--f:#e53935"></b></div><span class="tag">2x2</span><small>스티커 24개</small></li><li class="size slab reveal hue-gold"><div class="face" style="--n:3" aria-hidden="true"><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#e53935"></b><b style="--f:#fdd835"></b><b style="--f:#f5f5f5"></b><b style="--f:#fdd835"></b><b style="--f:#fdd835"></b></div><span class="tag">3x3</span><small>스티커 54개</small></li><li class="size slab reveal hue-blue"><div class="face" style="--n:4" aria-hidden="true"><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#43a047"></b><b style="--f:#fdd835"></b><b style="--f:#1e88e5"></b><b style="--f:#e53935"></b><b style="--f:#43a047"></b><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#fb8c00"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#e53935"></b><b style="--f:#f5f5f5"></b><b style="--f:#1e88e5"></b><b style="--f:#43a047"></b></div><span class="tag">4x4</span><small>스티커 96개</small></li><li class="size slab reveal hue-red"><div class="face" style="--n:5" aria-hidden="true"><b style="--f:#f5f5f5"></b><b style="--f:#fb8c00"></b><b style="--f:#e53935"></b><b style="--f:#43a047"></b><b style="--f:#fdd835"></b><b style="--f:#fdd835"></b><b style="--f:#e53935"></b><b style="--f:#e53935"></b><b style="--f:#e53935"></b><b style="--f:#1e88e5"></b><b style="--f:#1e88e5"></b><b style="--f:#e53935"></b><b style="--f:#1e88e5"></b><b style="--f:#fdd835"></b><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#1e88e5"></b><b style="--f:#fdd835"></b><b style="--f:#1e88e5"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#43a047"></b><b style="--f:#43a047"></b><b style="--f:#f5f5f5"></b></div><span class="tag">5x5</span><small>스티커 150개</small></li><li class="size slab reveal hue-green"><div class="face" style="--n:6" aria-hidden="true"><b style="--f:#f5f5f5"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#1e88e5"></b><b style="--f:#1e88e5"></b><b style="--f:#f5f5f5"></b><b style="--f:#fdd835"></b><b style="--f:#43a047"></b><b style="--f:#43a047"></b><b style="--f:#1e88e5"></b><b style="--f:#43a047"></b><b style="--f:#fb8c00"></b><b style="--f:#fdd835"></b><b style="--f:#43a047"></b><b style="--f:#fdd835"></b><b style="--f:#f5f5f5"></b><b style="--f:#e53935"></b><b style="--f:#fb8c00"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#e53935"></b><b style="--f:#f5f5f5"></b><b style="--f:#43a047"></b><b style="--f:#e53935"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#fdd835"></b><b style="--f:#e53935"></b><b style="--f:#f5f5f5"></b><b style="--f:#f5f5f5"></b><b style="--f:#e53935"></b></div><span class="tag">6x6</span><small>스티커 216개</small></li><li class="size slab reveal hue-orange"><div class="face" style="--n:7" aria-hidden="true"><b style="--f:#f5f5f5"></b><b style="--f:#fb8c00"></b><b style="--f:#fdd835"></b><b style="--f:#fb8c00"></b><b style="--f:#e53935"></b><b style="--f:#43a047"></b><b style="--f:#43a047"></b><b style="--f:#fdd835"></b><b style="--f:#fdd835"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#fdd835"></b><b style="--f:#e53935"></b><b style="--f:#e53935"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#43a047"></b><b style="--f:#fb8c00"></b><b style="--f:#43a047"></b><b style="--f:#e53935"></b><b style="--f:#e53935"></b><b style="--f:#1e88e5"></b><b style="--f:#43a047"></b><b style="--f:#f5f5f5"></b><b style="--f:#43a047"></b><b style="--f:#e53935"></b><b style="--f:#f5f5f5"></b><b style="--f:#1e88e5"></b><b style="--f:#43a047"></b><b style="--f:#43a047"></b><b style="--f:#1e88e5"></b><b style="--f:#1e88e5"></b><b style="--f:#43a047"></b><b style="--f:#fdd835"></b><b style="--f:#f5f5f5"></b><b style="--f:#fb8c00"></b><b style="--f:#43a047"></b><b style="--f:#1e88e5"></b><b style="--f:#fb8c00"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#1e88e5"></b><b style="--f:#fdd835"></b><b style="--f:#fb8c00"></b><b style="--f:#e53935"></b><b style="--f:#fb8c00"></b><b style="--f:#f5f5f5"></b><b style="--f:#fdd835"></b></div><span class="tag">7x7</span><small>스티커 294개</small></li></ul>
+    </div>
+  </section>
+
+  <section id="shapes" aria-labelledby="shapes-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker hue-red">새로운 모양</span>
+        <h2 class="title-drop" id="shapes-title">큐브는 시작일 뿐</h2>
+        <p>풀어도 되고 2048로 즐겨도 되는 새로운 퍼즐 3종, 그리고 ‘완성’의 의미를 바꾸는 특수 큐브 5종.</p>
+      </div>
+      <ul class="shapes"><li class="shape slab reveal"><svg viewBox="0 0 120 112" aria-hidden="true"><defs><linearGradient id="shp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs><polygon points="60,8 8,104 112,104" fill="#0f0f18" stroke="#0f0f18" stroke-width="8" stroke-linejoin="round"/><polygon points="60.00,8.00 42.67,40.00 77.33,40.00" fill="#43a047" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="42.67,40.00 25.33,72.00 60.00,72.00" fill="#1e88e5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="42.67,40.00 60.00,72.00 77.33,40.00" fill="#f5f5f5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="77.33,40.00 60.00,72.00 94.67,72.00" fill="#e53935" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="25.33,72.00 8.00,104.00 42.67,104.00" fill="#1e88e5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="25.33,72.00 42.67,104.00 60.00,72.00" fill="#43a047" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="60.00,72.00 42.67,104.00 77.33,104.00" fill="#e53935" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="60.00,72.00 77.33,104.00 94.67,72.00" fill="#fdd835" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="94.67,72.00 77.33,104.00 112.00,104.00" fill="#fdd835" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="60,8 8,104 112,104" fill="url(#shp)"/></svg><div><h3>피라미드</h3><p>조각 아홉 개로 된 삼각형 면 네 개. 꼭짓점만, 또는 아래 층과 함께 돕니다.</p></div></li><li class="shape slab reveal"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="shs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs><rect x="6" y="6" width="108" height="108" rx="8" fill="#0f0f18"/><polygon points="60.00,10.00 110.00,60.00 60.00,110.00 10.00,60.00" fill="#f5f5f5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="10.00,10.00 60.00,10.00 10.00,60.00" fill="#e53935" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="110.00,10.00 110.00,60.00 60.00,10.00" fill="#1e88e5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="110.00,110.00 60.00,110.00 110.00,60.00" fill="#fdd835" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="10.00,110.00 10.00,60.00 60.00,110.00" fill="#43a047" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><rect x="10" y="10" width="100" height="100" fill="url(#shs)"/></svg><div><h3>비스듬한 큐브</h3><p>조각 다섯 개로 된 면 여섯 개. 꼭짓점을 돌리면 큐브의 절반이 함께 돕니다.</p></div></li><li class="shape slab reveal"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="shd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs><polygon points="60.00,8.00 111.36,45.31 91.74,105.69 28.26,105.69 8.64,45.31" fill="#0f0f18" stroke="#0f0f18" stroke-width="8" stroke-linejoin="round"/><polygon points="60.00,39.32 81.57,54.99 73.33,80.35 46.67,80.35 38.43,54.99" fill="#f5f5f5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="60.00,8.00 78.49,21.43 60.00,39.32 41.51,21.43" fill="#e53935" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="78.49,21.43 92.87,31.88 81.57,54.99 60.00,39.32" fill="#1e88e5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="111.36,45.31 104.30,67.05 81.57,54.99 92.87,31.88" fill="#fdd835" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="104.30,67.05 98.80,83.95 73.33,80.35 81.57,54.99" fill="#fb8c00" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="91.74,105.69 68.89,105.69 73.33,80.35 98.80,83.95" fill="#1e88e5" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="68.89,105.69 51.11,105.69 46.67,80.35 73.33,80.35" fill="#43a047" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="28.26,105.69 21.20,83.95 46.67,80.35 51.11,105.69" fill="#fb8c00" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="21.20,83.95 15.70,67.05 38.43,54.99 46.67,80.35" fill="#e53935" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="8.64,45.31 27.13,31.88 38.43,54.99 15.70,67.05" fill="#43a047" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="27.13,31.88 41.51,21.43 60.00,39.32 38.43,54.99" fill="#fdd835" stroke="#0f0f18" stroke-width="2.4" stroke-linejoin="round"/><polygon points="60.00,8.00 111.36,45.31 91.74,105.69 28.26,105.69 8.64,45.31" fill="url(#shd)"/></svg><div><h3>십이면체</h3><p>조각 열한 개로 된 오각형 면 열두 개. 면은 1/5바퀴 돕니다.</p></div></li></ul>
+      <div class="variants slab reveal">
+        <h3>특수 큐브</h3>
+        <ul><li class="socket"><b>화살표</b><span>모든 화살표가 같은 면의 나머지 화살표와 같은 방향을 가리켜야 해요.</span></li><li class="socket"><b>그림</b><span>각 면이 그림이에요. 여섯 장 모두 빠짐없이 바른 방향으로 완성하세요.</span></li><li class="socket"><b>미로</b><span>색은 없고 길만 있어요. 끊긴 선이 하나도 없을 때까지 돌리세요.</span></li><li class="socket"><b>미러</b><span>모두 은색, 조각마다 크기가 달라요. 다시 평평한 상자가 되면 완성.</span></li><li class="socket"><b>블라인드</b><span>외우고 나면 색이 회색으로 바뀌어요. 맞추면 색이 돌아옵니다.</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="learn" aria-label="튜터 내장 · 직접 만든 48개 레벨">
+    <div class="wrap">
+      <div class="feature reveal">
+        <div class="feature-text">
+          <span class="kicker hue-green">튜터 내장</span>
+          <h2 class="title-drop">큐브를 처음 맞춰 본다면? 한 수씩 배워요</h2>
+          <p>내장 튜터가 3x3 풀이를 7단계로 안내합니다. 움직일 조각을 밝혀 주고, 돌릴 방향을 그려서 보여 줘요. 색상 기호는 모든 색에 모양을 붙여 주어, 색을 구별하지 않고도 큐브를 풀 수 있어요.</p>
+        </div>
+        <div class="feature-media"><div class="phone socket"><img src="../assets/shots/ko/05_tutor.webp" width="540" height="960" alt="튜터 내장: 큐브를 처음 맞춰 본다면? 한 수씩 배워요" loading="lazy" decoding="async"></div></div>
+      </div>
+      <div class="feature flip reveal">
+        <div class="feature-text">
+          <span class="kicker hue-orange">직접 만든 48개 레벨</span>
+          <h2 class="title-drop">모든 레벨에 완벽한 해답이 숨어 있어요</h2>
+          <p>모든 레벨은 고정된 퍼즐입니다. 언제나 같은 큐브가 같은 배치로 주어져요. 판에 타일 몇 개만 남기거나, 특정 숫자를 만들거나, 목표 점수를 달성하세요. 적은 이동으로 끝내면 별 3개.</p>
+        </div>
+        <div class="feature-media"><div class="phone socket"><img src="../assets/shots/ko/07_campaign.webp" width="540" height="960" alt="직접 만든 48개 레벨: 모든 레벨에 완벽한 해답이 숨어 있어요" loading="lazy" decoding="async"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens" aria-labelledby="screens-title">
+    <div class="wrap">
+      <div class="gallery-head section-head reveal" style="max-width:none">
+        <div>
+          <span class="kicker hue-blue">화면</span>
+          <h2 class="title-drop" id="screens-title">움직이는 모습을 보세요</h2>
+        </div>
+        <div class="gallery-ctrl">
+          <button class="key key--night key--icon" type="button" data-scroll="-1" aria-label="이전"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span></button>
+          <button class="key key--night key--icon" type="button" data-scroll="1" aria-label="다음"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span></button>
+        </div>
+      </div>
+      <ul class="shots"><li><figure><button type="button" data-full="../assets/shots/ko/01_legends.webp" aria-label="돌리고 × 합치고: 두 전설, 하나의 큐브"><div class="phone socket"><img src="../assets/shots/ko/01_legends.webp" width="540" height="960" alt="돌리고 × 합치고: 두 전설, 하나의 큐브" loading="lazy" decoding="async"></div></button><figcaption>두 전설, 하나의 큐브</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/ko/02_question.webp" aria-label="한 번만 돌리면: 1024 + 1024 = ?"><div class="phone socket"><img src="../assets/shots/ko/02_question.webp" width="540" height="960" alt="한 번만 돌리면: 1024 + 1024 = ?" loading="lazy" decoding="async"></div></button><figcaption>1024 + 1024 = ?</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/ko/03_shapes.webp" aria-label="새로운 모양: 큐브는 시작일 뿐"><div class="phone socket"><img src="../assets/shots/ko/03_shapes.webp" width="540" height="960" alt="새로운 모양: 큐브는 시작일 뿐" loading="lazy" decoding="async"></div></button><figcaption>큐브는 시작일 뿐</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/ko/04_modes.webp" aria-label="8가지 게임 모드: 기분 따라 고르는 모드"><div class="phone socket"><img src="../assets/shots/ko/04_modes.webp" width="540" height="960" alt="8가지 게임 모드: 기분 따라 고르는 모드" loading="lazy" decoding="async"></div></button><figcaption>기분 따라 고르는 모드</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/ko/05_tutor.webp" aria-label="튜터 내장: 큐브를 처음 맞춰 본다면? 한 수씩 배워요"><div class="phone socket"><img src="../assets/shots/ko/05_tutor.webp" width="540" height="960" alt="튜터 내장: 큐브를 처음 맞춰 본다면? 한 수씩 배워요" loading="lazy" decoding="async"></div></button><figcaption>큐브를 처음 맞춰 본다면? 한 수씩 배워요</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/ko/06_sizes.webp" aria-label="6가지 큐브 크기: 작게 시작해서 거대하게"><div class="phone socket"><img src="../assets/shots/ko/06_sizes.webp" width="540" height="960" alt="6가지 큐브 크기: 작게 시작해서 거대하게" loading="lazy" decoding="async"></div></button><figcaption>작게 시작해서 거대하게</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/ko/07_campaign.webp" aria-label="직접 만든 48개 레벨: 모든 레벨에 완벽한 해답이 숨어 있어요"><div class="phone socket"><img src="../assets/shots/ko/07_campaign.webp" width="540" height="960" alt="직접 만든 48개 레벨: 모든 레벨에 완벽한 해답이 숨어 있어요" loading="lazy" decoding="async"></div></button><figcaption>모든 레벨에 완벽한 해답이 숨어 있어요</figcaption></figure></li><li><figure><button type="button" data-full="../assets/shots/ko/08_daily.webp" aria-label="연속 기록을 이어가세요: 매일 새로운 큐브, 모두에게 똑같이"><div class="phone socket"><img src="../assets/shots/ko/08_daily.webp" width="540" height="960" alt="연속 기록을 이어가세요: 매일 새로운 큐브, 모두에게 똑같이" loading="lazy" decoding="async"></div></button><figcaption>매일 새로운 큐브, 모두에게 똑같이</figcaption></figure></li></ul>
+    </div>
+    <dialog class="lightbox" id="lightbox">
+      <img src="data:," alt="">
+      <form method="dialog"><button class="key key--night key--icon" aria-label="닫기"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span></button></form>
+    </dialog>
+  </section>
+
+  <section id="play-games" aria-labelledby="pgs-title">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="kicker hue-green">Google Play 게임즈</span>
+        <h2 class="title-drop" id="pgs-title">어떤 폰에서든 이어지는 진행 상황</h2>
+        <p>선택 사항입니다. Google Play 게임즈를 사용하면 게임이 자동으로 연결돼요. 사용하지 않아도 언제든 플레이할 수 있어요.</p>
+      </div>
+      <ul class="pgs"><li class="slab hued reveal hue-gold"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21V11h8v10M3 21v-6h5M16 21v-8h5v8M2 21h20"/><path d="M12 3l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2L8.8 5.3 11 5z" fill="currentColor" stroke="none"/></svg></span><h3>리더보드</h3><p>최고 점수와 가장 빠른 풀이 기록이 리더보드에 올라갑니다.</p></li><li class="slab hued reveal hue-violet"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3l2.5 6M16 3l-2.5 6"/><circle cx="12" cy="15" r="6"/><path d="M12 12.2l.9 1.8 2 .3-1.45 1.4.34 2-1.8-.95-1.8.95.35-2L9.1 14.3l2-.3z" fill="currentColor" stroke="none"/></svg></span><h3>업적</h3><p>모든 모드에서 플레이하며 업적을 획득하세요.</p></li><li class="slab hued reveal hue-blue"><span class="glyph"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18.5h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.6 9.1 4.7 4.7 0 0 0 7 18.5z"/><path d="M12 15.5v-5M9.8 12.6L12 10.4l2.2 2.2"/></svg></span><h3>클라우드 저장</h3><p>기록, 캠페인 별, 오늘의 큐브 결과가 Google 계정에 저장되어 새 폰에서도 이어서 플레이할 수 있어요.</p></li></ul>
+    </div>
+  </section>
+
+  <hr class="seam">
+  <section id="privacy" aria-labelledby="privacy-policy">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker hue-green">개인정보</span>
+        <p class="display glance-title">한눈에 보는 개인정보 보호</p>
+      </div>
+      <ul class="glance"><li class="slab hued reveal hue-green"><b><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-3.6 3.9-6 7.5-6s6.7 2.4 7.5 6M3 3l18 18"/></svg>계정 불필요</b><p>가입할 필요가 없어요. 게임은 완전히 오프라인으로 플레이됩니다.</p></li><li class="slab hued reveal hue-blue"><b><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M3 3l18 18"/></svg>분석 없음</b><p>플레이 방식을 추적하지 않습니다. 저희는 서버를 운영하지 않으며 사용자의 데이터를 전혀 받지 않습니다.</p></li><li class="slab hued reveal hue-gold"><b><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 15l2.2-6 2.2 6M7.7 13h3M14 9v6h1.4a3 3 0 0 0 0-6H14z"/></svg>Google AdMob 광고</b><p>배너, 일부 전면 광고, 선택형 보상형 동영상. AdMob이 광고 ID를 사용할 수 있습니다.</p></li><li class="slab hued reveal hue-violet"><b><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8h10a4.5 4.5 0 0 1 4.4 5.4l-.8 3.8a2.3 2.3 0 0 1-4 .9L14.7 16H9.3l-1.9 2.1a2.3 2.3 0 0 1-4-.9l-.8-3.8A4.5 4.5 0 0 1 7 8z"/><path d="M8 11v3M6.5 12.5h3"/><circle cx="16" cy="11.5" r=".6" fill="currentColor"/><circle cx="17.5" cy="13.5" r=".6" fill="currentColor"/></svg>Play Games는 선택 사항</b><p>점수, 업적, 진행 상황은 Google Play 게임즈를 사용할 때만 Google로 전송됩니다.</p></li></ul>
+      <div class="policy">
+      <div class="policy-head">
+        <div>
+          <h2 class="title-drop" id="privacy-policy">개인정보처리방침</h2>
+          <p class="updated">최종 업데이트: <time datetime="2026-12">2026년 12월 (버전 1.4.0)</time></p>
+        </div>
+        <a class="key key--night key--sm" href="mailto:ahmet.altun60@gmail.com"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>ahmet.altun60@gmail.com</span></a>
+      </div>
+      <nav class="toc slab" aria-label="목차">
+        <b>목차</b>
+        <ol><li><a href="#device">기기에 보관되는 데이터</a></li><li><a href="#play-games">Google Play 게임즈(선택 사항)</a></li><li><a href="#ads">광고(Google AdMob)</a></li><li><a href="#other">앱의 기타 서비스</a></li><li><a href="#not">저희가 하지 않는 일</a></li><li><a href="#children">아동</a></li><li><a href="#security">보안</a></li><li><a href="#retention">데이터 보관 및 삭제</a></li><li><a href="#rights">사용자의 권리와 선택</a></li><li><a href="#changes">방침의 변경</a></li><li><a href="#contact">문의</a></li></ol>
+      </nav>
+      <article class="policy-body">
+        <p class="intro">본 방침은 <strong>2048 퍼즐 큐브: 돌리고 합치기</strong>(이하 ‘앱’, Android 패키지 <code>com.ahmetaltun.cube2048</code>)가 정보를 어떻게 처리하는지, 그 정보가 어디로 전달되는지, 사용자에게 어떤 선택권이 있는지 설명합니다. 요약하면, 계정이 필요 없고 앱에는 분석 기능이 없으며, 개발자인 저희는 서버를 운영하지 않고 사용자의 게임 데이터를 전혀 받지 않습니다.</p>
+        <section id="device" aria-labelledby="device-h"><h3 id="device-h">기기에 보관되는 데이터</h3><p>게임 플레이를 위해 앱은 다음 정보를 사용자의 휴대전화에 보관합니다.</p><ul><li><strong>설정</strong>: 언어, 사운드, 음악, 진동, 색상 기호 및 이와 유사한 환경설정.</li><li><strong>진행 중인 게임</strong>: 나중에 이어서 플레이할 수 있도록 보관합니다.</li><li><strong>기록</strong>: 최고 점수, 최단 시간, 최소 이동 횟수.</li><li><strong>진행 상황</strong>: 캠페인 별, 오늘의 큐브 결과와 연속 기록, 통계 및 게임 기록.</li></ul><p>기록은 Android의 보안 저장소에 보관되며, 변조할 수 없도록 AES-256으로 암호화되고 HMAC-SHA256으로 서명됩니다. 그 밖의 모든 정보는 앱 내부의 로컬 데이터베이스에 보관됩니다. 이 정보는 저희에게 전송되지 않습니다.</p></section>
+        <section id="play-games" aria-labelledby="play-games-h"><h3 id="play-games-h">Google Play 게임즈(선택 사항)</h3><p>기기에서 Google Play 게임즈를 사용하는 경우 앱이 자동으로 연결됩니다. 이를 통해 다음 정보가 Google로 전송되며 사용자의 Play Games 프로필에 연결됩니다.</p><ul><li><strong>리더보드</strong>: 점수와 풀이 시간. Play Games 프로필 설정에 따라 다른 플레이어에게 표시될 수 있습니다.</li><li>사용자가 달성한 <strong>업적</strong>.</li><li><strong>저장된 게임</strong>: 기록, 캠페인 진행 상황, 오늘의 큐브 결과, 게임 기록을 담은 하나의 저장 데이터로, 다른 기기에서 이어서 플레이할 수 있도록 Google 계정에 저장됩니다.</li></ul><p>설정과 진행 중인 게임은 업로드되지 않으며 기기에 남습니다. Google은 이 데이터를 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>에 따라 처리합니다. Google Play 게임즈 없이도 플레이할 수 있으며, Google Play 게임즈 설정에서 게임의 데이터 또는 Play Games 프로필 전체를 삭제할 수 있습니다.</p></section>
+        <section id="ads" aria-labelledby="ads-h"><h3 id="ads-h">광고(Google AdMob)</h3><p>앱은 무료이며 <strong>Google AdMob</strong> 광고로 운영됩니다.</p><ul><li>화면 하단의 <strong>배너</strong>,</li><li>일부 게임 사이에 표시되는 <strong>전면 광고</strong>,</li><li>다시 섞기, 힌트 또는 두 번째 기회를 받을 수 있는 선택형 <strong>보상형 동영상</strong>. 시청 여부는 언제나 사용자가 선택합니다.</li></ul><p>광고를 표시하고 성과를 측정하기 위해 AdMob은 기기의 <strong>광고 ID</strong>, IP 주소(및 이를 바탕으로 추정한 대략적인 위치), 모델, 운영체제, 언어 등의 기기 정보, 광고와의 상호작용 정보를 수집하고 사용할 수 있습니다. Google은 이 정보를 광고 게재, 광고 노출 빈도 제한, 부정 행위 방지 및 허용되는 경우 광고 맞춤설정에 사용합니다. <a href="https://policies.google.com/technologies/partner-sites">Google 서비스를 사용하는 앱의 정보를 Google이 사용하는 방법</a>과 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참고하시기 바랍니다.</p><p>광고 ID를 재설정 또는 삭제하거나 맞춤 광고를 거부하려면 Android의 <strong>설정 › 개인정보 보호 › 광고</strong>(기기에 따라 <strong>설정 › Google › 광고</strong>)에서 변경할 수 있습니다.</p></section>
+        <section id="other" aria-labelledby="other-h"><h3 id="other-h">앱의 기타 서비스</h3><ul><li><strong>Firebase.</strong> 앱은 Google Firebase의 핵심 라이브러리를 실행하며, 이 라이브러리 자체는 분석 데이터를 수집하지 않습니다. 앱은 Firebase Analytics, Crashlytics 또는 데이터를 수집하는 그 밖의 Firebase 서비스를 사용하지 <strong>않습니다</strong>. (<a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호 정보</a>)</li><li><strong>평가 요청.</strong> 앱은 Google Play 자체의 리뷰 대화상자를 표시할 수 있습니다. 사용자가 남긴 평점이나 리뷰는 Google Play가 처리합니다.</li><li><strong>공유.</strong> 오늘의 큐브 결과를 공유하기로 선택하면 앱은 큐브 이미지를 Android 공유 시트에 전달합니다. 이미지는 사용자가 선택한 앱으로만 전송됩니다.</li><li><strong>연결 확인.</strong> 앱은 보상형 동영상을 제안하기 전 등에 네트워크를 사용할 수 있는지 기기에서 확인합니다. 저희에게 전송되는 정보는 없습니다.</li></ul></section>
+        <section id="not" aria-labelledby="not-h"><h3 id="not-h">저희가 하지 않는 일</h3><ul><li>계정, 이름, 이메일 주소, 전화번호, 연락처 또는 정확한 위치 정보를 요구하지 않습니다.</li><li>분석 도구나 오류 보고 도구를 사용하지 않으며, 플레이 방식을 추적하지 않습니다.</li><li>서버를 운영하지 않습니다. 개발자인 저희는 사용자의 게임 데이터를 받지 않습니다.</li><li>사용자에 관한 어떤 정보도 판매하거나 대여하지 않습니다.</li></ul></section>
+        <section id="children" aria-labelledby="children-h"><h3 id="children-h">아동</h3><p>게임 콘텐츠는 모든 연령에 적합하지만, 앱은 아동을 위해 설계되거나 아동을 대상으로 하지 않으며 Google Play의 가족 프로그램에 속하지 않습니다. 저희는 13세 미만 또는 거주 지역의 디지털 동의 연령 미만인 아동의 개인정보를 고의로 수집하지 않습니다. 아동이 저희에게 개인정보를 제공했다고 생각되시면 연락해 주십시오. 해당 정보를 삭제하겠습니다.</p></section>
+        <section id="security" aria-labelledby="security-h"><h3 id="security-h">보안</h3><p>기기의 기록은 암호화(AES-256)되고 서명(HMAC-SHA256)됩니다. AdMob 또는 Google Play 게임즈를 통해 Google로 전송되는 데이터는 Google 자체 소프트웨어가 암호화된 연결로 전송합니다. 저희는 사용자 데이터의 사본을 보관하지 않으므로, 데이터가 유출될 수 있는 저희 서버도 존재하지 않습니다.</p></section>
+        <section id="retention" aria-labelledby="retention-h"><h3 id="retention-h">데이터 보관 및 삭제</h3><p>기기의 데이터는 사용자가 삭제할 때까지 남아 있습니다. <strong>설정 › 애플리케이션 › 2048 퍼즐 큐브 › 저장공간 › 데이터 삭제</strong>에서 삭제하거나 앱을 제거하면 됩니다. 저장된 게임, 리더보드 항목, 업적은 Google Play 게임즈 설정에서 삭제할 때까지 Google에 남아 있습니다. 광고 데이터는 Google이 자체 정책에 따라 보관합니다.</p></section>
+        <section id="rights" aria-labelledby="rights-h"><h3 id="rights-h">사용자의 권리와 선택</h3><p>거주 지역에 따라 GDPR, UK GDPR, 튀르키예의 KVKK, CCPA 등의 법률은 개인정보의 열람, 정정, 삭제를 요구하고 그 이용에 이의를 제기할 권리를 보장합니다. 저희는 사용자에 관한 개인정보를 보유하지 않으므로, 해당 데이터는 Google이 보유하고 있습니다. 이 데이터는 <a href="https://myaccount.google.com/">myaccount.google.com</a>, Google Play 게임즈 설정, 기기의 광고 설정에서 관리할 수 있습니다. 도움이 필요하시면 연락해 주십시오. 최선을 다해 돕겠습니다.</p></section>
+        <section id="changes" aria-labelledby="changes-h"><h3 id="changes-h">방침의 변경</h3><p>앱의 정보 처리 방식이 달라지는 경우, 변경 사항이 적용되기 전에 이 페이지와 상단의 날짜를 업데이트하겠습니다.</p></section>
+        <section id="contact" aria-labelledby="contact-h"><h3 id="contact-h">문의</h3><p>본 방침이나 사용자 데이터에 관해 궁금한 점이 있으신가요? <a href="mailto:ahmet.altun60@gmail.com">ahmet.altun60@gmail.com</a>로 문의해 주십시오. 문의하시는 경우, 이메일 주소와 메시지는 답변을 위해서만 사용합니다.</p></section>
+        <p class="note socket">본 방침은 11개 언어로 제공됩니다. 번역본과 영어 원문의 내용이 다를 경우 영어 원문이 우선합니다.</p>
+      </article>
+    </div>
+      <div class="policy-foot"><a class="key key--night key--sm" href="../ko/privacy/"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.5"/></svg>별도 페이지로 열기</span></a></div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="../ko/"><img src="../assets/img/icon-160.webp" width="40" height="40" alt=""><b>2048 퍼즐 큐브: 돌리고 합치기</b></a>
+      <p class="tag">돌리기 × 합치기</p>
+      <a class="key key--sm" href="https://play.google.com/store/apps/details?id=com.ahmetaltun.cube2048&amp;hl=ko" rel="noopener"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor" stroke="none"/></svg>Google Play에서 다운로드</span></a>
+    </div>
+    <div>
+      <h2>문의</h2>
+      <ul>
+        <li><a href="../ko/privacy/">개인정보처리방침</a></li>
+        <li><a href="mailto:ahmet.altun60@gmail.com">ahmet.altun60@gmail.com</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.ahmetaltun.cube2048&amp;hl=ko" rel="noopener">Google Play</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>언어</h2>
+      <ul class="langs"><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../pt/" hreflang="pt-PT" lang="pt-PT" data-lang="pt">Português</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="../ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="../zh-tw/" hreflang="zh-Hant-TW" lang="zh-Hant-TW" data-lang="zh-tw">繁體中文</a></li></ul>
+    </div>
+    <div class="legal">
+      <p>© 2026 2048 퍼즐 큐브: 돌리고 합치기. 모든 권리 보유.</p>
+      <p>Google Play 및 Google Play 게임즈는 Google LLC의 상표입니다.</p>
+    </div>
+  </div>
+</footer>
+<script type="application/json" id="lang-data">{"current":"ko","langs":{"en":{"lang":"en","dir":"ltr","native":"English","suggest":"This page is available in English.","switch":"Show in English","close":"Close","href":"../"},"tr":{"lang":"tr","dir":"ltr","native":"Türkçe","suggest":"Bu sayfa Türkçe olarak da var.","switch":"Türkçe göster","close":"Kapat","href":"../tr/"},"de":{"lang":"de","dir":"ltr","native":"Deutsch","suggest":"Diese Seite gibt es auch auf Deutsch.","switch":"Auf Deutsch anzeigen","close":"Schließen","href":"../de/"},"es":{"lang":"es","dir":"ltr","native":"Español","suggest":"Esta página también está disponible en español.","switch":"Ver en español","close":"Cerrar","href":"../es/"},"fr":{"lang":"fr","dir":"ltr","native":"Français","suggest":"Cette page existe aussi en français.","switch":"Afficher en français","close":"Fermer","href":"../fr/"},"pt":{"lang":"pt-PT","dir":"ltr","native":"Português","suggest":"Esta página também está disponível em português.","switch":"Ver em português","close":"Fechar","href":"../pt/"},"ru":{"lang":"ru","dir":"ltr","native":"Русский","suggest":"Эта страница есть и на русском.","switch":"Показать на русском","close":"Закрыть","href":"../ru/"},"ar":{"lang":"ar","dir":"rtl","native":"العربية","suggest":"هذه الصفحة متاحة أيضًا باللغة العربية.","switch":"العرض بالعربية","close":"إغلاق","href":"../ar/"},"ja":{"lang":"ja","dir":"ltr","native":"日本語","suggest":"このページは日本語でもご覧いただけます。","switch":"日本語で表示","close":"閉じる","href":"../ja/"},"ko":{"lang":"ko","dir":"ltr","native":"한국어","suggest":"이 페이지는 한국어로도 볼 수 있습니다.","switch":"한국어로 보기","close":"닫기","href":"../ko/"},"zh-tw":{"lang":"zh-Hant-TW","dir":"ltr","native":"繁體中文","suggest":"此頁面也提供繁體中文版本。","switch":"以繁體中文顯示","close":"關閉","href":"../zh-tw/"}}}</script>
+<script src="../assets/site.js?v=140-tpja8p" defer></script>
+</body>
+</html>

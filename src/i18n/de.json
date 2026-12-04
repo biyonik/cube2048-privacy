@@ -1,0 +1,199 @@
+{
+  "code": "de",
+  "htmlLang": "de",
+  "playLang": "de",
+  "dir": "ltr",
+  "native": "Deutsch",
+  "captionKey": "de",
+  "shotDir": "de-DE",
+  "appName": "2048 Denk-Würfel",
+  "meta": {
+    "title": "2048 Denk-Würfel · 2048 auf einem Drehwürfel",
+    "description": "2048 auf einem Drehwürfel. Dreh eine Ebene, verbinde gleiche Zahlen. 8 Modi, 6 Würfelgrößen, 3 neue Formen, 48 Level, ein Tageswürfel. Gratis, offline.",
+    "privacyTitle": "Datenschutzerklärung · 2048 Denk-Würfel",
+    "privacyDescription": "Was 2048 Denk-Würfel mit Informationen macht: kein Konto, keine Analyse, Werbung über Google AdMob, Google Play Spiele optional."
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "navHow": "So wird gespielt",
+    "navModes": "Modi",
+    "navShapes": "Formen",
+    "navScreens": "Screenshots",
+    "navPrivacy": "Datenschutz",
+    "language": "Sprache",
+    "getIt": "Jetzt bei Google Play",
+    "getItShort": "Google Play",
+    "home": "Startseite",
+    "backHome": "Zurück zur Spielseite",
+    "toTop": "Nach oben",
+    "contents": "Inhalt",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "langSuggest": "Diese Seite gibt es auch auf Deutsch.",
+    "langSwitch": "Auf Deutsch anzeigen",
+    "close": "Schließen",
+    "notFoundTitle": "Diese Seite hat sich aus dem Blickfeld gedreht",
+    "notFoundText": "Die gesuchte Seite gibt es hier nicht. Das Spiel und die Datenschutzerklärung sind nur einen Tipp entfernt."
+  },
+  "hero": {
+    "lede": "2048 auf einem Drehwürfel. Kein Raster zum Wischen, sondern ein Würfel zum Drehen.",
+    "sub": "Zieh eine Ebene, bring gleiche Zahlen auf derselben Seite zusammen und sieh zu, wie sie verschmelzen. Die Farben wandern mit den Zahlen, genau wie bei einem echten Würfel.",
+    "facts": ["Kostenlos", "Läuft offline", "Kein Konto", "11 Sprachen"],
+    "cubeHint": "Ziehen, um den Würfel von allen Seiten zu sehen",
+    "cubeLabel": "Ein animierter 3x3-Zahlenwürfel, der ab und zu eine Ebene dreht"
+  },
+  "how": {
+    "kicker": "So wird gespielt",
+    "title": "Drei Regeln. Endlos viele Drehungen.",
+    "steps": [
+      {
+        "title": "Eine Ebene drehen",
+        "text": "Zieh über ein Feld, und seine Ebene folgt deinem Finger. Lass nach der Hälfte los, und sie dreht sich. Zieh den Hintergrund, um dich umzusehen – das kostet keinen Zug."
+      },
+      {
+        "title": "Gleiche Zahlen verschmelzen",
+        "text": "Nach einer Drehung verschmelzen gleiche Zahlen, die auf derselben Seite nebeneinander landen, und verdoppeln sich. Die Karte in der Ecke klappt alle sechs Seiten auf, damit nichts unbemerkt verschmilzt."
+      },
+      {
+        "title": "Farben zahlen sich aus",
+        "text": "Zwei Plättchen derselben Farbe verschmelzen für doppelte Punkte. Mach eine ganze Seite einfarbig, und es gibt einen großen Bonus."
+      }
+    ]
+  },
+  "modes": {
+    "lede": "Plane das Leeren, lauf gegen die Uhr, lass dich vom Flow treiben oder dreh einfach den Würfel. Jeder Modus hat seine eigene Seite.",
+    "items": {
+      "puzzle2048": { "name": "2048", "text": "Ein voller Würfel, der sich nur leert: Jede Verbindung ist ein Plättchen weniger, also erst denken, dann drehen." },
+      "flow": { "name": "Flow", "text": "Nach jedem Dreh ein neues Plättchen. Schaffe 2048, bevor der Würfel überläuft." },
+      "daily": { "name": "Tageswürfel", "text": "Jeden Tag ein Brett für alle. Halte deine Serie und teile dein Ergebnis als Bild des aufgeklappten Würfels." },
+      "classic": { "name": "Klassisch", "text": "Löse den Würfel Farbe für Farbe und sieh dir deine Lösung danach Zug für Zug noch einmal an." },
+      "pattern": { "name": "Muster", "text": "Verwandle den gemischten Würfel in ein Bild: Schachbrett, Streifen, Punkte. Mit einem Muster des Tages." },
+      "sprint": { "name": "Sprint", "text": "Das sich leerende Brett gegen einen Countdown von 90, 180 oder 300 Sekunden." },
+      "campaign": { "name": "Kampagne", "text": "48 handgemachte Rätsel in vier Paketen. Drei Sterne für wenige Züge." },
+      "zen": { "name": "Endlosmodus", "text": "Keine Uhr, kein Game Over. Spiel, so lange du willst." }
+    }
+  },
+  "sizes": {
+    "text": "Von 2x2 bis 7x7. Auf einem Würfel, der sich nie wieder füllt, reicht nur beim 7x7 der Wert für ein echtes 2048-Plättchen.",
+    "stickers": "{n} Felder"
+  },
+  "shapes": {
+    "text": "Drei neue Rätsel zum Lösen oder für 2048 und fünf Spezialwürfel, die neu bestimmen, was „gelöst“ heißt.",
+    "items": [
+      { "name": "Pyramide", "text": "Vier Dreiecksseiten aus je neun Teilen. Eine Spitze dreht sich allein oder mit der Ebene darunter." },
+      { "name": "Schiefer Würfel", "text": "Sechs Seiten aus je fünf Teilen. Eine Ecke dreht den halben Würfel mit." },
+      { "name": "Dodekaeder", "text": "Zwölf Fünfeckseiten aus je elf Teilen. Eine Seite dreht sich um ein Fünftel." }
+    ],
+    "cubesTitle": "Spezialwürfel",
+    "cubes": [
+      { "name": "Pfeile", "text": "Jeder Pfeil muss in dieselbe Richtung zeigen wie die übrigen seiner Seite." },
+      { "name": "Bilder", "text": "Jede Seite ist ein Bild. Setze alle sechs vollständig und aufrecht wieder zusammen." },
+      { "name": "Labyrinth", "text": "Keine Farben, nur Wege. Dreh, bis kein Weg mehr offen endet." },
+      { "name": "Spiegel", "text": "Alles silbern, jedes Teil anders groß. Fertig, wenn er wieder ein glatter Quader ist." },
+      { "name": "Blind", "text": "Präg ihn dir ein, dann werden die Farben grau. Gelöst, kehren sie zurück." }
+    ]
+  },
+  "tutor": {
+    "text": "Ein eingebauter Tutor führt dich in sieben Schritten durch eine 3x3-Lösung: Er lässt das Teil leuchten, das bewegt werden muss, und zeichnet die nötige Drehung ein. Farbsymbole geben jeder Farbe eine Form, sodass sich der Würfel auch lösen lässt, ohne Farben unterscheiden zu müssen."
+  },
+  "campaign": {
+    "text": "Jedes Level ist ein festes Rätsel: derselbe Würfel, jedes Mal gleich ausgeteilt. Leere das Brett bis auf wenige Plättchen, erreiche eine Zahl oder knack eine Punktzahl. Drei Sterne, wenn du mit wenigen Zügen fertig wirst."
+  },
+  "screens": {
+    "kicker": "Screenshots",
+    "title": "In Bewegung erleben"
+  },
+  "games": {
+    "kicker": "Google Play Spiele",
+    "title": "Dein Fortschritt auf jedem Handy",
+    "text": "Optional. Wenn du Google Play Spiele nutzt, verbindet sich das Spiel von selbst damit. Du kannst jederzeit auch ohne spielen.",
+    "items": [
+      { "title": "Bestenlisten", "text": "Deine besten Ergebnisse und schnellsten Lösungen landen in den Bestenlisten." },
+      { "title": "Erfolge", "text": "Sammle beim Spielen Erfolge, in jedem Modus." },
+      { "title": "Cloud-Speicherung", "text": "Rekorde, Kampagnensterne und Tagesergebnisse werden in deinem Google-Konto gesichert, sodass ein neues Handy da weitermacht, wo du aufgehört hast." }
+    ]
+  },
+  "glance": {
+    "kicker": "Datenschutz",
+    "title": "Datenschutz auf einen Blick",
+    "items": [
+      { "title": "Kein Konto", "text": "Keine Anmeldung nötig. Das Spiel läuft komplett offline." },
+      { "title": "Keine Analyse", "text": "Niemand verfolgt, wie du spielst. Wir betreiben keine Server und erhalten keine deiner Daten." },
+      { "title": "Werbung über Google AdMob", "text": "Ein Banner, einige Vollbildanzeigen und optionale Belohnungsvideos. AdMob kann deine Werbe-ID verwenden." },
+      { "title": "Play Games ist optional", "text": "Ergebnisse, Erfolge und Fortschritt gehen nur an Google, wenn du Google Play Spiele nutzt." }
+    ],
+    "full": "Vollständige Datenschutzerklärung lesen",
+    "standalone": "Als eigene Seite öffnen"
+  },
+  "policy": {
+    "title": "Datenschutzerklärung",
+    "updatedLabel": "Zuletzt aktualisiert",
+    "updated": "Dezember 2026 (Version 1.4.0)",
+    "intro": "Diese Datenschutzerklärung beschreibt, was <strong>2048 Denk-Würfel</strong> (die „App“, Android-Paket <code>com.ahmetaltun.cube2048</code>) mit Informationen macht, wohin diese Informationen gelangen und welche Wahlmöglichkeiten Sie haben. Kurz gesagt: Sie brauchen kein Konto, die App enthält keine Analysefunktionen, und wir als Entwickler betreiben keine Server und erhalten keine Ihrer Spieldaten.",
+    "translationNote": "Diese Datenschutzerklärung ist in 11 Sprachen verfügbar. Weicht eine Übersetzung vom englischen Text ab, gilt der englische Text.",
+    "sections": [
+      {
+        "id": "device",
+        "title": "Daten, die auf Ihrem Gerät bleiben",
+        "html": "<p>Damit Sie spielen können, speichert die App Folgendes auf Ihrem Smartphone:</p><ul><li><strong>Einstellungen</strong>: Sprache, Ton, Musik, Vibration, Farbsymbole und ähnliche Vorlieben.</li><li><strong>Das laufende Spiel</strong>, damit Sie eine Runde später fortsetzen können.</li><li><strong>Rekorde</strong>: Höchstpunktzahlen, Bestzeiten und geringste Zugzahlen.</li><li><strong>Fortschritt</strong>: Kampagnensterne, Ergebnisse und Serie beim Tageswürfel, Statistiken und Ihr Spielverlauf.</li></ul><p>Rekorde werden im sicheren Speicher von Android abgelegt, mit AES-256 verschlüsselt und mit HMAC-SHA256 signiert, damit sie nicht verändert werden können. Alles andere liegt in einer lokalen Datenbank innerhalb der App. Nichts davon wird an uns gesendet.</p>"
+      },
+      {
+        "id": "play-games",
+        "title": "Google Play Spiele (optional)",
+        "html": "<p>Wenn Sie Google Play Spiele auf Ihrem Gerät nutzen, verbindet sich die App automatisch damit. Darüber gelangt Folgendes zu Google und wird mit Ihrem Play-Games-Profil verknüpft:</p><ul><li><strong>Bestenlisten</strong>: Ihre Punktzahlen und Lösungszeiten. Je nach den Einstellungen Ihres Play-Games-Profils können andere Spieler sie sehen.</li><li><strong>Erfolge</strong>, die Sie freischalten.</li><li><strong>Gespeicherte Spiele</strong>: ein Spielstand mit Ihren Rekorden, Ihrem Kampagnenfortschritt, Ihren Tagesergebnissen und Ihrem Spielverlauf, gespeichert in Ihrem Google-Konto, damit ein anderes Gerät dort weitermachen kann, wo Sie aufgehört haben.</li></ul><p>Ihre Einstellungen und das laufende Spiel werden nicht hochgeladen; sie bleiben auf dem Gerät. Google verarbeitet diese Daten gemäß der <a href=\"https://policies.google.com/privacy\">Datenschutzerklärung von Google</a>. Sie können ohne Google Play Spiele spielen, und Sie können die Daten eines Spiels oder Ihr gesamtes Play-Games-Profil in Ihren Google-Play-Spiele-Einstellungen löschen.</p>"
+      },
+      {
+        "id": "ads",
+        "title": "Werbung (Google AdMob)",
+        "html": "<p>Die App ist kostenlos und wird durch Werbung von <strong>Google AdMob</strong> finanziert:</p><ul><li>ein <strong>Banner</strong> unten auf dem Bildschirm,</li><li>eine <strong>Vollbildanzeige</strong> zwischen manchen Spielen,</li><li>optionale <strong>Belohnungsvideos</strong>, die ein Neumischen, einen Tipp oder eine zweite Chance gewähren können. Ob Sie sie ansehen, entscheiden immer Sie.</li></ul><p>Um Anzeigen auszuliefern und zu messen, kann AdMob die <strong>Werbe-ID</strong> Ihres Geräts, Ihre IP-Adresse (und den daraus abgeleiteten ungefähren Standort), Gerätedaten wie Modell, Betriebssystem und Sprache sowie Ihre Interaktionen mit Anzeigen erheben und verwenden. Google nutzt diese Daten, um Anzeigen auszuliefern, zu begrenzen, wie oft Sie sie sehen, Betrug zu verhindern und, wo zulässig, Anzeigen zu personalisieren. Siehe <a href=\"https://policies.google.com/technologies/partner-sites\">wie Google Informationen aus Apps verwendet, die Google-Dienste nutzen</a>, und die <a href=\"https://policies.google.com/privacy\">Datenschutzerklärung von Google</a>.</p><p>Sie können Ihre Werbe-ID zurücksetzen oder löschen oder personalisierte Werbung deaktivieren, und zwar in den Android-Einstellungen unter <strong>Einstellungen › Datenschutz › Anzeigen</strong> (oder je nach Gerät <strong>Einstellungen › Google › Anzeigen</strong>).</p>"
+      },
+      {
+        "id": "other",
+        "title": "Weitere Dienste in der App",
+        "html": "<ul><li><strong>Firebase.</strong> Die App startet die Kernbibliothek von Google Firebase, die für sich allein keine Analysedaten erhebt. Die App verwendet <strong>weder</strong> Firebase Analytics noch Crashlytics noch einen anderen Firebase-Dienst, der Daten erhebt. (<a href=\"https://firebase.google.com/support/privacy\">Datenschutzinformationen zu Firebase</a>)</li><li><strong>Bewertungsaufforderung.</strong> Die App kann den eigenen Bewertungsdialog von Google Play anzeigen. Jede Bewertung oder Rezension, die Sie abgeben, wird von Google Play verarbeitet.</li><li><strong>Teilen.</strong> Wenn Sie ein Ergebnis des Tageswürfels teilen, übergibt die App ein Bild des Würfels an das Teilen-Menü von Android. Es geht nur an die App, die Sie auswählen.</li><li><strong>Verbindungsprüfung.</strong> Die App prüft auf dem Gerät, ob ein Netzwerk verfügbar ist, zum Beispiel bevor sie ein Belohnungsvideo anbietet. Dabei wird nichts an uns gesendet.</li></ul>"
+      },
+      {
+        "id": "not",
+        "title": "Was wir nicht tun",
+        "html": "<ul><li>Wir verlangen weder ein Konto noch Ihren Namen, Ihre E-Mail-Adresse, Telefonnummer, Kontakte oder Ihren genauen Standort.</li><li>Wir verwenden keine Analyse- oder Absturzberichts-Tools und verfolgen nicht, wie Sie spielen.</li><li>Wir betreiben keine Server. Wir als Entwickler erhalten Ihre Spieldaten nie.</li><li>Wir verkaufen oder vermieten keine Informationen über Sie.</li></ul>"
+      },
+      {
+        "id": "children",
+        "title": "Kinder",
+        "html": "<p>Die Inhalte des Spiels sind für alle Altersgruppen geeignet, die App ist jedoch nicht für Kinder konzipiert oder an Kinder gerichtet und nimmt nicht am Familienprogramm von Google Play teil. Wir erheben nicht wissentlich personenbezogene Daten von Kindern unter 13 Jahren oder unter dem an ihrem Wohnort geltenden Alter der digitalen Einwilligung. Wenn Sie glauben, dass ein Kind uns personenbezogene Daten übermittelt hat, kontaktieren Sie uns, und wir löschen sie.</p>"
+      },
+      {
+        "id": "security",
+        "title": "Sicherheit",
+        "html": "<p>Rekorde auf dem Gerät werden verschlüsselt (AES-256) und signiert (HMAC-SHA256). Daten, die über AdMob oder Google Play Spiele an Google gehen, werden von Googles eigener Software über verschlüsselte Verbindungen übertragen. Da wir keine Kopie Ihrer Daten aufbewahren, gibt es keinen Server von uns, über den sie nach außen gelangen könnten.</p>"
+      },
+      {
+        "id": "retention",
+        "title": "Aufbewahrung und Löschung von Daten",
+        "html": "<p>Daten auf dem Gerät bleiben erhalten, bis Sie sie löschen: über <strong>Einstellungen › Apps › 2048 Denk-Würfel › Speicher › Daten löschen</strong> oder indem Sie die App deinstallieren. Ihre gespeicherten Spiele, Bestenlisteneinträge und Erfolge bleiben bei Google, bis Sie sie in Ihren Google-Play-Spiele-Einstellungen löschen. Werbedaten bewahrt Google gemäß seinen eigenen Richtlinien auf.</p>"
+      },
+      {
+        "id": "rights",
+        "title": "Ihre Rechte und Wahlmöglichkeiten",
+        "html": "<p>Je nachdem, wo Sie leben, geben Ihnen Gesetze wie die GDPR (DSGVO), die UK GDPR, das türkische KVKK oder der CCPA das Recht, auf Ihre personenbezogenen Daten zuzugreifen, sie berichtigen oder löschen zu lassen und ihrer Verwendung zu widersprechen. Da wir keine personenbezogenen Daten über Sie speichern, liegen die betreffenden Daten bei Google: Sie können sie unter <a href=\"https://myaccount.google.com/\">myaccount.google.com</a>, in Ihren Google-Play-Spiele-Einstellungen und in den Werbeeinstellungen Ihres Geräts verwalten. Wenn Sie Hilfe brauchen, schreiben Sie uns, und wir tun, was wir können.</p>"
+      },
+      {
+        "id": "changes",
+        "title": "Änderungen dieser Datenschutzerklärung",
+        "html": "<p>Wenn die App beginnt, Informationen anders zu verarbeiten, aktualisieren wir diese Seite und das Datum oben, bevor die Änderung Sie erreicht.</p>"
+      },
+      {
+        "id": "contact",
+        "title": "Kontakt",
+        "html": "<p>Fragen zu dieser Datenschutzerklärung oder zu Ihren Daten? Schreiben Sie an <a href=\"mailto:{email}\">{email}</a>. Wenn Sie uns schreiben, verwenden wir Ihre E-Mail-Adresse und Ihre Nachricht nur, um Ihnen zu antworten.</p>"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Drehen × Verbinden",
+    "contact": "Kontakt",
+    "privacy": "Datenschutzerklärung",
+    "rights": "Alle Rechte vorbehalten.",
+    "google": "Google Play und Google Play Spiele sind Marken von Google LLC."
+  }
+}

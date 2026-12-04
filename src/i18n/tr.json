@@ -1,0 +1,199 @@
+{
+  "code": "tr",
+  "htmlLang": "tr",
+  "playLang": "tr",
+  "dir": "ltr",
+  "native": "Türkçe",
+  "captionKey": "tr",
+  "shotDir": "tr-TR",
+  "appName": "2048 Zeka Küpü",
+  "meta": {
+    "title": "2048 Zeka Küpü · Zeka küpünde 2048",
+    "description": "Zeka küpünde 2048. Katmanı döndür, eşit sayıları birleştir. 8 mod, 6 küp boyutu, 3 yeni şekil, 48 bölüm ve günlük küp. Android’de ücretsiz, çevrimdışı.",
+    "privacyTitle": "Gizlilik Politikası · 2048 Zeka Küpü",
+    "privacyDescription": "2048 Zeka Küpü bilgilerle ne yapar: hesap yok, analitik yok, reklamlar Google AdMob’dan, Google Play Games isteğe bağlı."
+  },
+  "ui": {
+    "skip": "İçeriğe geç",
+    "navHow": "Nasıl oynanır",
+    "navModes": "Modlar",
+    "navShapes": "Şekiller",
+    "navScreens": "Ekranlar",
+    "navPrivacy": "Gizlilik",
+    "language": "Dil",
+    "getIt": "Google Play’den indir",
+    "getItShort": "Google Play",
+    "home": "Ana sayfa",
+    "backHome": "Oyun sayfasına dön",
+    "toTop": "Başa dön",
+    "contents": "İçindekiler",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "langSuggest": "Bu sayfa Türkçe olarak da var.",
+    "langSwitch": "Türkçe göster",
+    "close": "Kapat",
+    "notFoundTitle": "Bu sayfa dönüp gözden kayboldu",
+    "notFoundText": "Aradığın sayfa burada değil. Oyun ve gizlilik politikası bir dokunuş uzağında."
+  },
+  "hero": {
+    "lede": "Zeka küpünde 2048. Kaydırdığın bir ızgara değil, döndürdüğün bir küp.",
+    "sub": "Bir katmanı sürükle, aynı yüzde eşit sayıları yan yana getir ve birleşmelerini izle. Renkler sayılarla birlikte taşınır, tıpkı gerçek bir küpte olduğu gibi.",
+    "facts": ["Ücretsiz", "Çevrimdışı oynanır", "Hesap gerekmez", "11 dil"],
+    "cubeHint": "Küpe her yönden bakmak için sürükle",
+    "cubeLabel": "Arada bir katmanını döndüren, hareketli bir 3x3 sayı küpü"
+  },
+  "how": {
+    "kicker": "Nasıl oynanır",
+    "title": "Üç kural. Sonsuz dönüş.",
+    "steps": [
+      {
+        "title": "Katmanı döndür",
+        "text": "Bir karenin üzerinde kaydır, katmanı parmağını izlesin. Yarıyı geçince bırakırsan döner. Etrafa bakmak için arka planı sürükle: bu hamle harcamaz."
+      },
+      {
+        "title": "Eşit sayılar birleşir",
+        "text": "Bir dönüşten sonra aynı yüzde yan yana gelen eşit sayılar birleşip ikiye katlanır. Köşedeki harita altı yüzü birden açar; hiçbir birleşme gözden kaçmaz."
+      },
+      {
+        "title": "Renkler kazandırır",
+        "text": "Aynı renkteki iki taş birleşince çift puan. Bir yüzün tamamını tek renk yaparsan büyük bonus."
+      }
+    ]
+  },
+  "modes": {
+    "lede": "Boşalan küpü planla, saatle yarış, akışa kapıl ya da sadece küpü çevir. Her modun kendine ait bir yüzü var.",
+    "items": {
+      "puzzle2048": { "name": "2048", "text": "Dolu ve yalnızca boşalan bir küp: her birleşme bir taş eksiltir, döndürmeden önce düşün." },
+      "flow": { "name": "Akış", "text": "Her dönüşten sonra yeni bir taş. Küp taşmadan 2048’e ulaş." },
+      "daily": { "name": "Günlük Küp", "text": "Her gün herkese aynı küp. Serini koru, sonucunu açılmış küpün resmiyle paylaş." },
+      "classic": { "name": "Klasik", "text": "Küpü renk renk çöz, sonra çözümünü hamle hamle yeniden izle." },
+      "pattern": { "name": "Desen", "text": "Karışık küpü bir resme dönüştür: dama, şerit, benek. Her gün bir de günün deseni seni bekliyor." },
+      "sprint": { "name": "Sprint", "text": "Boşalan küp, 90, 180 veya 300 saniyelik geri sayıma karşı." },
+      "campaign": { "name": "Kampanya", "text": "Dört pakette 48 elle tasarlanmış bulmaca. Az hamleye üç yıldız." },
+      "zen": { "name": "Sonsuz Mod", "text": "Süre yok, kaybetme yok. İstediğin kadar oyna." }
+    }
+  },
+  "sizes": {
+    "text": "2x2’den 7x7’ye. Hiç dolmayan bir küpte gerçek bir 2048 taşı yapmaya yetecek değer yalnızca 7x7’de var.",
+    "stickers": "{n} kare"
+  },
+  "shapes": {
+    "text": "Çözülecek ya da 2048 olarak oynanacak üç yeni bulmaca ve “çözüldü”nün anlamını değiştiren beş özel küp.",
+    "items": [
+      { "name": "Piramit", "text": "Dokuzar parçalı dört üçgen yüz. Uç tek başına ya da altındaki katmanla birlikte döner." },
+      { "name": "Eğik Küp", "text": "Beşer parçalı altı yüz. Bir köşe döndüğünde küpün yarısını da beraberinde çevirir." },
+      { "name": "Onikiyüz", "text": "On birer parçalı on iki beşgen yüz. Bir yüz beşte bir tur döner." }
+    ],
+    "cubesTitle": "Özel küpler",
+    "cubes": [
+      { "name": "Oklu", "text": "Her ok, yüzündeki diğerleriyle aynı yöne bakmalı." },
+      { "name": "Resimli", "text": "Her yüz bir resim. Altısını da tam ve dik olarak yeniden kur." },
+      { "name": "Labirent", "text": "Renk yok, yalnızca yol var. Hiçbir çizgi ucu boşta kalmayana kadar çevir." },
+      { "name": "Ayna", "text": "Hepsi gümüş, her parça başka boyda. Yeniden düz bir kutu olunca biter." },
+      { "name": "Kör", "text": "Önce ezberle, sonra renkler griye döner. Çözünce geri gelirler." }
+    ]
+  },
+  "tutor": {
+    "text": "Yerleşik öğretmen, bir 3x3 çözümünde sana yedi adımda yol gösterir: hareket ettirilecek parçayı parlatır, yapılacak dönüşü çizer. Renk sembolleri her renge bir şekil ekler; böylece küp, renkleri ayırt etmeden de çözülebilir."
+  },
+  "campaign": {
+    "text": "Her bölüm sabit bir bulmaca: aynı küp, her seferinde aynı şekilde dağıtılır. Tahtayı birkaç taşa indir, bir sayıya ulaş ya da bir puanı yakala. Az hamlede bitirirsen üç yıldız."
+  },
+  "screens": {
+    "kicker": "Ekranlar",
+    "title": "Oyunu hareket hâlinde gör"
+  },
+  "games": {
+    "kicker": "Google Play Games",
+    "title": "İlerlemen her telefonda",
+    "text": "İsteğe bağlı. Google Play Games kullanıyorsan oyun ona kendiliğinden bağlanır. Onsuz da her zaman oynayabilirsin.",
+    "items": [
+      { "title": "Sıralama", "text": "En iyi skorların ve en hızlı çözümlerin sıralamalara çıkar." },
+      { "title": "Başarımlar", "text": "Oynadıkça her modda başarımlar kazan." },
+      { "title": "Bulut kaydı", "text": "Rekorların, kampanya yıldızların ve günlük sonuçların Google hesabına kaydedilir; yeni telefonda kaldığın yerden devam edersin." }
+    ]
+  },
+  "glance": {
+    "kicker": "Gizlilik",
+    "title": "Bir bakışta gizlilik",
+    "items": [
+      { "title": "Hesap yok", "text": "Kaydolman gereken hiçbir şey yok. Oyun tamamen çevrimdışı oynanır." },
+      { "title": "Analitik yok", "text": "Nasıl oynadığın takip edilmez. Sunucu çalıştırmıyoruz ve verilerinin hiçbirini almıyoruz." },
+      { "title": "Reklamlar Google AdMob’dan", "text": "Bir banner, bazı geçiş reklamları ve isteğe bağlı ödüllü videolar. AdMob reklam kimliğini kullanabilir." },
+      { "title": "Play Games isteğe bağlı", "text": "Skorlar, başarımlar ve ilerleme yalnızca Google Play Games kullanıyorsan Google’a gider." }
+    ],
+    "full": "Gizlilik politikasının tamamını oku",
+    "standalone": "Ayrı sayfada aç"
+  },
+  "policy": {
+    "title": "Gizlilik Politikası",
+    "updatedLabel": "Son güncelleme",
+    "updated": "Aralık 2026 (sürüm 1.4.0)",
+    "intro": "Bu politika, <strong>2048 Zeka Küpü</strong> uygulamasının (“uygulama”, Android paketi <code>com.ahmetaltun.cube2048</code>) bilgilerle ne yaptığını, bu bilgilerin nereye gittiğini ve hangi seçeneklere sahip olduğunuzu açıklar. Kısacası: hesaba ihtiyacınız yoktur, uygulamada analitik yoktur ve biz, yani geliştirici, hiçbir sunucu çalıştırmayız ve oyun verilerinizin hiçbirini almayız.",
+    "translationNote": "Bu politika 11 dilde sunulmaktadır. Bir çeviri İngilizce metinden farklıysa İngilizce metin geçerlidir.",
+    "sections": [
+      {
+        "id": "device",
+        "title": "Cihazınızda kalan veriler",
+        "html": "<p>Oynayabilmeniz için uygulama telefonunuzda şunları saklar:</p><ul><li><strong>Ayarlar</strong>: dil, ses, müzik, titreşim, renk sembolleri ve benzeri tercihler.</li><li><strong>Devam eden oyun</strong>; böylece bir oyuna daha sonra devam edebilirsiniz.</li><li><strong>Rekorlar</strong>: en yüksek skorlar, en iyi süreler ve en az hamleler.</li><li><strong>İlerleme</strong>: kampanya yıldızları, günlük küp sonuçları ve seriniz, istatistikler ve oyun geçmişiniz.</li></ul><p>Rekorlar, Android’in güvenli depolama alanında saklanır; değiştirilememeleri için AES-256 ile şifrelenir ve HMAC-SHA256 ile imzalanır. Geri kalan her şey uygulamanın içindeki yerel bir veritabanında tutulur. Bunların hiçbiri bize gönderilmez.</p>"
+      },
+      {
+        "id": "play-games",
+        "title": "Google Play Games (isteğe bağlı)",
+        "html": "<p>Cihazınızda Google Play Games kullanıyorsanız uygulama ona otomatik olarak bağlanır. Bu bağlantı üzerinden aşağıdakiler Google’a gider ve Play Games profilinizle ilişkilendirilir:</p><ul><li><strong>Sıralamalar</strong>: skorlarınız ve çözüm süreleriniz. Play Games profil ayarlarınıza bağlı olarak diğer oyuncular bunları görebilir.</li><li>Açtığınız <strong>başarımlar</strong>.</li><li><strong>Kayıtlı Oyunlar</strong>: rekorlarınızı, kampanya ilerlemenizi, günlük sonuçlarınızı ve oyun geçmişinizi içeren tek bir kayıt; başka bir cihaz kaldığınız yerden devam edebilsin diye Google hesabınızda saklanır.</li></ul><p>Ayarlarınız ve devam eden oyun yüklenmez; cihazda kalır. Google bu verileri <a href=\"https://policies.google.com/privacy\">Google Gizlilik Politikası</a> kapsamında işler. Google Play Games olmadan da oynayabilirsiniz; bir oyunun verilerini ya da Play Games profilinizin tamamını Google Play Games ayarlarınızdan silebilirsiniz.</p>"
+      },
+      {
+        "id": "ads",
+        "title": "Reklamlar (Google AdMob)",
+        "html": "<p>Uygulama ücretsizdir ve <strong>Google AdMob</strong> reklamlarıyla desteklenir:</p><ul><li>ekranın altında bir <strong>banner</strong>,</li><li>bazı oyunların arasında bir <strong>geçiş reklamı</strong>,</li><li>yeniden karıştırma, ipucu ya da ikinci şans kazandırabilen isteğe bağlı <strong>ödüllü videolar</strong>. Bunları izleyip izlememek her zaman sizin tercihinizdir.</li></ul><p>Reklamları göstermek ve ölçmek için AdMob; cihazınızın <strong>reklam kimliğini</strong>, IP adresinizi (ve bundan çıkarılan yaklaşık konumu), model, işletim sistemi ve dil gibi cihaz bilgilerini ve reklamlarla nasıl etkileşimde bulunduğunuzu toplayabilir ve kullanabilir. Google bunları reklam sunmak, reklamları ne sıklıkla gördüğünüzü sınırlamak, sahtekârlığı önlemek ve izin verilen yerlerde reklamları kişiselleştirmek için kullanır. Ayrıntılar için <a href=\"https://policies.google.com/technologies/partner-sites\">Google’ın, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığı</a> sayfasına ve <a href=\"https://policies.google.com/privacy\">Google Gizlilik Politikası</a>’na bakın.</p><p>Reklam kimliğinizi Android ayarlarınızdan sıfırlayabilir veya silebilir ya da kişiselleştirilmiş reklamları devre dışı bırakabilirsiniz: <strong>Ayarlar › Gizlilik › Reklamlar</strong> (cihaza bağlı olarak <strong>Ayarlar › Google › Reklamlar</strong>).</p>"
+      },
+      {
+        "id": "other",
+        "title": "Uygulamadaki diğer hizmetler",
+        "html": "<ul><li><strong>Firebase.</strong> Uygulama, Google Firebase’in tek başına hiçbir analitik veri toplamayan çekirdek kitaplığını başlatır. Uygulama; Firebase Analytics, Crashlytics veya veri toplayan başka herhangi bir Firebase hizmetini <strong>kullanmaz</strong>. (<a href=\"https://firebase.google.com/support/privacy\">Firebase gizlilik bilgileri</a>)</li><li><strong>Değerlendirme isteği.</strong> Uygulama, Google Play’in kendi değerlendirme penceresini gösterebilir. Bıraktığınız her puan veya yorum Google Play tarafından işlenir.</li><li><strong>Paylaşma.</strong> Bir günlük küp sonucunu paylaşmayı seçtiğinizde uygulama, küpün bir resmini Android’in paylaşım menüsüne iletir. Resim yalnızca seçtiğiniz uygulamaya gider.</li><li><strong>Bağlantı kontrolü.</strong> Uygulama, örneğin ödüllü bir video sunmadan önce, bir ağın kullanılabilir olup olmadığını cihaz üzerinde kontrol eder. Bize hiçbir şey gönderilmez.</li></ul>"
+      },
+      {
+        "id": "not",
+        "title": "Yapmadıklarımız",
+        "html": "<ul><li>Sizden hesap açmanızı istemeyiz; adınızı, e-posta adresinizi, telefon numaranızı, kişilerinizi veya hassas konumunuzu da istemeyiz.</li><li>Analitik ya da çökme raporlama araçları kullanmayız ve nasıl oynadığınızı takip etmeyiz.</li><li>Hiçbir sunucu çalıştırmayız. Biz, yani geliştirici, oyun verilerinizi hiçbir zaman almayız.</li><li>Hakkınızdaki hiçbir bilgiyi satmaz veya kiralamayız.</li></ul>"
+      },
+      {
+        "id": "children",
+        "title": "Çocuklar",
+        "html": "<p>Oyunun içeriği her yaşa uygundur, ancak uygulama çocuklar için tasarlanmamıştır, çocuklara yönelik değildir ve Google Play’in Aileler programının bir parçası değildir. 13 yaşın altındaki ya da yaşadıkları yerdeki dijital rıza yaşının altındaki çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun bize kişisel bilgi verdiğini düşünüyorsanız bizimle iletişime geçin; bu bilgileri sileriz.</p>"
+      },
+      {
+        "id": "security",
+        "title": "Güvenlik",
+        "html": "<p>Cihazdaki rekorlar şifrelenir (AES-256) ve imzalanır (HMAC-SHA256). AdMob veya Google Play Games üzerinden Google’a giden veriler, Google’ın kendi yazılımı tarafından şifreli bağlantılar üzerinden gönderilir. Verilerinizin hiçbir kopyasını tutmadığımız için onları sızdırabilecek, bize ait bir sunucu da yoktur.</p>"
+      },
+      {
+        "id": "retention",
+        "title": "Verilerin saklanması ve silinmesi",
+        "html": "<p>Cihazdaki veriler siz silene kadar kalır: <strong>Ayarlar › Uygulamalar › 2048 Zeka Küpü › Depolama › Verileri temizle</strong> yolunu izleyin ya da uygulamayı kaldırın. Kayıtlı Oyunlarınız, sıralamalardaki kayıtlarınız ve başarımlarınız, siz Google Play Games ayarlarınızdan silene kadar Google’da kalır. Reklam verileri Google tarafından kendi politikalarına göre saklanır.</p>"
+      },
+      {
+        "id": "rights",
+        "title": "Haklarınız ve seçenekleriniz",
+        "html": "<p>Yaşadığınız yere bağlı olarak GDPR, UK GDPR, Türkiye’deki KVKK veya CCPA gibi yasalar size kişisel verilerinize erişme, bunları düzeltme veya silme ve kullanılmalarına itiraz etme hakları tanır. Hakkınızda hiçbir kişisel veri tutmadığımız için söz konusu veriler Google’dadır: bunları <a href=\"https://myaccount.google.com/\">myaccount.google.com</a> adresinden, Google Play Games ayarlarınızdan ve cihazınızın reklam ayarlarından yönetebilirsiniz. Yardıma ihtiyacınız olursa bize yazın; elimizden geleni yaparız.</p>"
+      },
+      {
+        "id": "changes",
+        "title": "Bu politikadaki değişiklikler",
+        "html": "<p>Uygulama bilgileri farklı bir şekilde işlemeye başlarsa, değişiklik size ulaşmadan önce bu sayfayı ve en üstteki tarihi güncelleriz.</p>"
+      },
+      {
+        "id": "contact",
+        "title": "İletişim",
+        "html": "<p>Bu politika veya verileriniz hakkında sorularınız mı var? <a href=\"mailto:{email}\">{email}</a> adresine yazın. Bize yazarsanız e-posta adresinizi ve mesajınızı yalnızca size yanıt vermek için kullanırız.</p>"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Döndür × Birleştir",
+    "contact": "İletişim",
+    "privacy": "Gizlilik Politikası",
+    "rights": "Tüm hakları saklıdır.",
+    "google": "Google Play ve Google Play Games, Google LLC’nin ticari markalarıdır."
+  }
+}
