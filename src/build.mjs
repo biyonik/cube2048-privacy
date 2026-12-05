@@ -88,6 +88,9 @@ const I = {
   noUser: svg('<circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-3.6 3.9-6 7.5-6s6.7 2.4 7.5 6M3 3l18 18"/>'),
   noChart: svg('<path d="M4 20V10M10 20V4M16 20v-7M3 3l18 18"/>'),
   ad: svg('<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 15l2.2-6 2.2 6M7.7 13h3M14 9v6h1.4a3 3 0 0 0 0-6H14z"/>'),
+  target: svg('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>'),
+  miss: svg('<path d="M12 3.5l9 15.5H3z"/><path d="M12 10v4"/><circle cx="12" cy="16.8" r=".9" fill="currentColor"/>'),
+  route: svg('<circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="5.5" r="2"/><path d="M7.5 18.5h6a3.5 3.5 0 0 0 0-7h-3a3.5 3.5 0 0 1 0-7h6"/>'),
   pad: svg('<path d="M7 8h10a4.5 4.5 0 0 1 4.4 5.4l-.8 3.8a2.3 2.3 0 0 1-4 .9L14.7 16H9.3l-1.9 2.1a2.3 2.3 0 0 1-4-.9l-.8-3.8A4.5 4.5 0 0 1 7 8z"/><path d="M8 11v3M6.5 12.5h3"/><circle cx="16" cy="11.5" r=".6" fill="currentColor"/><circle cx="17.5" cy="13.5" r=".6" fill="currentColor"/>'),
 };
 
@@ -158,7 +161,27 @@ function dodeca() {
   const outline = O.map((p) => p.map((v) => v.toFixed(2)).join(",")).join(" ");
   return `<svg viewBox="0 0 120 120" aria-hidden="true">${shade("shd")}<polygon points="${outline}" fill="#0f0f18" stroke="#0f0f18" stroke-width="8" stroke-linejoin="round"/>${out}<polygon points="${outline}" fill="url(#shd)"/></svg>`;
 }
-const SHAPES = [pyramid(), skewed(), dodeca()];
+function hyper() {
+  // The two twin cubes: one 2x2 face of each, and the link a roll takes.
+  const face = (x, y, cols) => {
+    let out = `<rect x="${x - 4}" y="${y - 4}" width="54" height="54" rx="7" fill="#0f0f18"/>`;
+    for (let i = 0; i < 4; i++) {
+      const cx = x + (i % 2) * 23, cy = y + Math.floor(i / 2) * 23;
+      out += poly([[cx, cy], [cx + 23, cy], [cx + 23, cy + 23], [cx, cy + 23]], cols[i]);
+    }
+    return out + `<rect x="${x}" y="${y}" width="46" height="46" fill="url(#shh)"/>`;
+  };
+  const link = `<path d="M60 22c26 0 38 12 38 38" fill="none" stroke="#b4a2ff" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/><path d="M92 54l6 7 5-8" fill="none" stroke="#b4a2ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return `<svg viewBox="0 0 120 120" aria-hidden="true">${shade("shh")}${face(8, 8, [FACE[4], FACE[1], FACE[3], FACE[2]])}${face(66, 66, [FACE[2], FACE[5], FACE[0], FACE[4]])}${link}</svg>`;
+}
+
+const SHAPES = [pyramid(), skewed(), dodeca(), hyper()];
+
+// Each prism's glint and whether it is cursed, in the app's order.
+const PRISMS = [
+  ["#ff7a9c", false], ["#7cf29a", false], ["#ffd54f", false], ["#6fe3ff", false], ["#b4a2ff", false],
+  ["#ffb347", false], ["#9cd0ff", false], ["#ff9ef0", false], ["#ff5d5d", true],
+];
 
 // ── page parts ─────────────────────────────────────────────────────────
 
@@ -346,6 +369,14 @@ function home(t) {
   const pgsIcons = ["board", "medal", "cloud"];
   const pgsHues = ["hue-gold", "hue-violet", "hue-blue"];
   const pgs = t.games.items.map((g, i) => `<li class="slab hued reveal ${pgsHues[i]}"><span class="glyph">${I[pgsIcons[i]]}</span><h3>${esc(g.title)}</h3><p>${esc(g.text)}</p></li>`).join("");
+  const prisms = t.prism.items.map((p, i) => {
+    const [glint, cursed] = PRISMS[i];
+    const tag = cursed ? ` <em class="curse">${esc(t.prism.cursed)}</em>` : "";
+    return `<li class="socket" style="--pc:${glint}"><b>${esc(p.name)}${tag}</b><span>${esc(p.text)}</span></li>`;
+  }).join("");
+  const reviewIcons = ["target", "miss", "route"];
+  const reviewHues = ["hue-gold", "hue-red", "hue-green"];
+  const review = t.review.items.map((g, i) => `<li class="slab hued reveal ${reviewHues[i]}"><span class="glyph">${I[reviewIcons[i]]}</span><h3>${esc(g.title)}</h3><p>${esc(g.text)}</p></li>`).join("");
   const glanceIcons = ["noUser", "noChart", "ad", "pad"];
   const glanceHues = ["hue-green", "hue-blue", "hue-gold", "hue-violet"];
   const glance = t.glance.items.map((g, i) => `<li class="slab hued reveal ${glanceHues[i]}"><b>${I[glanceIcons[i]]}${esc(g.title)}</b><p>${esc(g.text)}</p></li>`).join("");
@@ -444,6 +475,28 @@ ${header(t, "home", r)}
         </div>
         <div class="feature-media"><div class="phone socket"><img src="${r}assets/shots/${t.code}/07_campaign.webp" width="540" height="960" alt="${esc(campaign.kicker)}: ${esc(campaign.caption)}" loading="lazy" decoding="async"></div></div>
       </div>
+    </div>
+  </section>
+
+  <section id="prism-run" aria-labelledby="prism-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker hue-violet">${esc(t.prism.kicker)}</span>
+        <h2 class="title-drop" id="prism-title">${esc(t.prism.title)}</h2>
+        <p>${esc(t.prism.text)}</p>
+      </div>
+      <div class="variants prisms slab reveal"><ul>${prisms}</ul></div>
+    </div>
+  </section>
+
+  <section id="review" aria-labelledby="review-title">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="kicker hue-gold">${esc(t.review.kicker)}</span>
+        <h2 class="title-drop" id="review-title">${esc(t.review.title)}</h2>
+        <p>${esc(t.review.text)}</p>
+      </div>
+      <ul class="pgs">${review}</ul>
     </div>
   </section>
 

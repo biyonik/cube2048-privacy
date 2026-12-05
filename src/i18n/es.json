@@ -9,7 +9,7 @@
   "appName": "2048 Cubo Ingenio",
   "meta": {
     "title": "2048 Cubo Ingenio · 2048 en un cubo mágico",
-    "description": "2048 en un cubo mágico. Gira una capa y fusiona números iguales. 8 modos, 6 tamaños, 3 formas nuevas, 48 niveles y un cubo diario. Gratis y sin conexión.",
+    "description": "2048 en un cubo mágico. Gira una capa y fusiona números iguales. 8 modos, la Expedición prisma, 6 tamaños, 4 formas nuevas, 48 niveles y un cubo diario. Gratis y sin conexión.",
     "privacyTitle": "Política de privacidad · 2048 Cubo Ingenio",
     "privacyDescription": "Qué hace 2048 Cubo Ingenio con la información: sin cuenta, sin analíticas, anuncios de Google AdMob y Google Play Juegos opcional."
   },
@@ -78,11 +78,12 @@
     "stickers": "{n} casillas"
   },
   "shapes": {
-    "text": "Tres puzles nuevos para resolver o para jugar al 2048, y cinco cubos especiales que cambian lo que significa «resuelto».",
+    "text": "Cuatro puzles nuevos para resolver o para jugar al 2048, y cinco cubos especiales que cambian lo que significa «resuelto».",
     "items": [
       { "name": "Pirámide", "text": "Cuatro caras triangulares de nueve casillas. Una punta gira sola o con la capa que tiene debajo." },
       { "name": "Cubo inclinado", "text": "Seis caras de cinco casillas. Una esquina arrastra medio cubo con ella." },
-      { "name": "Dodecaedro", "text": "Doce caras pentagonales de once casillas. Cada cara gira una quinta parte de vuelta." }
+      { "name": "Dodecaedro", "text": "Doce caras pentagonales de once casillas. Cada cara gira una quinta parte de vuelta." },
+      { "name": "Hipercubo", "text": "Un cubo de 2x2x2x2 en cuatro dimensiones, dibujado como dos cubos gemelos. Gira una cara o haz rodar piezas hasta el gemelo." }
     ],
     "cubesTitle": "Cubos especiales",
     "cubes": [
@@ -98,6 +99,33 @@
   },
   "campaign": {
     "text": "Cada nivel es un puzle fijo: el mismo cubo, repartido igual cada vez. Deja el tablero en unas pocas fichas, alcanza un número o consigue una puntuación. Tres estrellas por terminar en pocos movimientos."
+  },
+  "prism": {
+    "kicker": "Expedición prisma",
+    "title": "Dobla las reglas, piso a piso",
+    "text": "Ocho pisos, ocho metas, del 3x3 a un jefe en un 4x4. Antes de cada piso, elige uno de nueve prismas. Está en la página de la Campaña; cerrar la app no termina la expedición.",
+    "cursed": "Maldito",
+    "items": [
+      { "name": "Cirujano", "text": "Una vez por piso: tres fichas se intercambian en ciclo." },
+      { "name": "Semilla", "text": "Una vez por piso: cuando ningún giro puede fusionar, cae un 2 donde desbloquea uno." },
+      { "name": "Color puro", "text": "Una fusión del mismo color puntúa ×3 en vez de ×2." },
+      { "name": "Cara de cristal", "text": "Cada cara que completas suma 3 movimientos." },
+      { "name": "Eco", "text": "Cada 5 giros, el último se repite gratis si la repetición fusiona." },
+      { "name": "Tesoro", "text": "Tu ficha más grande te acompaña al siguiente piso." },
+      { "name": "Reloj de arena", "text": "+4 movimientos en cada piso." },
+      { "name": "Divisor", "text": "Una vez por piso: parte una ficha en dos mitades, una a una casilla vacía." },
+      { "name": "Apuesta", "text": "Puntos ×2, pero cada piso tiene un 30 % menos de movimientos." }
+    ]
+  },
+  "review": {
+    "kicker": "Análisis de la partida",
+    "title": "Mira el turno que se te escapó",
+    "text": "Tras una partida de 2048, Cubo del día, Campaña, Sprint o Modo Infinito, toca «Analizar partida». Cada turno se mide con la mejor línea, buscada unos turnos por delante.",
+    "items": [
+      { "title": "Precisión", "text": "Lo cerca que estuvieron tus turnos de los mejores, en toda la partida." },
+      { "title": "Momentos perdidos", "text": "Los turnos que más te costaron, señalados para ti." },
+      { "title": "Mejor línea", "text": "Desde cada tablero, los giros que encontró la búsqueda, junto al tuyo." }
+    ]
   },
   "screens": {
     "kicker": "Capturas",

@@ -9,7 +9,7 @@
   "appName": "2048 Cube Logique",
   "meta": {
     "title": "2048 Cube Logique · Le 2048 sur un cube casse-tête",
-    "description": "Le 2048 sur un cube casse-tête. Tourne une couche, fusionne les nombres égaux. 8 modes, 6 tailles, 3 nouvelles formes, 48 niveaux, un cube du jour. Gratuit.",
+    "description": "Le 2048 sur un cube casse-tête. Tourne une couche, fusionne les nombres égaux. 8 modes, la Course aux prismes, 6 tailles, 4 nouvelles formes, 48 niveaux, un cube du jour. Gratuit.",
     "privacyTitle": "Politique de confidentialité · 2048 Cube Logique",
     "privacyDescription": "Ce que 2048 Cube Logique fait des informations : aucun compte, aucun outil d’analyse, publicités Google AdMob, Google Play Jeux facultatif."
   },
@@ -107,7 +107,7 @@
     "stickers": "{n} cases"
   },
   "shapes": {
-    "text": "Trois nouveaux casse-tête à résoudre, ou à jouer en 2048, et cinq cubes spéciaux qui changent le sens du mot « résolu ».",
+    "text": "Quatre nouveaux casse-tête à résoudre, ou à jouer en 2048, et cinq cubes spéciaux qui changent le sens du mot « résolu ».",
     "items": [
       {
         "name": "Pyramide",
@@ -120,6 +120,10 @@
       {
         "name": "Dodécaèdre",
         "text": "Douze faces pentagonales de onze cases. Une face tourne d’un cinquième de tour."
+      },
+      {
+        "name": "Hypercube",
+        "text": "Un cube 2x2x2x2 en quatre dimensions, dessiné comme deux cubes jumeaux. Tourne une face ou fais rouler des pièces vers le jumeau."
       }
     ],
     "cubesTitle": "Cubes spéciaux",
@@ -151,6 +155,69 @@
   },
   "campaign": {
     "text": "Chaque niveau est un casse-tête fixe : le même cube, distribué de la même façon, à chaque fois. Réduis le plateau à quelques tuiles, atteins un nombre ou un score. Trois étoiles pour finir en peu de coups."
+  },
+  "prism": {
+    "kicker": "Course aux prismes",
+    "title": "Tords les règles, étage par étage",
+    "text": "Huit étages, huit objectifs, du 3x3 jusqu'à un boss en 4x4. Avant chaque étage, choisis l'un des neuf prismes. Elle se trouve sur la page de la Campagne ; fermer l'appli ne met pas fin à ta course.",
+    "cursed": "Maudit",
+    "items": [
+      {
+        "name": "Chirurgien",
+        "text": "Une fois par étage : trois tuiles échangent leurs places en cycle."
+      },
+      {
+        "name": "Graine",
+        "text": "Une fois par étage : quand aucune rotation ne fusionne, un 2 tombe là où il en débloque une."
+      },
+      {
+        "name": "Couleur pure",
+        "text": "Une fusion de même couleur rapporte ×3 au lieu de ×2."
+      },
+      {
+        "name": "Face de cristal",
+        "text": "Chaque face que tu complètes ajoute 3 coups."
+      },
+      {
+        "name": "Écho",
+        "text": "Une rotation sur 5 se répète gratuitement si la répétition fusionne."
+      },
+      {
+        "name": "Trésor",
+        "text": "Ta plus grande tuile te suit à l’étage suivant."
+      },
+      {
+        "name": "Sablier",
+        "text": "+4 coups à chaque étage."
+      },
+      {
+        "name": "Diviseur",
+        "text": "Une fois par étage : coupe une tuile en deux moitiés, l’une sur une case vide."
+      },
+      {
+        "name": "Pari",
+        "text": "Points ×2, mais chaque étage a 30 % de coups en moins."
+      }
+    ]
+  },
+  "review": {
+    "kicker": "Analyse de la partie",
+    "title": "Vois le coup que tu as manqué",
+    "text": "Après une partie de 2048, Cube du jour, Campagne, Sprint ou Mode Infini, touche « Analyser la partie ». Chaque coup est mesuré à la meilleure suite, cherchée quelques coups plus loin.",
+    "items": [
+      {
+        "title": "Précision",
+        "text": "À quel point tes coups ont approché les meilleurs, sur toute la partie."
+      },
+      {
+        "title": "Moments manqués",
+        "text": "Les coups qui t'ont coûté le plus, repérés pour toi."
+      },
+      {
+        "title": "Meilleure suite",
+        "text": "Depuis chaque plateau, les rotations trouvées par la recherche, à côté de la tienne."
+      }
+    ]
   },
   "screens": {
     "kicker": "Captures",

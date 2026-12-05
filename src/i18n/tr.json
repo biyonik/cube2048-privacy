@@ -9,7 +9,7 @@
   "appName": "2048 Zeka Küpü",
   "meta": {
     "title": "2048 Zeka Küpü · Zeka küpünde 2048",
-    "description": "Zeka küpünde 2048. Katmanı döndür, eşit sayıları birleştir. 8 mod, 6 küp boyutu, 3 yeni şekil, 48 bölüm ve günlük küp. Android’de ücretsiz, çevrimdışı.",
+    "description": "Zeka küpünde 2048. Katmanı döndür, eşit sayıları birleştir. 8 mod, Prizma Seferi, 6 küp boyutu, 4 yeni şekil, 48 bölüm ve günlük küp. Android’de ücretsiz, çevrimdışı.",
     "privacyTitle": "Gizlilik Politikası · 2048 Zeka Küpü",
     "privacyDescription": "2048 Zeka Küpü bilgilerle ne yapar: hesap yok, analitik yok, reklamlar Google AdMob’dan, Google Play Games isteğe bağlı."
   },
@@ -78,11 +78,12 @@
     "stickers": "{n} kare"
   },
   "shapes": {
-    "text": "Çözülecek ya da 2048 olarak oynanacak üç yeni bulmaca ve “çözüldü”nün anlamını değiştiren beş özel küp.",
+    "text": "Çözülecek ya da 2048 olarak oynanacak dört yeni bulmaca ve “çözüldü”nün anlamını değiştiren beş özel küp.",
     "items": [
       { "name": "Piramit", "text": "Dokuzar parçalı dört üçgen yüz. Uç tek başına ya da altındaki katmanla birlikte döner." },
       { "name": "Eğik Küp", "text": "Beşer parçalı altı yüz. Bir köşe döndüğünde küpün yarısını da beraberinde çevirir." },
-      { "name": "Onikiyüz", "text": "On birer parçalı on iki beşgen yüz. Bir yüz beşte bir tur döner." }
+      { "name": "Onikiyüz", "text": "On birer parçalı on iki beşgen yüz. Bir yüz beşte bir tur döner." },
+      { "name": "Hiperküp", "text": "Dört boyutlu 2x2x2x2 bir küp, iki ikiz küp olarak çizilir. Bir yüzü çevir ya da parçaları ikizine yuvarla." }
     ],
     "cubesTitle": "Özel küpler",
     "cubes": [
@@ -98,6 +99,33 @@
   },
   "campaign": {
     "text": "Her bölüm sabit bir bulmaca: aynı küp, her seferinde aynı şekilde dağıtılır. Tahtayı birkaç taşa indir, bir sayıya ulaş ya da bir puanı yakala. Az hamlede bitirirsen üç yıldız."
+  },
+  "prism": {
+    "kicker": "Prizma Seferi",
+    "title": "Kat kat, kuralları bük",
+    "text": "Sekiz kat, sekiz hedef: 3x3'ten başlayıp 4x4'teki boss'a. Her kattan önce dokuz prizmadan birini seç. Kampanya sayfasında seni bekliyor; uygulamayı kapatmak seferi bitirmez.",
+    "cursed": "Lanetli",
+    "items": [
+      { "name": "Cerrah", "text": "Her katta bir kez: üç taş döngüyle yer değiştirir." },
+      { "name": "Tohum", "text": "Her katta bir kez: hiçbir dönüş birleştiremezken, kilidi açacak yere bir 2 düşer." },
+      { "name": "Saf Renk", "text": "Aynı renk birleşme ×2 yerine ×3 puan verir." },
+      { "name": "Kristal Yüz", "text": "Tamamladığın her yüz 3 hamle ekler." },
+      { "name": "Yankı", "text": "Her 5. dönüş, tekrarı birleştirecekse kendini bedavaya tekrarlar." },
+      { "name": "Hazine", "text": "En büyük taşın bir sonraki kata seninle gelir." },
+      { "name": "Kum Saati", "text": "Her katta +4 hamle." },
+      { "name": "Bölücü", "text": "Her katta bir kez: bir taşı ikiye böl, yarısı boş bir çıkartmaya geçsin." },
+      { "name": "Kumar", "text": "Puanlar ×2, ama her katta %30 daha az hamle." }
+    ]
+  },
+  "review": {
+    "kicker": "Oyun analizi",
+    "title": "Kaçırdığın hamleyi gör",
+    "text": "2048, Günlük Küp, Kampanya, Sprint ya da Sonsuz Mod'da bir oyun bitince “Oyunu analiz et” düğmesine dokun. Her hamlen, birkaç tur ileriye bakılarak bulunan en iyi yolla karşılaştırılır.",
+    "items": [
+      { "title": "İsabet", "text": "Bütün oyun boyunca hamlelerinin en iyilere ne kadar yaklaştığı." },
+      { "title": "Kaçırılan anlar", "text": "En pahalıya patlayan hamleler, senin için ayıklanmış." },
+      { "title": "En iyi yol", "text": "Her tahtada aramanın bulduğu dönüşler, senin yaptığının yanında." }
+    ]
   },
   "screens": {
     "kicker": "Ekranlar",

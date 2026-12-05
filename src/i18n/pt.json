@@ -9,7 +9,7 @@
   "appName": "2048 Cubo Lógico",
   "meta": {
     "title": "2048 Cubo Lógico · 2048 num cubo mágico",
-    "description": "2048 num cubo mágico. Gira uma camada e junta números iguais. 8 modos, 6 tamanhos, 3 formas novas, 48 níveis e um cubo do dia. Grátis no Android e offline.",
+    "description": "2048 num cubo mágico. Gira uma camada e junta números iguais. 8 modos, a Expedição Prisma, 6 tamanhos, 4 formas novas, 48 níveis e um cubo do dia. Grátis no Android e offline.",
     "privacyTitle": "Política de Privacidade · 2048 Cubo Lógico",
     "privacyDescription": "O que o 2048 Cubo Lógico faz com a informação: sem conta, sem análises, anúncios do Google AdMob e Google Play Jogos opcional."
   },
@@ -78,11 +78,12 @@
     "stickers": "{n} casas"
   },
   "shapes": {
-    "text": "Três novos puzzles para resolver, ou para jogar como 2048, e cinco cubos especiais que mudam o que significa «resolvido».",
+    "text": "Quatro novos puzzles para resolver, ou para jogar como 2048, e cinco cubos especiais que mudam o que significa «resolvido».",
     "items": [
       { "name": "Pirâmide", "text": "Quatro faces triangulares de nove casas. Uma ponta gira sozinha ou com a camada que está por baixo." },
       { "name": "Cubo oblíquo", "text": "Seis faces de cinco casas. Um canto faz girar metade do cubo com ele." },
-      { "name": "Dodecaedro", "text": "Doze faces pentagonais de onze casas. Uma face gira um quinto de volta." }
+      { "name": "Dodecaedro", "text": "Doze faces pentagonais de onze casas. Uma face gira um quinto de volta." },
+      { "name": "Hipercubo", "text": "Um cubo 2x2x2x2 em quatro dimensões, desenhado como dois cubos gémeos. Gira uma face ou faz rolar peças para o gémeo." }
     ],
     "cubesTitle": "Cubos especiais",
     "cubes": [
@@ -98,6 +99,33 @@
   },
   "campaign": {
     "text": "Cada nível é um puzzle fixo: o mesmo cubo, distribuído da mesma forma, sempre que o jogas. Reduz o tabuleiro a meia dúzia de peças, chega a um número ou atinge uma pontuação. Três estrelas por terminares em poucas jogadas."
+  },
+  "prism": {
+    "kicker": "Expedição Prisma",
+    "title": "Dobra as regras, andar a andar",
+    "text": "Oito andares, oito metas, do 3x3 até um chefe num 4x4. Antes de cada andar, escolhe um de nove prismas. Está na página da Campanha; fechar a app não acaba a expedição.",
+    "cursed": "Amaldiçoado",
+    "items": [
+      { "name": "Cirurgião", "text": "Uma vez por andar: três peças trocam de lugar em ciclo." },
+      { "name": "Semente", "text": "Uma vez por andar: quando nenhuma rotação junta nada, cai um 2 onde desbloqueia uma." },
+      { "name": "Cor pura", "text": "Uma junção da mesma cor vale ×3 em vez de ×2." },
+      { "name": "Face de cristal", "text": "Cada face que completas dá 3 jogadas." },
+      { "name": "Eco", "text": "A cada 5 rotações, a última repete-se de graça se a repetição juntar." },
+      { "name": "Tesouro", "text": "A tua maior peça vem contigo para o andar seguinte." },
+      { "name": "Ampulheta", "text": "+4 jogadas em cada andar." },
+      { "name": "Divisor", "text": "Uma vez por andar: divide uma peça em duas metades, uma numa casa vazia." },
+      { "name": "Aposta", "text": "Pontos ×2, mas cada andar tem 30% menos jogadas." }
+    ]
+  },
+  "review": {
+    "kicker": "Análise da partida",
+    "title": "Vê a jogada que te escapou",
+    "text": "Depois de uma partida de 2048, Cubo do Dia, Campanha, Sprint ou Modo Infinito, toca em «Analisar partida». Cada jogada é medida pela melhor linha, procurada algumas jogadas à frente.",
+    "items": [
+      { "title": "Precisão", "text": "Quão perto as tuas jogadas ficaram das melhores, em toda a partida." },
+      { "title": "Momentos perdidos", "text": "As jogadas que mais custaram, assinaladas para ti." },
+      { "title": "Melhor linha", "text": "Em cada tabuleiro, as rotações que a pesquisa encontrou, ao lado da tua." }
+    ]
   },
   "screens": {
     "kicker": "Ecrãs",

@@ -9,7 +9,7 @@
   "appName": "2048 Cube: Twist & Merge",
   "meta": {
     "title": "2048 Cube: Twist & Merge · 2048 on a puzzle cube",
-    "description": "2048 on a puzzle cube. Twist a layer, merge equal numbers. 8 modes, 6 cube sizes, 3 new shapes, 48 levels and a daily cube. Free on Android, plays offline.",
+    "description": "2048 on a puzzle cube. Twist a layer, merge equal numbers. 8 modes, the Prism Run, 6 cube sizes, 4 new shapes, 48 levels and a daily cube. Free on Android, plays offline.",
     "privacyTitle": "Privacy Policy · 2048 Cube: Twist & Merge",
     "privacyDescription": "What 2048 Cube: Twist & Merge does with information: no account, no analytics, ads by Google AdMob, optional Google Play Games."
   },
@@ -78,11 +78,12 @@
     "stickers": "{n} stickers"
   },
   "shapes": {
-    "text": "Three new puzzles to solve, or to play as 2048, and five special cubes that change what solved means.",
+    "text": "Four new puzzles to solve, or to play as 2048, and five special cubes that change what solved means.",
     "items": [
       { "name": "Pyramid", "text": "Four triangle faces of nine. A tip turns on its own, or with the layer under it." },
       { "name": "Skewed Cube", "text": "Six faces of five. A corner turns half the cube with it." },
-      { "name": "Dodecahedron", "text": "Twelve pentagon faces of eleven. A face turns a fifth of the way round." }
+      { "name": "Dodecahedron", "text": "Twelve pentagon faces of eleven. A face turns a fifth of the way round." },
+      { "name": "Hypercube", "text": "A 2x2x2x2 cube in four dimensions, drawn as two twin cubes. Turn a face, or roll pieces through to the twin." }
     ],
     "cubesTitle": "Special cubes",
     "cubes": [
@@ -98,6 +99,33 @@
   },
   "campaign": {
     "text": "Every level is a fixed puzzle: the same cube, dealt the same way, every time. Drain the board to a handful of tiles, reach a number or hit a score. Three stars for finishing in few moves."
+  },
+  "prism": {
+    "kicker": "Prism Run",
+    "title": "Bend the rules, floor by floor",
+    "text": "Eight floors, eight goals, from a 3x3 up to a boss on a 4x4. Before each floor, pick one of nine prisms. Find it on the Campaign page; closing the app does not end a run.",
+    "cursed": "Cursed",
+    "items": [
+      { "name": "Surgeon", "text": "Once a floor: three tiles swap places in a cycle." },
+      { "name": "Seed", "text": "Once a floor: when no twist can merge, a 2 drops where it unblocks one." },
+      { "name": "Pure Colour", "text": "A same-colour merge scores ×3 instead of ×2." },
+      { "name": "Crystal Face", "text": "Every face you complete adds 3 moves." },
+      { "name": "Echo", "text": "Every 5th twist repeats itself for free, when the repeat would merge." },
+      { "name": "Treasure", "text": "Your biggest tile comes with you to the next floor." },
+      { "name": "Hourglass", "text": "+4 moves on every floor." },
+      { "name": "Splitter", "text": "Once a floor: split a tile in two halves, one onto an empty sticker." },
+      { "name": "Gamble", "text": "Points ×2, but every floor has 30% fewer moves." }
+    ]
+  },
+  "review": {
+    "kicker": "Game review",
+    "title": "See the turn you missed",
+    "text": "After a game of 2048, Daily Cube, Campaign, Sprint or Endless, tap Review game. Every turn is graded against the best line found a few turns ahead.",
+    "items": [
+      { "title": "Accuracy", "text": "How close your turns came to the best ones, across the whole game." },
+      { "title": "Missed moments", "text": "The turns that cost the most, picked out for you." },
+      { "title": "Best line", "text": "From any board, the twists the search found, next to the one you made." }
+    ]
   },
   "screens": {
     "kicker": "Screens",

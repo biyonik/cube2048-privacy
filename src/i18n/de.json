@@ -9,7 +9,7 @@
   "appName": "2048 Denk-Würfel",
   "meta": {
     "title": "2048 Denk-Würfel · 2048 auf einem Drehwürfel",
-    "description": "2048 auf einem Drehwürfel. Dreh eine Ebene, verbinde gleiche Zahlen. 8 Modi, 6 Würfelgrößen, 3 neue Formen, 48 Level, ein Tageswürfel. Gratis, offline.",
+    "description": "2048 auf einem Drehwürfel. Dreh eine Ebene, verbinde gleiche Zahlen. 8 Modi, der Prismenlauf, 6 Würfelgrößen, 4 neue Formen, 48 Level, ein Tageswürfel. Gratis, offline.",
     "privacyTitle": "Datenschutzerklärung · 2048 Denk-Würfel",
     "privacyDescription": "Was 2048 Denk-Würfel mit Informationen macht: kein Konto, keine Analyse, Werbung über Google AdMob, Google Play Spiele optional."
   },
@@ -78,11 +78,12 @@
     "stickers": "{n} Felder"
   },
   "shapes": {
-    "text": "Drei neue Rätsel zum Lösen oder für 2048 und fünf Spezialwürfel, die neu bestimmen, was „gelöst“ heißt.",
+    "text": "Vier neue Rätsel zum Lösen oder für 2048 und fünf Spezialwürfel, die neu bestimmen, was „gelöst“ heißt.",
     "items": [
       { "name": "Pyramide", "text": "Vier Dreiecksseiten aus je neun Teilen. Eine Spitze dreht sich allein oder mit der Ebene darunter." },
       { "name": "Schiefer Würfel", "text": "Sechs Seiten aus je fünf Teilen. Eine Ecke dreht den halben Würfel mit." },
-      { "name": "Dodekaeder", "text": "Zwölf Fünfeckseiten aus je elf Teilen. Eine Seite dreht sich um ein Fünftel." }
+      { "name": "Dodekaeder", "text": "Zwölf Fünfeckseiten aus je elf Teilen. Eine Seite dreht sich um ein Fünftel." },
+      { "name": "Hyperwürfel", "text": "Ein 2x2x2x2-Würfel in vier Dimensionen, gezeigt als zwei Zwillingswürfel. Dreh eine Seite oder roll Teile zum Zwilling hinüber." }
     ],
     "cubesTitle": "Spezialwürfel",
     "cubes": [
@@ -98,6 +99,33 @@
   },
   "campaign": {
     "text": "Jedes Level ist ein festes Rätsel: derselbe Würfel, jedes Mal gleich ausgeteilt. Leere das Brett bis auf wenige Plättchen, erreiche eine Zahl oder knack eine Punktzahl. Drei Sterne, wenn du mit wenigen Zügen fertig wirst."
+  },
+  "prism": {
+    "kicker": "Prismenlauf",
+    "title": "Biege die Regeln, Etage für Etage",
+    "text": "Acht Etagen, acht Ziele, vom 3x3 bis zum Boss auf dem 4x4. Vor jeder Etage wählst du eines von neun Prismen. Du findest ihn auf der Kampagnenseite; schließt du die App, wartet dein Lauf.",
+    "cursed": "Verflucht",
+    "items": [
+      { "name": "Chirurg", "text": "Einmal pro Etage: Drei Steine tauschen reihum die Plätze." },
+      { "name": "Samen", "text": "Einmal pro Etage: Wenn keine Drehung mehr verschmilzt, fällt eine 2 dorthin, wo sie wieder eine ermöglicht." },
+      { "name": "Reine Farbe", "text": "Eine gleichfarbige Verschmelzung zählt ×3 statt ×2." },
+      { "name": "Kristallseite", "text": "Jede Seite, die du vervollständigst, bringt 3 Züge." },
+      { "name": "Echo", "text": "Jede 5. Drehung wiederholt sich gratis, wenn die Wiederholung verschmilzt." },
+      { "name": "Schatz", "text": "Dein größter Stein kommt mit dir auf die nächste Etage." },
+      { "name": "Sanduhr", "text": "+4 Züge auf jeder Etage." },
+      { "name": "Spalter", "text": "Einmal pro Etage: Teile einen Stein in zwei Hälften, eine davon auf ein leeres Feld." },
+      { "name": "Glücksspiel", "text": "Punkte ×2, aber jede Etage hat 30 % weniger Züge." }
+    ]
+  },
+  "review": {
+    "kicker": "Spielanalyse",
+    "title": "Sieh den Zug, den du verpasst hast",
+    "text": "Nach einer Partie 2048, Tageswürfel, Kampagne, Sprint oder Endlosmodus tippst du auf „Spiel analysieren“. Jeder Zug wird an der besten Folge gemessen, ein paar Züge vorausgerechnet.",
+    "items": [
+      { "title": "Genauigkeit", "text": "Wie nah deine Züge über das ganze Spiel an den besten lagen." },
+      { "title": "Verpasste Momente", "text": "Die Züge, die am meisten gekostet haben, für dich herausgesucht." },
+      { "title": "Beste Folge", "text": "Für jedes Brett die Drehungen, die die Suche fand, neben deiner." }
+    ]
   },
   "screens": {
     "kicker": "Screenshots",

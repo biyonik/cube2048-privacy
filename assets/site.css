@@ -457,7 +457,7 @@ section { position: relative; padding-block: clamp(64px, 10vw, 128px); }
 @media (max-width: 960px) { .sizes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* Shapes */
-.shapes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin: 0 0 22px; padding: 0; list-style: none; }
+.shapes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin: 0 0 22px; padding: 0; list-style: none; }
 .shape { padding: 26px 26px 24px; display: grid; grid-template-columns: 112px 1fr; gap: 20px; align-items: center; }
 .shape svg { width: 112px; height: 112px; filter: drop-shadow(0 12px 20px rgba(0, 0, 0, .6)); }
 .shape h3 { margin-bottom: 8px; }
@@ -470,6 +470,13 @@ section { position: relative; padding-block: clamp(64px, 10vw, 128px); }
 .variants li span { display: block; font-size: .9rem; color: var(--ink-label); line-height: 1.5; }
 @media (max-width: 1060px) { .shapes { grid-template-columns: 1fr; } .variants ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .shape { grid-template-columns: 1fr; } .variants ul { grid-template-columns: 1fr; } }
+
+/* Prism Run */
+.variants.prisms ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.prisms li b::before { content: ""; display: inline-block; width: .6em; height: .6em; margin-inline-end: .55em; border-radius: 2px; transform: rotate(45deg); background: var(--pc); box-shadow: 0 0 12px var(--pc); vertical-align: .1em; }
+.prisms .curse { font-style: normal; font-family: inherit; font-weight: 600; font-size: .72rem; color: #ff5d5d; border: 1px solid currentColor; border-radius: 999px; padding: .1em .6em; margin-inline-start: .35em; vertical-align: .18em; }
+@media (max-width: 1060px) { .variants.prisms ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .variants.prisms ul { grid-template-columns: 1fr; } }
 
 /* Feature rows: text beside a screen */
 .feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 88px); align-items: center; }
